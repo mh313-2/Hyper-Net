@@ -1,18 +1,22 @@
-[Testing](./) · [Privacy lab](../08-Privacy-and-Leaks/Leak-lab.md)
+[Testing](./) · [Free toolkit](../10-Other-Tools/Diagnostics.md) · [Privacy lab](../08-Privacy-and-Leaks/Leak-lab.md)
 
-# Which test answers my question?
+# Read a fingerprint or reputation report
 
-A diagnostic site sees requests from your browser. It can record an address, look up a classification and assign a score. Those three pieces of information carry different weight.
+**Start with the [free diagnostic toolkit](../10-Other-Tools/Diagnostics.md)** for IP, DNS, WebRTC, connection speed and website errors. Use the checks below only when you need more detail.
 
-| Original tool | Read this first | What the result leaves open |
+| Question | How to use the free check | What it tells you |
 | --- | --- | --- |
-| [IPLeak.net](https://ipleak.net/) ⭐ | Public addresses and DNS observations | Whether another app follows the same path |
-| [BrowserLeaks](https://browserleaks.com/) | One specific test such as WebRTC | Whether a local address is reachable from outside |
-| [IPHey](https://iphey.com/) ⭐ | The individual browser and IP signals behind its verdict | How a different website evaluates the same visit |
-| [fv.pro](https://fv.pro/) | Original bookmark. Exact tests and scoring remain unverified | Keep any verdict separate from measured values |
-| [PrivacyTests.org](https://privacytests.org/) | Browser version, platform and feature being compared | Your personal configuration and current VPN route |
-| [DNSChecker](https://dnschecker.org/) | Hostname, record type and resolver location | The answer in your browser’s cache |
-| [Speedtest.net](https://www.speedtest.net/) | Test server, download, upload and delay | Performance to a different destination |
+| How distinctive is my browser? | [EFF Cover Your Tracks](https://coveryourtracks.eff.org/) · Choose **Test Your Browser**. Read tracking protection and fingerprint results separately. | A unique fingerprint is relative to the comparison sample. It does not mean a site classified you as a bot. |
+| What does the TLS endpoint see? | [BrowserLeaks TLS](https://browserleaks.com/tls) · Find **JA3** and **JA4** in the fingerprint section. | These summarize features of the TLS greeting. They are identifiers, not quality scores. A matching value cannot identify a person. |
+| Which network announces the IP block? | [RIPEstat](https://stat.ripe.net/) · Look up your public exit address. Read its prefix and origin ASN. | The routing network may differ from the VPN brand. This alone says nothing about a user’s behavior. |
+
+## Original bookmarks
+
+- **IPLeak and BrowserLeaks** · Use the [field-by-field guide](../10-Other-Tools/Diagnostics.md) instead of repeating both full tests.
+- [IPHey](https://iphey.com/) · Inspect the field behind a warning. A time-zone difference alone does not establish a leak.
+- [PrivacyTests.org](https://privacytests.org/) · Compare browser versions on the same platform. The table covers those tested configurations.
+- [Speedtest.net](https://www.speedtest.net/) · An alternative for throughput. Keep the server fixed when comparing runs.
+- **fv.pro** · Original bookmark. Scoring remains unverified, so it is outside the recommended sequence.
 
 ## Read one fictional report
 
