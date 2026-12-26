@@ -1,8 +1,25 @@
-[← Study map](../)
-
-[Filtering in both directions](Filtering.md) · [Protocols and tunnels](Protocols.md) · [Privacy and leaks](Privacy.md) · [Proxy roles](../01-Foundation/05-Architectures.md) · [Inbound and outbound IPs](../05-Residential-IP/)
+[Study map](../) · [Original headings](../Topics.md) · [Diagnose a visit](Checkpoint.md)
 
 # 03 · Hyper-VPN
+
+**My VPN says connected. What does that tell me about this particular request?**
+
+```mermaid
+flowchart TD
+ A["Choose one app and one website"] --> B{"Does this app use the tunnel?"}
+ B -->|Yes| C["Trace the tunnel and exit"]
+ B -->|No| D["Trace the app’s own route"]
+ C --> E["Did the website reply?"]
+ D --> E
+ E --> F["Separate network evidence from account clues"]
+```
+
+| Question | Start here | Then try |
+| --- | --- | --- |
+| Where do my packets go? | [One tunnel, two hops and nested VPNs](Routes.md) | [Compare CDN placements](../01-Foundation/05-Architectures.md) |
+| What do the labels mean? | [Protocol vocabulary](Protocols.md) | [Read three profiles](Profiles.md) |
+| Who might stop a request? | [Ingress and egress](Filtering.md) | [Find the last successful step](Evidence.md) |
+| Did something leave the tunnel? | [Privacy checklist](Privacy.md) | [Interpret a leak report](Leak-lab.md) |
 
 ## What changes when I switch on a VPN?
 
@@ -14,7 +31,7 @@ flowchart TD
   D --> B["VPN on · full tunnel"]
   A --> C["Router and internet provider"]
   B --> E["Router and internet provider"]
-  E -->|"Encrypted tunnel from device"| V["VPN server"]
+  E -->|"Carries encrypted packets"| V["VPN server"]
   C --> W["Website"]
   V --> W
 ```
@@ -50,4 +67,4 @@ The tunnel ends at the VPN server. The HTTPS connection continues from your brow
 
 </details>
 
-[Next · Testing →](../04-Testing/)
+[Next · Follow a packet →](Routes.md) · [Skip to the checkpoint](Checkpoint.md)

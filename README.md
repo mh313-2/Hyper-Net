@@ -28,6 +28,8 @@ flowchart TD
 | [06 · DNS & Shecan ⭐](06-DNS-and-Shecan/) | What changes when I change my resolver? |
 | [07 · Other tools](07-Other-Tools/) | How can I tell what a tool actually changes? |
 
+[VPN says connected but a site fails? Choose a symptom](03-Hyper-VPN/Checkpoint.md)
+
 ## Pick a route through the map
 
 - **Fill a gap** · [DNS](01-Foundation/02-DNS.md) → [lookup](02-Hands-On/) → [Shecan](06-DNS-and-Shecan/).

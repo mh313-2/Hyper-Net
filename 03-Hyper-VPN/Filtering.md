@@ -43,3 +43,5 @@ A server or intermediary returned an HTTP response. Check who answered and wheth
 </details>
 
 [Compare protocols](Protocols.md) · [Run a real test](../04-Testing/Real-tests.md)
+
+[Practice locating a failure](Evidence.md)

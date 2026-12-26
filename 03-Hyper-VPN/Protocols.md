@@ -32,4 +32,4 @@ A device in Iran might use a TCP connection to a domestic relay. A second connec
 | One port, multiple configs | Several profiles can point to one listener. Profiles may differ in user credentials or routing. |
 | Subscription link | A way to retrieve profiles. Treat it like a password and keep it out of public notes. |
 
-[Compare routes](../01-Foundation/05-Architectures.md) · [Check for leaks](Privacy.md)
+[Practice with three profiles](Profiles.md) · [Compare routes](../01-Foundation/05-Architectures.md) · [Check for leaks](Privacy.md)

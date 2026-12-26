@@ -18,3 +18,5 @@ Write the intended rule first. “All apps should use this tunnel” and “only
 **Example** · My exit IP changed but the site remembered my account. A session cookie can explain both observations. I need separate evidence before claiming a network leak.
 
 [DNS over VPN, DoH and DoT](../06-DNS-and-Shecan/) · [Residential addresses and reputation](../05-Residential-IP/)
+
+[Interpret a sample privacy report](Leak-lab.md)
