@@ -40,3 +40,5 @@ It supports a rate-limit explanation. The service might count by account, organi
 **Two different correction requests** · A location database can review its data. The website can review its decision. For example, [MaxMind’s correction process](https://www.maxmind.com/en/geoip-data-correction-request) concerns its own records. A correction there cannot guarantee a change on a website using another source.
 
 [Next · Practice three cases](Case-lab.md)
+
+[Check a public IP for free](../06-IP-Intelligence/Free-checks.md) · [Interpret conflicting labels](../06-IP-Intelligence/Conflicts.md)

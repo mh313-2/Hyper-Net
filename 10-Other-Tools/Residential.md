@@ -33,3 +33,5 @@ flowchart LR
 Avoid unknown proxies for sign-in or private accounts. The [FBI advisory on residential proxy networks](https://www.fbi.gov/investigate/cyber/alerts/2026/evading-residential-proxy-networks-protecting-your-devices-from-becoming-a-tool-for-criminals) describes the risk of devices becoming unwitting exits.
 
 **Decision** · If you do not already control a suitable connection, treat a free residential exit as unverified. A residential label alone cannot guarantee reputation, account eligibility or access. [Check the actual refusal](../04-Destination-Access/).
+
+[Check a public IP for free](../06-IP-Intelligence/Free-checks.md) · [Interpret conflicting labels](../06-IP-Intelligence/Conflicts.md)

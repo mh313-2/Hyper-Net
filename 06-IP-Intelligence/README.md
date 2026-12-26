@@ -4,6 +4,8 @@
 
 [Stage 2 · What a website can infer](../04-Destination-Access/) · [Track real access](../09-Testing/Service-cases.md)
 
+[Free IP checks · 3 minutes](Free-checks.md) · [When tools disagree](Conflicts.md)
+
 **Start here** · A checker labels my VPN exit “hosting.” Amazon shows a challenge. Oracle opens normally. What connects those facts?
 
 ```mermaid

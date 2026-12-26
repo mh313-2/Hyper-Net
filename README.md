@@ -23,7 +23,7 @@ flowchart TD
 | What happened? | Go directly to |
 | --- | --- |
 | A verification page keeps coming back | [Challenge loops](04-Destination-Access/Verification.md) |
-| A checker calls my IP risky or identifies a datacenter | [IP intelligence](06-IP-Intelligence/) |
+| A checker calls my IP risky or identifies a datacenter | [Free IP checks](06-IP-Intelligence/Free-checks.md) |
 | My browser time zone and exit country differ | [Browser and account clues](08-Privacy-and-Leaks/Browser.md) |
 | The homepage opens but one button fails | [Read a single request](04-Destination-Access/Request-trace.md) |
 | Amazon, Oracle or OpenRouter opens but my task fails | [Four service cases](04-Destination-Access/Cases.md) |

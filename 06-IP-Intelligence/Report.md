@@ -53,3 +53,5 @@ No. They describe a routed address block and its announcing network or networks.
 </details>
 
 [Registration data explained by ARIN](https://www.arin.net/resources/registry/whois/rdap/) · [MaxMind on location accuracy](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) · [Next · Reputation](Reputation.md)
+
+[Check a public IP for free](../06-IP-Intelligence/Free-checks.md) · [Interpret conflicting labels](../06-IP-Intelligence/Conflicts.md)

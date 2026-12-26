@@ -23,6 +23,8 @@
 
 ## 2 · Pick one targeted check
 
+[IP reputation, residential vs hosting, and VPN detection](../06-IP-Intelligence/Free-checks.md) · [Resolve conflicting reports](../06-IP-Intelligence/Conflicts.md)
+
 | Question | Free tool and action | How to read it |
 | --- | --- | --- |
 | What IP did the browser use? | [IPLeak](https://ipleak.net/) · Wait for **Your IP addresses**. Compare IPv4, IPv6 and ASN with the expected network. | An unexpected public address deserves a route check. A missing IPv6 result leaves IPv6 coverage unknown. |
