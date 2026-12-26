@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyper-Net · Study map</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;color:#143539;background:#f6f8f5}
+header{background:#103135;color:#fff}nav,main{width:min(1160px,93%);margin:auto}
+nav,.brand,.tools,.hub,.find,footer,.leaves a{display:flex;align-items:center}
+nav{height:64px;gap:24px;font-size:14px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+.brand{margin-right:auto;font-weight:800;letter-spacing:2px;gap:10px}.atlas{color:#a4f1d6}
+.tools{justify-content:space-between;gap:16px;margin:30px 0 22px;flex-wrap:wrap}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.05em;margin:0 0 7px}
+p{margin:0;color:#536b69;font-size:15px}.find{gap:10px;flex-wrap:wrap}
+input,button{font:inherit;min-height:44px;border-radius:12px;background:white;border:1px solid #c4d2ce;color:inherit;padding:10px 15px}
+input{width:clamp(210px,25vw,315px);padding-left:40px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23426261' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") no-repeat 13px center}
+button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#e5f3ec}
+:focus-visible{outline:3px solid #187e76;outline-offset:3px}nav a:focus-visible{outline-color:white}
+.map{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 29% 1fr;align-items:start;padding:32px 2.5%;background:radial-gradient(#cdded9 .85px,transparent 1px) 0 0/17px 17px,#edf3ef;border:1px solid #d4e2da;border-radius:24px}
+#lines{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hub{justify-self:center;grid-column:2;grid-row:1;align-self:center;flex-direction:column;justify-content:center;width:156px;min-height:156px;gap:5px;color:white;background:#10383b;border:5px solid #f1faf5;border-radius:50%;box-shadow:0 0 0 1px #a4c6b9,0 8px 25px #164d431a}
+.hub strong{font-size:21px;letter-spacing:-.6px}.hub span{font-size:12px;color:#bfe5db}.hub svg{width:44px;height:44px}
+.side{display:grid;gap:15px;min-width:0}.left{grid-column:1;grid-row:1}.right{grid-column:3;grid-row:1}
+.tone0{--ink:#076457;--soft:#d8f3e9;--line:#55a993}
+.tone1{--ink:#28578e;--soft:#e0eefe;--line:#739dcb}
+.tone2{--ink:#69449c;--soft:#f0e7ff;--line:#a58acb}
+.tone3{--ink:#924318;--soft:#ffead7;--line:#d89461}
+.tone4{--ink:#8b3d64;--soft:#fae3ee;--line:#cd86a6}
+details{background:white;border-radius:16px;border:1px solid #cfddd7;box-shadow:0 2px 4px #12363408;scroll-margin-top:10px}
+details:hover,details[open]{border-color:var(--line)}
+summary{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:12px;min-height:72px;padding:12px 16px;list-style:none;cursor:pointer;border-radius:15px;font-weight:650;line-height:1.3;letter-spacing:-.015em;overflow-wrap:anywhere}
+summary::-webkit-details-marker{display:none}
+.num{font:700 14px ui-monospace,monospace;color:var(--ink);background:var(--soft);border-radius:12px;min-width:38px;padding:11px 5px;text-align:center}
+.count{color:#56716e;font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}
+.plus{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;width:14px;height:14px;color:var(--ink)}
+[open] .plus{background-size:100% 2px,0 0}
+.leaves{margin:0 11px 12px 34px;padding-left:14px;border-left:2px solid var(--soft)}
+.leaves a{position:relative;padding:10px;min-height:44px;color:#294547;line-height:1.4;font-size:14px;border-radius:9px;gap:6px;overflow-wrap:anywhere}
+.leaves a:before{content:"";position:absolute;left:-16px;width:13px;border-top:2px solid var(--soft)}
+.leaves a:hover{background:var(--soft);text-decoration:none}.leaves small{color:var(--ink);font-size:10px;font-weight:700}
+footer{gap:12px 24px;flex-wrap:wrap;margin:20px 0 36px;font-size:14px;color:#196556}
+footer a{padding:6px 0}#empty{padding:30px;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:960px){summary{gap:8px;padding:10px;font-size:15px}.hub{width:134px;min-height:134px}.hub svg{width:35px;height:35px}.hub span{font-size:11px}.leaves{margin-left:27px}}
+@media(max-width:760px){
+nav{height:56px;gap:14px;font-size:13px}.brand{font-size:12px;gap:6px;letter-spacing:1.2px}.brand svg{width:23px}
+.tools{margin:21px 0 15px;gap:13px}.find{width:100%;gap:8px}input{width:0;flex:1;min-width:120px}button{padding:10px}
+.map{display:flex;flex-direction:column;padding:14px 10px 14px 32px;gap:10px;border-radius:17px}
+.hub{align-self:flex-start;min-height:46px;width:auto;flex-direction:row;border-radius:15px;border:0;padding:9px 13px;gap:9px;margin-left:-21px;flex-wrap:wrap;max-width:calc(100% + 20px)}
+.hub strong{font-size:16px}.hub svg{width:25px;height:25px}.hub span{font-size:12px}
+.side{width:100%;gap:10px}.side:empty{display:none}summary{min-height:58px;gap:9px;padding:9px 12px}.num{min-width:32px;padding:9px 4px;font-size:13px}.leaves{margin-left:26px}footer{gap:4px 17px}
+}
+</style></head>
+<body>
+<header><nav><a class="brand" href="./"><svg width="29" height="26" viewBox="0 0 32 28" aria-hidden="true"><path d="M5 5V23L27 5V23" stroke="#7ddcbd" fill="none" stroke-width="3"/><circle fill="#ffda84" cx="5" cy="5" r="4"/><circle fill="#ffda84" cx="27" cy="23" r="4"/></svg>HYPER-NET</a><a class="atlas" href="@@atlas@@">Atlas ↗</a><a href="@@repo@@">GitHub</a></nav></header>
+<main>
+<div class="tools"><div><h1>Study map</h1><p id="status" role="status">Open a chapter to explore its lessons.</p></div>
+<div class="find" hidden><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson or chapter"><button type="button">Expand all</button></div></div>
+<section class="map" aria-label="Chapters and lessons">
+<svg id="lines" aria-hidden="true"></svg>
+<div class="hub"><svg viewBox="0 0 44 44" fill="none" stroke="#88e6c5" stroke-width="1.7" aria-hidden="true"><circle cx="22" cy="22" r="17"/><ellipse cx="22" cy="22" rx="8" ry="17"/><path d="M5 22H39M9 12Q22 18 35 12M9 32Q22 26 35 32"/><g fill="#ffda84" stroke="#10383b"><circle cx="14" cy="22" r="4"/><circle cx="35" cy="12" r="4"/><circle cx="30" cy="30" r="4"/></g></svg><strong>Hyper-Net</strong><span>@@total@@ chapters · @@pages@@ pages</span></div>
+<div class="side left">@@left@@</div><div class="side right">@@right@@</div>
+</section>
+<p id="empty" hidden>Try a shorter search or clear the field.</p>
+<footer>@@extras@@</footer>
+</main>
+<script>
+const $=q=>document.querySelector(q),map=$('.map'),lines=$('#lines'),hub=$('.hub')
+const chapters=[...map.querySelectorAll('details')],input=$('input'),toggle=$('button'),statusLine=$('#status')
+const extras=[...document.querySelectorAll('footer a')]
+const visible=()=>chapters.filter(c=>!c.hidden)
+function render(){
+ const box=map.getBoundingClientRect(),center=hub.getBoundingClientRect()
+ const mobile=matchMedia('(max-width:760px)').matches
+ const x=mobile?16:center.left+center.width/2-box.left-1
+ const y=center.top+center.height/2-box.top-1
+ const paths=visible().map(c=>{
+  const s=c.querySelector('summary').getBoundingClientRect()
+  const dx=(mobile||s.left>center.left?s.left:s.right)-box.left-1,dy=s.top+s.height/2-box.top-1
+  const m=(x+dx)/2, color=getComputedStyle(c).getPropertyValue('--line')
+  const d=mobile?'V'+(dy-10)+'q0 10 10 10H'+dx:'C'+m+' '+y+' '+m+' '+dy+' '+dx+' '+dy
+  return '<path d="M'+x+' '+y+d+'" stroke="'+color+'" stroke-width="2" fill="none"/><circle cx="'+dx+'" cy="'+dy+'" r="4" fill="'+color+'"/>'
+ })
+ lines.innerHTML=paths.join('')
+ toggle.textContent=visible().every(c=>c.open)?'Collapse all':'Expand all'
+ toggle.disabled=!visible().length
+}
+let frame
+function redraw(){cancelAnimationFrame(frame);frame=requestAnimationFrame(render)}
+new ResizeObserver(redraw).observe(map)
+window.addEventListener('resize',redraw)
+chapters.forEach(c=>c.addEventListener('toggle',redraw))
+toggle.onclick=()=>{const open=visible().some(c=>!c.open);visible().forEach(c=>c.open=open);redraw()}
+const normalize=s=>s.toLowerCase().replace(/[-_./]+/g,' ').trim()
+let saved=null
+function filter(){
+ const query=normalize(input.value),words=query.split(/\s+/)
+ if(query&&!saved)saved=chapters.map(c=>c.open)
+ const matches=(a,prefix='')=>{
+  const text=normalize(prefix+' '+a.textContent+' '+a.dataset.file)
+  a.hidden=!words.every(word=>text.includes(word))
+  return !a.hidden
+ }
+ let count=0
+ chapters.forEach((c,i)=>{
+  const heading=c.querySelector('summary span:nth-child(2)').textContent
+  const hits=[...c.querySelectorAll('a')].filter(a=>matches(a,heading)).length
+  count+=hits;c.hidden=!hits
+  c.querySelector('.count').textContent=hits
+  c.querySelector('.count').setAttribute('aria-label',hits+' pages')
+  if(query)c.open=!!hits
+  else if(saved)c.open=saved[i]
+ })
+ count+=extras.filter(a=>matches(a)).length
+ if(!query)saved=null
+ statusLine.textContent=query?count+' matching '+(count===1?'page':'pages'):'Open a chapter to explore its lessons.'
+ map.hidden=!visible().length
+ $('#empty').hidden=!!count
+ redraw()
+}
+$('.find').hidden=false
+input.oninput=filter
+input.onkeydown=e=>{if(e.key==='Escape'){input.value='';filter()}}
+window.addEventListener('pageshow',filter)
+filter()
+</script></body></html>
