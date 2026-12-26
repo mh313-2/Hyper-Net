@@ -1,10 +1,22 @@
-[← Study map](../)
-
-[Domains, VPS, SSH, Cloudflare and panels](Infrastructure.md) · [Original headings](../Topics.md)
+[Study map](../) · [Original headings](../Topics.md) · [Infrastructure overview](Infrastructure.md)
 
 # 02 · Hands-On
 
-## Find a website’s address · 5 minutes
+**Can I tell which part of a website is working?** Start with a name, run a tiny site on your own computer, then put each piece of a hosted site in the right place.
+
+| Stop | Activity | What you can observe |
+| --- | --- | --- |
+| 1 | [Look up a name](#first-lookup) | Resolver and destination addresses |
+| 2 | [Run a local website](Local-site.md) | A successful request, a missing page and a stopped server |
+| 3 | [Read a DNS zone](Domains.md) | Which names point where and who controls them |
+| 4 | [Compare hosting choices](Hosting.md) | VM, app platform and hosted script |
+| 5 | [Separate SSH, root and panels](Access.md) | Who connects and what they can change |
+| 6 | [Inspect HTTPS and Cloudflare](HTTPS.md) | Where each encrypted connection ends |
+| 7 | [Diagnose a broken visit](Checkpoint.md) | Choose the next check from the evidence |
+
+On a phone, use the browser lookup and the example logs. The local server exercise uses a computer with Python 3. All seven stops can be studied without a cloud account or a purchase.
+
+## First lookup
 
 **Prediction** · Which part of `https://example.com/news` belongs in a DNS lookup?
 
@@ -39,4 +51,4 @@ nslookup example.invalid
 
 The ending `.invalid` is reserved for names that should fail. Compare “non-existent domain” with a timeout. The first means you received an answer saying the name does not exist. The second means the command stopped waiting for an answer.
 
-[Review DNS](../01-Foundation/02-DNS.md) · [Continue Foundation](../01-Foundation/03-Packets-and-ports.md) · [Next · Hyper-VPN →](../03-Hyper-VPN/)
+[Review DNS](../01-Foundation/02-DNS.md) · [Continue Foundation](../01-Foundation/03-Packets-and-ports.md) · [Next · Run a local website →](Local-site.md)
