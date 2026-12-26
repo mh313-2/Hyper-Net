@@ -28,6 +28,8 @@ flowchart TD
 | Amazon, Oracle or OpenRouter opens but my task fails | [Real service cases](09-Testing/Service-cases.md) |
 | Several unrelated sites fail | [Find the last successful step](03-Egress-Filtering/Evidence.md) |
 
+[Practice · Three websites, one VPN session](06-IP-Intelligence/Case-lab.md) · [Read a sample IP report](06-IP-Intelligence/Report.md)
+
 ## Ten chapters
 
 The numbers organize the shelf. Follow any question across chapters.

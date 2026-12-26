@@ -6,9 +6,9 @@ Use **Find in page** for an abbreviation. Follow a term to its lesson.
 
 | Term | Meaning in this notebook |
 | --- | --- |
-| [ASN](06-IP-Intelligence/) | Autonomous System Number. Identifies a routing network, which may serve many customers. |
+| [ASN](06-IP-Intelligence/Report.md) | Autonomous System Number. Identifies a routing network, which may serve many customers. |
 | [CDN](01-Foundation/CDN.md) | Content delivery network. Distributed servers that can deliver content on behalf of an origin. |
-| [CGNAT](06-IP-Intelligence/) | Carrier-grade NAT. A provider shares a public IPv4 address across multiple subscribers. |
+| [CGNAT](06-IP-Intelligence/Addresses.md) | Carrier-grade NAT. A provider shares a public IPv4 address across multiple subscribers. |
 | [DNS](01-Foundation/DNS-lookup.md) | Domain Name System. Maps names to records, including IP addresses. |
 | [DoH](07-DNS-and-Shecan/) | DNS over HTTPS. Protects DNS traffic between the client and resolver using HTTPS. |
 | [DoT](07-DNS-and-Shecan/) | DNS over TLS. Uses a dedicated TLS connection to a resolver. |
@@ -19,10 +19,12 @@ Use **Find in page** for an abbreviation. Follow a term to its lesson.
 | [Fingerprint](08-Privacy-and-Leaks/) | A pattern of browser or connection characteristics that can help distinguish clients. |
 | [HTTP 403](04-Destination-Access/) | A responder refused the request. The code alone does not identify the rule. |
 | [Ingress](04-Destination-Access/) | Traffic entering a particular network. A later application refusal may happen after traffic enters. |
-| [IP reputation](06-IP-Intelligence/) | An assessment of activity associated with an address or network. It can differ by service. |
+| [IP reputation](06-IP-Intelligence/Reputation.md) | An assessment of activity associated with an address or network. It can differ by service. |
 | [ISP](01-Foundation/01-IP-and-routers.md) | Internet service provider. The organization supplying connectivity. |
 | [NAT](01-Foundation/Two-devices.md) | Network address translation. Rewrites addresses and often ports as traffic crosses networks. |
+| [Prefix](06-IP-Intelligence/Report.md) | A group of IP addresses sharing a specified number of leading bits. |
 | [Proxy](01-Foundation/Proxies.md) | An intermediary that makes or receives requests for another party. |
+| [RDAP](06-IP-Intelligence/Report.md) | Registration Data Access Protocol. A way to look up registration records for internet resources. |
 | [SNI](03-Egress-Filtering/Evidence.md) | Server Name Indication. A hostname carried in a TLS greeting to help select a site. |
 | [TCP](01-Foundation/03-Packets-and-ports.md) | Transmission Control Protocol. Delivers an ordered byte stream or reports failure. |
 | [TLS](02-Hands-On/HTTPS.md) | Transport Layer Security. Protects traffic between endpoints and usually authenticates a server. |

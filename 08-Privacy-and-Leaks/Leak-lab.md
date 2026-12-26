@@ -63,3 +63,5 @@ Use only a trusted VPN you already have. Otherwise continue with the practice da
 | Fingerprints and app modifications | Metadata can help distinguish clients. A patcher or spoofing tool can introduce new inconsistencies or expose data. |
 
 [WebRTC address handling](https://www.rfc-editor.org/rfc/rfc8828.html) · [DNS over HTTPS](https://www.rfc-editor.org/rfc/rfc8484.html) · [Try the checkpoint](../04-Destination-Access/Checkpoint.md)
+
+[Which IP address did the browser show?](../06-IP-Intelligence/Addresses.md)

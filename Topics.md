@@ -65,10 +65,10 @@ The seven groups below preserve the initial order. Their links lead into the ten
   - `TLS:Browser fingerprinting` · [lesson](03-Egress-Filtering/Evidence.md)
   - `Application-Layer & Behavioral Filtering (WAF: Anti-Bot)` · [lesson](04-Destination-Access/)
   - `Authentication & Paywall Filtering` · [lesson](04-Destination-Access/)
-  - `Datacenter:Proxy Blocks` · [lesson](04-Destination-Access/)
+  - `Datacenter:Proxy Blocks` · [lesson](06-IP-Intelligence/Reputation.md)
   - `Fingerprinting` · [note](03-Egress-Filtering/Evidence.md)
   - `Geo-blocking & Sanctions` · [lesson](04-Destination-Access/)
-  - `IP:ASN Reputation` · [note](03-Egress-Filtering/)
+  - `IP:ASN Reputation` · [lesson](06-IP-Intelligence/Reputation.md)
   - `Leaks` · [lesson](08-Privacy-and-Leaks/Leak-lab.md)
     - `Application` · [note](08-Privacy-and-Leaks/Leak-lab.md)
       - `Patchers` · [note](08-Privacy-and-Leaks/Leak-lab.md)
@@ -91,7 +91,7 @@ The seven groups below preserve the initial order. Their links lead into the ten
     - `Email:Account` · [lesson](08-Privacy-and-Leaks/Leak-lab.md)
     - `Interruption (Use Kill switch)` · [lesson](08-Privacy-and-Leaks/Leak-lab.md)
     - `IP Leak:IPv6 leak` · [lesson](08-Privacy-and-Leaks/Leak-lab.md)
-    - `IP Reputaion` · [lesson](06-IP-Intelligence/)
+    - `IP Reputaion` · [lesson](06-IP-Intelligence/Reputation.md)
     - `OS` · [note](08-Privacy-and-Leaks/Leak-lab.md)
       - `Off Battery Saver mode` · [note](08-Privacy-and-Leaks/Leak-lab.md)
       - `OS itself` · [note](08-Privacy-and-Leaks/Leak-lab.md)
@@ -111,7 +111,7 @@ The seven groups below preserve the initial order. Their links lead into the ten
     - `Destination` · [note](03-Egress-Filtering/)
     - `VPS's` · [note](03-Egress-Filtering/)
   - `IP routing blackholes,` · [note](03-Egress-Filtering/Evidence.md)
-  - `IP:ASN reputation` · [note](03-Egress-Filtering/)
+  - `IP:ASN reputation` · [lesson](06-IP-Intelligence/Reputation.md)
   - `OSI Layers` · [note](03-Egress-Filtering/)
     - `1. Physical` · [lesson](01-Foundation/Layers.md)
     - `2. Data Link` · [lesson](01-Foundation/Layers.md)
@@ -141,8 +141,8 @@ The seven groups below preserve the initial order. Their links lead into the ten
     - `Port 443 Routing` · [note](05-Hyper-VPN/Profiles.md)
   - `Protocol Filtering (e.g., blocking UDP port 51820))[Protocol Filtering (e.g., blocking UDP port 51820)[Transport]` · [note](03-Egress-Filtering/Evidence.md)
   - `SNI inspection (DPI)` · [lesson](03-Egress-Filtering/Evidence.md)
-- `Clean IP (InBound) & Clean IP Scaner` · [lesson](06-IP-Intelligence/)
-- `Clean IP (OutBound)` · [lesson](06-IP-Intelligence/)
+- `Clean IP (InBound) & Clean IP Scaner` · [lesson](06-IP-Intelligence/Addresses.md)
+- `Clean IP (OutBound)` · [lesson](06-IP-Intelligence/Reputation.md)
 - `Cloudflare WARP` · [lesson](05-Hyper-VPN/Routes.md)
 - `Forware Proxy(Represent the Client)` · [lesson](01-Foundation/Proxies.md)
 - `one port but multiple Configs` · [lesson](05-Hyper-VPN/Profiles.md)
@@ -187,7 +187,7 @@ The seven groups below preserve the initial order. Their links lead into the ten
 
 ## 5. Residential IP ⭐️
 
-[Open branch](06-IP-Intelligence/)
+[Open branch](06-IP-Intelligence/) · [Read a report](06-IP-Intelligence/Report.md) · [Case lab](06-IP-Intelligence/Case-lab.md)
 
 
 ## 6. DNS & Shecan ⭐️

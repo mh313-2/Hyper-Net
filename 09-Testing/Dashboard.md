@@ -14,3 +14,5 @@
 Use **Try example** in an empty dashboard. The five fictional visits should give 3/5 overall, 3/4 with a stable tunnel and 2/4 stable visits with verification. Clear the example before recording your own data.
 
 The verification chart uses visits with stable tunnels and known verification status. Unknown observations stay in the log. A dash indicates no eligible visits. The bars describe the entered observations only. They cannot identify the cause of a failure.
+
+[Practice with unknown verification status](../06-IP-Intelligence/Case-lab.md) · Three fictional visits with a worked calculation.

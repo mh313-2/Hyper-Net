@@ -6,6 +6,8 @@
 
 Imagine 300 people sharing one VPN exit. A website sees many requests from that address. Some visitors might be abusing the service. A legitimate visitor can get caught in the same restriction. That is a possible explanation for a false positive. Proving it for a particular visit takes more evidence.
 
+[Did the website block my IP?](../06-IP-Intelligence/Reputation.md) · [Practice with three websites](../06-IP-Intelligence/Case-lab.md)
+
 ## Start with the first failed step
 
 | What I see | What to check first |

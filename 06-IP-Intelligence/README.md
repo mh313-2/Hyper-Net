@@ -4,6 +4,28 @@
 
 [Stage 2 · What a website can infer](../04-Destination-Access/) · [Track real access](../09-Testing/Service-cases.md)
 
+**Start here** · A checker labels my VPN exit “hosting.” Amazon shows a challenge. Oracle opens normally. What connects those facts?
+
+```mermaid
+flowchart TD
+ A["What did I observe?"] --> B["An address on a report"]
+ A --> C["A decision on a website"]
+ B --> D["Identify entry, exit or destination"]
+ D --> E["Read the network and location fields"]
+ C --> F["Record the exact message and task"]
+ E --> G["Which explanation fits both?"]
+ F --> G
+```
+
+| Question | Lesson |
+| --- | --- |
+| Which IP is this? Can multiple people share it? | [1 · Follow the address](Addresses.md) |
+| Why do the organization, ASN and city disagree? | [2 · Read an IP report](Report.md) |
+| Did the website block my IP? | [3 · Evaluate the evidence](Reputation.md) |
+| How do I practice without sharing an IP? | [4 · Three-service case lab](Case-lab.md) |
+
+## Quick reference
+
 **Can an IP work perfectly for one website and fail on another?** Yes. Separate network reachability from how a service classifies the source.
 
 | Term | What it tells me | What it leaves open |
