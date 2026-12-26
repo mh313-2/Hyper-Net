@@ -1,27 +1,62 @@
-[Testing](./) · [Folder map](../Topics.md)
+[Testing](./) · [Original test tools](Tools.md)
 
-# Does the service I use actually work?
+# Real Test ⭐ · Did my task finish?
 
-| Original tool shortlist | Question |
-| --- | --- |
-| IPLeak.net ⭐, BrowserLeaks.com | Which addresses, DNS resolvers or browser signals appear? |
-| IPHey.com ⭐, fv.pro | What does this checker infer about the browser or IP? |
-| PrivacyTests.org | How do browser privacy features compare under its test conditions? |
-| DNSChecker.org | Do different locations return different DNS answers? |
-| Speedtest.net | How fast is the path to this test server? |
+Pick one routine, permitted action. Define success before starting. For example, “the project list shows my existing project within 15 seconds.” Choose a time limit that matters to you and keep it fixed for the comparison.
 
-## Real Test ⭐
+```mermaid
+flowchart TD
+ A["App reports connected"] --> B{"Known test target?"}
+ B -->|Yes| C["Record target and result"]
+ B -->|No| D["Only the app status is known"]
+ C --> E["Open the real service"]
+ D --> E
+ E --> F{"Does the chosen task finish?"}
+ F -->|Yes| G["Record time and repeat"]
+ F -->|No| H["Record last successful step and error"]
+```
 
-Pick one service you normally use from **Azure, Oracle, GCP, OpenRouter, AWS, Roboflow or Antigravity**. Loading a homepage, signing in and completing a normal permitted task are three separate checks.
+## Auto connection test
 
-| Trial | Network and VPN | DNS | Page | Normal task | Time or error |
-| --- | --- | --- | --- | --- | --- |
-| A | Wi-Fi, off | Default | | | |
-| B | Wi-Fi, on | Record actual resolver | | | |
-| A again | Wi-Fi, off | Default | | | |
+An app might check one server, a small web page or a tunnel handshake. Look for the target and the meaning of success in the app’s own explanation. If unavailable, record “unknown.” A cached homepage can load while the next request fails.
 
-**Auto connection test** · Ask what the app actually checked. A successful connection to a test endpoint does not guarantee another service will work. Repeat after a short interval and record failures too.
+## Choose a task from the original list
 
-**Original OpenRouter question** · Multiple CDN addresses can describe the receiving side. They do not establish that the sender’s public IP rotated. Compare exit observations separately and leave the service’s internal decision unknown.
+Use an account you already have. The examples below are proposed checks, not claims that a service is available in a particular region. Skip unavailable services. No resource creation, paid requests or uploads are needed.
 
-Keep account details, raw IPs and credentials out of this public notebook.
+| Service | Read-only action | Evidence of success |
+| --- | --- | --- |
+| Azure | Open an existing resource group | Expected resource list appears |
+| Oracle Cloud | Open an existing compartment’s instance list | Correct region and list load |
+| GCP | Open the project picker | Expected project is listed |
+| AWS | Open the EC2 instances view | Correct account and region load |
+| OpenRouter | Open the public model catalog | A search returns the expected model |
+| Roboflow | Open an existing workspace | Project names appear |
+| Antigravity | Open an existing project and a view that needs a live connection | Record the exact online view and its response |
+
+**No account?** Use [example.com](https://example.com/) as a low-cost page check. Its success only covers that visit. For an offline exercise, use the practice log below.
+
+## Compare A → B → A
+
+Keep the same device, app, account, task and approximate time window. Pick one change such as Wi-Fi versus mobile data with the VPN setting fixed. Changing networks can also change the route and resolver, so the comparison cannot isolate those effects by itself.
+
+| Trial | Condition | Homepage | Task | Time or error |
+| --- | --- | --- | --- | --- |
+| 1 | A · Wi-Fi | Loaded | Failed | Timeout at 15 s |
+| 2 | B · Mobile | Loaded | Completed | 4 s |
+| 3 | A · Wi-Fi | Loaded | Failed | Timeout at 15 s |
+
+<details>
+<summary>What result should go in my notebook?</summary>
+
+“The homepage loaded in all three trials. The task failed in both Wi-Fi trials and finished once on mobile. Repeat at another time and inspect the failing request.” The data do not identify the ISP, DNS or a website policy as the cause.
+
+</details>
+
+## Check stability
+
+Repeat a few ordinary visits at different times. Count successes out of all attempts. If four tasks finish in 2, 3, 3 and 4 seconds and a fifth times out, report **4/5 completed, median 3 seconds among successes, one timeout**. Reporting only the 3 seconds hides a failure.
+
+**Original OpenRouter question** · Record the difference between a CDN destination, an exit observed by a separate checker and what the service itself reports. Several destinations can serve one source address. [Review the location case](../03-Hyper-VPN/Checkpoint.md#e-location)
+
+[Next · Compare speed and stability](Performance.md)

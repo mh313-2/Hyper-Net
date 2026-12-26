@@ -1,8 +1,21 @@
-[← Study map](../)
-
-[Original test list](Real-tests.md) · [DNS and Shecan](../06-DNS-and-Shecan/)
+[Study map](../) · [Original topics](../Topics.md)
 
 # 04 · Testing
+
+**The VPN is green. The speed test looks great. Why does my call keep freezing?**
+
+Each test checks one part of a connection. Start with the task you care about and write down what success looks like.
+
+| My question | Try this | Evidence to keep |
+| --- | --- | --- |
+| What did the app actually test? | [Automatic checks and real tasks](Real-tests.md) | Target, task and result |
+| Is the connection steady? | [Ping, jitter and throughput](Performance.md) | Typical delay, spikes and missing replies |
+| Which connection would I choose? | [Offline comparison lab](Compare.html) | Compare two short runs on one scale |
+| Why do DNS results disagree? | [Trace a disagreement](DNS.md) | Name, record type, resolver and time |
+| What can a website see? | [Read the original test tools](Tools.md) | Observed values versus estimates |
+| Can I interpret a mixed result? | [Five predictions](Checkpoint.md) | One conclusion and one uncertainty |
+
+**Using the offline lab** · Open [Compare.html](Compare.html) on GitHub, download the raw file and open the saved file in a browser with JavaScript enabled. Start with the built-in samples or enter your own times. No installation, network calls or saved history. The [worked example](Performance.md) is also readable directly on GitHub.
 
 ## A page won’t open. What should I check first?
 
@@ -45,4 +58,4 @@ No. The networks may use different DNS resolvers, routes or public IP addresses.
 
 **For slow pages** · Latency is delay. Ping measures the time for a message to travel to a destination and back. Throughput is how much data arrives per second. A quick ping alone cannot tell you whether a page will load.
 
-[Repeat the DNS experiment](../02-Hands-On/) · [Back to the map](../)
+[Next · Real Test ⭐](Real-tests.md) · [Back to the map](../)

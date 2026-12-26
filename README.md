@@ -30,6 +30,8 @@ flowchart TD
 
 [VPN says connected but a site fails? Choose a symptom](03-Hyper-VPN/Checkpoint.md)
 
+[Compare two connections in the offline lab](04-Testing/Compare.html) · [How to use it](04-Testing/)
+
 ## Pick a route through the map
 
 - **Fill a gap** · [DNS](01-Foundation/02-DNS.md) → [lookup](02-Hands-On/) → [Shecan](06-DNS-and-Shecan/).

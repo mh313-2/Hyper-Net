@@ -167,13 +167,13 @@ All 171 folder names from the ZIP, including empty branches. Use Find to locate 
 
 [Open branch](04-Testing/)
 
-- `Auto Connection Test` · [note](04-Testing/Real-tests.md)
-- `browserleaks.com` · [note](04-Testing/Real-tests.md)
-- `dnschecker.org` · [note](04-Testing/Real-tests.md)
-- `fv.pro` · [note](04-Testing/Real-tests.md)
-- `iphey. com ⭐️` · [note](04-Testing/Real-tests.md)
-- `IPleak. net ⭐️` · [note](04-Testing/Real-tests.md)
-- `privacytests.org` · [note](04-Testing/Real-tests.md)
+- `Auto Connection Test` · [lesson](04-Testing/Real-tests.md)
+- `browserleaks.com` · [note](04-Testing/Tools.md)
+- `dnschecker.org` · [lesson](04-Testing/DNS.md)
+- `fv.pro` · [question](04-Testing/Tools.md)
+- `iphey. com ⭐️` · [note](04-Testing/Tools.md)
+- `IPleak. net ⭐️` · [note](04-Testing/Tools.md)
+- `privacytests.org` · [note](04-Testing/Tools.md)
 - `Real Test ⭐️` · [lesson](04-Testing/Real-tests.md)
   - `Antigravity` · [question](04-Testing/Real-tests.md)
   - `AWS` · [question](04-Testing/Real-tests.md)
@@ -182,7 +182,7 @@ All 171 folder names from the ZIP, including empty branches. Use Find to locate 
   - `openrouter. ai` · [question](04-Testing/Real-tests.md)
   - `Oracle` · [question](04-Testing/Real-tests.md)
   - `Roboflow` · [question](04-Testing/Real-tests.md)
-- `SpeedTest. net` · [note](04-Testing/Real-tests.md)
+- `SpeedTest. net` · [lesson](04-Testing/Performance.md)
 - `untitled folder` · [question](04-Testing/)
 
 ## 5. Residential IP ⭐️

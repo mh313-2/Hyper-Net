@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Compare two connections · Hyper-Net</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ec;color:#142e34;font:16px/1.55 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px 5%}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #bacbc6;padding-bottom:12px;font:bold 13px monospace;letter-spacing:1px}h1{font-size:clamp(30px,5vw,50px);letter-spacing:-.04em;line-height:1.1;margin:30px 0 12px}h2{font-size:20px;margin:0 0 10px}p{margin:8px 0 16px}button,textarea{font:inherit;border:1px solid #829b99;border-radius:8px;color:inherit;background:white}button{padding:9px 14px;cursor:pointer;font-weight:600}button:hover{background:#e2f3ed}button:focus-visible,textarea:focus-visible{outline:3px solid #aa4b21}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin:20px 0}article{background:white;border-radius:15px;padding:18px;border-top:5px solid var(--ink);min-width:0}textarea{width:100%;padding:10px;resize:vertical;font-family:monospace;background:#fafbf9}small{font-size:14px;color:#476268}dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}dt{font-size:13px;color:#476268}dd{margin:0;font-weight:700;font-size:20px;overflow-wrap:anywhere}.plot{height:104px;display:flex;align-items:end;gap:3px;border-bottom:1px solid #9cada6;background:linear-gradient(transparent 49%,#e1eae5 50%,transparent 51%)}.plot i{background:var(--ink);flex:1;border-radius:3px 3px 0 0}.plot .miss{height:13px;background:repeating-linear-gradient(135deg,#b33832 0 3px,#fff 3px 5px)}#result{background:#153e40;color:#fff;padding:18px;border-radius:12px;margin:14px 0}summary{cursor:pointer;font-weight:700}label{display:block;font-weight:700;color:var(--ink);margin-bottom:8px}details{margin:17px 0}code{background:#e6ede9;padding:2px 5px}
+</style>
+<main><header><span>HYPER-NET / 04</span><span>OFFLINE LAB · 01</span></header>
+<h1>Which connection would you choose?</h1>
+<p>Compare round-trip times from the same destination in milliseconds. Enter one number per reply and <code>x</code> for each timeout. Separate attempts with spaces or commas. Up to 60 attempts per side.</p>
+<nav><button id="demo">Fast or steady?</button><button id="spike">One big spike</button><button id="clear">Clear samples</button></nav>
+<div id="grid"></div>
+<small id="scale"></small>
+<div id="result" role="status"></div>
+<details><summary>How are these numbers calculated?</summary>
+<p>The median is the middle successful time, averaging the middle pair when needed. The peak is the longest reply. The timeout rate counts missing replies out of all attempts.</p>
+<p>For a simple jitter estimate, average the absolute change between neighboring replies. Skip pairs touching a timeout. For <code>20 30 x 90 94</code>, only 10 and 4 count, giving 7 ms. Other tools can use different definitions.</p></details>
+<details><summary>What should I try next?</summary><p>For a call, pay attention to spikes and missing replies. For downloads, measure throughput separately. Repeat with the same destination and compare the actual task. A timeout can mean the destination limits replies.</p></details>
+<small>Practice data only until you replace it. This page sends no probes, stores no entries and makes no network requests. Reloading resets the examples.</small></main>
+<script>
+const el=id=>document.getElementById(id)
+const sides=['A','B']
+for(const id of sides){
+ const box=document.createElement('article')
+ box.style.setProperty('--ink',id==='A'?'#087364':'#925016')
+ box.innerHTML='<label for="'+id+'">Connection '+id+'</label><textarea rows="3" spellcheck="false" id="'+id+'"></textarea><div id="chart'+id+'" class="plot" aria-hidden="true"></div><div id="stats'+id+'"></div>'
+ el('grid').append(box)
+ el(id).oninput=update
+}
+function parse(raw){
+ if(!raw.trim())return null
+ const tokens=raw.trim().split(/[ ,\n\t\r]+/)
+ if(tokens.length>60||tokens.some(v=>!/^([0-9]+(\.[0-9]+)?|x)$/i.test(v)||Number(v)>600000))return false
+ const a=tokens.map(v=>/^x$/i.test(v)?null:Number(v)),ok=a.filter(v=>v!==null).sort((a,b)=>a-b),n=ok.length
+ const dif=[]
+ for(let i=1;i<a.length;i++)if(a[i]!==null&&a[i-1]!==null)dif.push(Math.abs(a[i]-a[i-1]))
+ return {a,n,median:n?(ok[Math.floor(n/2)]+ok[Math.floor((n-1)/2)])/2:null,peak:n?ok[n-1]:null,rate:(a.length-n)/a.length,j:dif.length?dif.reduce((a,b)=>a+b,0)/dif.length:null}
+}
+const fmt=x=>x===null?'—':Number(x.toFixed(2))+' ms'
+function update(){
+ const data=sides.map(id=>parse(el(id).value)),top=Math.max(1,...data.map(d=>d&&d.peak||0))
+ el('scale').textContent='Left to right in input order. Both charts use 0 to '+top+' ms. Stripes mark timeouts. A dash means insufficient replies.'
+ sides.forEach((id,k)=>{
+  const d=data[k],chart=el('chart'+id),stats=el('stats'+id)
+  chart.replaceChildren()
+  if(!d){stats.textContent=d===false?'Check input. Use 0–600000 ms, decimal points or x, up to 60 values.':'Enter a sample above.';return}
+  for(const v of d.a){const bar=document.createElement('i');if(v===null)bar.className='miss';else bar.style.height=Math.max(2,v/top*100)+'%';bar.title=v===null?'Timeout':fmt(v);chart.append(bar)}
+  stats.innerHTML='<dl>'+[['Median',fmt(d.median)],['Peak',fmt(d.peak)],['Jitter estimate',fmt(d.j)],['Timeouts',(d.a.length-d.n)+'/'+d.a.length+' · '+Number((100*d.rate).toFixed(1))+'%']].map(r=>'<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>').join('')+'</dl>'
+ })
+ const [a,b]=data
+ const compare=(key,label)=>a[key]===null||b[key]===null?'Insufficient data for '+label+'.':a[key]===b[key]?'Equal '+label+'.':(a[key]<b[key]?'A':'B')+' has lower '+label+'.'
+ el('result').textContent=!a||!b?'Enter two valid samples to compare.':!a.n||!b.n?'At least one sample has no replies. Check the target before comparing delays.':[compare('median','median delay'),compare('j','jitter estimate'),compare('rate','timeout rate'),a.a.length!==b.a.length?'Sample sizes differ.':'','These results describe only this run.'].join(' ')
+}
+function pair(a,b){el('A').value=a;el('B').value=b;update()}
+el('demo').onclick=()=>pair('20 21 19 x 20 140 21 20 19 20','36 35 36 37 36 35 36 37 36 36')
+el('spike').onclick=()=>pair('25 25 25 225 25','25 25 25 25 25')
+el('clear').onclick=()=>{pair('','');el('A').focus()}
+el('demo').click()
+</script></html>
