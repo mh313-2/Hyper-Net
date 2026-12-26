@@ -197,9 +197,9 @@ The seven groups below preserve the initial order. Their links lead into the ten
 
 ## 7. Other Tools to study
 
-[Open branch](10-Other-Tools/)
+[Open branch](10-Other-Tools/) · [Diagnostics](10-Other-Tools/Diagnostics.md) · [Free residential IP](10-Other-Tools/Residential.md)
 
 - `Blackdey` · [question](10-Other-Tools/)
 - `MLM VPN` · [question](10-Other-Tools/)
 - `PattNG` · [question](10-Other-Tools/)
-- `White DNS Ecosystem` · [question](10-Other-Tools/)
+- `White DNS Ecosystem` · [note](10-Other-Tools/DNS-tools.md)

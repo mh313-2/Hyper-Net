@@ -1,21 +1,22 @@
 [Study map](../) · [Original headings](../Topics.md)
 
-# 10 · Other tools to study
+# 10 · VPN & networking ecosystem
 
-Keep the original names until the exact project and version are confirmed. These are open questions.
+**Start with the problem, then choose a tool.** Keep the VPN you need connected during diagnosis.
 
-| Tool | First question |
-| --- | --- |
-| PattNG | Which project or package does this name identify? |
-| White DNS Ecosystem | Which part handles name resolution? Does anything else change? |
-| MLM VPN | Which traffic follows the selected mode? |
-| Blackdey | Where is the official description, and what can I independently observe? |
+| Priority | Start here | Question |
+| --- | --- | --- |
+| ⭐⭐⭐⭐⭐ | [Diagnostic tools](Diagnostics.md) | Which part of this visit failed? |
+| ⭐⭐⭐⭐⭐ | [Shecan, Smart DNS and WhiteDNS](DNS-tools.md) | Does the tool change an answer or carry traffic? |
+| ⭐⭐⭐⭐⭐ | [Free residential IP](Residential.md) | Who supplies the connection, and what is actually free? |
+| ⭐ | [Cloudflare WARP](https://developers.cloudflare.com/warp-client/known-issues-and-faq/) | WARP uses Cloudflare egress for tunneled traffic. It does not supply a home broadband address. |
 
-## One card per observation
+## VPN clients
 
-- [ ] Record the official source, version and selected mode.
-- [ ] Predict what should change for DNS, browser traffic and other apps.
-- [ ] Repeat [one real test](../09-Testing/Real-tests.md) before and after.
-- [ ] Separate **observed**, **claimed** and **unknown**.
+A client is the app. A profile supplies connection details. The server and its onward route determine what the destination sees. Two clients using the same exit can show the same public address. [Read a profile](../05-Hyper-VPN/Profiles.md) before comparing apps.
 
-A provider name in a menu is a clue. It cannot establish which software or servers handled a request.
+Keep **PattNG, MLM VPN and Blackdey** as case studies until the exact projects and versions are identified. A menu label alone cannot establish the engine or network operator.
+
+**Mesh VPNs** matter here only for [using your own remote device as an exit](Residential.md). Skip this if you have no such device.
+
+[Record one real task](../09-Testing/Dashboard.md)

@@ -48,7 +48,7 @@ The numbers organize the shelf. Follow any question across chapters.
 | [07 · DNS & Shecan](07-DNS-and-Shecan/) | What changes when a resolver changes? |
 | [08 · Privacy and leaks](08-Privacy-and-Leaks/) | Did traffic leave the route I intended? |
 | [09 · Testing and diagnostics](09-Testing/) | How often can I finish a real task? |
-| [10 · Other tools](10-Other-Tools/) | What can I verify about a tool’s behavior? |
+| [10 · VPN & networking ecosystem](10-Other-Tools/) | Which diagnostic, DNS or residential connection option fits my problem? |
 
 ## Three ways to study
 
