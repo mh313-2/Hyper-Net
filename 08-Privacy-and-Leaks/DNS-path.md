@@ -42,3 +42,5 @@ Yes. A cached answer or an existing browser connection can avoid another lookup.
 **Private worksheet** · Record the intended resolver, the browser’s actual setting, the observed resolver and route confidence. Use “unknown” for any missing field. Keep the VPN active and leave settings unchanged while observing.
 
 [Firefox DNS settings](https://support.mozilla.org/en-US/kb/dns-over-https) · [DoH standard](https://www.rfc-editor.org/rfc/rfc8484.html) · [Next · Browser clues](Browser.md)
+
+[What changes if the VPN and browser choose different resolvers?](../07-DNS-and-Shecan/Shecan.md)

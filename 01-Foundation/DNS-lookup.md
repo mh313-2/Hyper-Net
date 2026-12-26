@@ -67,3 +67,5 @@ A recursive resolver can answer on behalf of a client without being the authorit
 </details>
 
 [What happens after DNS?](04-The-web.md) · [Shecan and encrypted DNS](../07-DNS-and-Shecan/) · [DNS reference](https://www.rfc-editor.org/rfc/rfc1034.html)
+
+[Follow a cached answer across two resolvers](../07-DNS-and-Shecan/Cache.md)

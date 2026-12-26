@@ -192,7 +192,7 @@ The seven groups below preserve the initial order. Their links lead into the ten
 
 ## 6. DNS & Shecan ⭐️
 
-[Open branch](07-DNS-and-Shecan/)
+[Open branch](07-DNS-and-Shecan/) · [Smart DNS](07-DNS-and-Shecan/Smart-DNS.md) · [Shecan FAQ study guide](07-DNS-and-Shecan/Shecan.md) · [Case lab](07-DNS-and-Shecan/Lab.md)
 
 
 ## 7. Other Tools to study

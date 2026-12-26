@@ -2,40 +2,36 @@
 
 # 07 · DNS & Shecan ⭐
 
-**What changes if I switch DNS?** Start with the [DNS lookup](../01-Foundation/02-DNS.md). Then separate the lookup from the connection that follows.
+**How can changing DNS affect one website while an IP checker looks exactly the same?**
+
+Your browser asks for an address for each hostname it needs. A selective DNS service can answer some names differently. Your IP checker may follow its usual path while a request to another name goes elsewhere.
 
 ```mermaid
-sequenceDiagram
- participant B as Browser
- participant R as Resolver
- participant S as Returned endpoint
- B->>R: Which IP goes with this name?
- R-->>B: One or more addresses
- B->>S: Connect using an answer
- S-->>B: Respond to the web request
+flowchart TD
+ A["I open a website"] --> B{"Do I need a fresh address?"}
+ B -->|Yes| C["Ask the active resolver"]
+ B -->|No| D["Use a saved answer or connection"]
+ C --> E["Contact the selected endpoint"]
+ D --> E
+ E --> F["Check HTTPS and request the page"]
+ F --> G{"Did my actual task finish?"}
+ G -->|Yes| H["Record success for this task"]
+ G -->|No| I["Find the first failed request"]
 ```
 
-| Choice | What changes? |
+| My question | Lesson |
 | --- | --- |
-| Different resolver | Who answers. The answer can also change. |
-| DoH or DoT | DNS travels over HTTPS or TLS to a resolver. That resolver still sees the query. |
-| DNS over VPN | The route to the resolver goes through the tunnel. It can also use DoH or DoT. |
-| Browser-specific DNS | The browser may choose a resolver independently of the operating system. |
+| Why am I getting an old answer? | [1 · Recursion and caching](Cache.md) |
+| How can DNS affect a later connection? | [2 · Smart DNS, proxies and VPNs](Smart-DNS.md) |
+| What does Shecan actually document? | [3 · Read the provider’s claims](Shecan.md) |
+| Can I check my understanding while keeping the VPN on? | [4 · Follow a three-host visit](Lab.md) |
 
-[Shecan](https://shecan.ir/) lists selected services it supports. Treat coverage as a service claim. A changed DNS answer alone cannot tell you how its internal network works or whether unrelated traffic changed routes.
+## Where this fits in Hyper-Net
 
-## One comparison
+**Stage 1 · Local access.** Shecan says domestic filtering remains in place. Keep your required VPN active during these lessons.
 
-- [ ] Pick one listed service and one unrelated site as a control.
-- [ ] Record the current DNS setting, lookup results and whether each page loads.
-- [ ] If already using Shecan, compare with your usual resolver on the same network. Keep the VPN state fixed. Restore the original setting afterward.
-- [ ] Record browser DNS settings and possible cached answers.
+**Stage 2 · Destination access.** A service may load its homepage, use a second hostname for login and request data from a third. Track the exact action that failed. A DNS answer cannot grant account permissions.
 
-<details>
-<summary>Both sites opened and the addresses changed. Did my public IP change?</summary>
+**Quick path** · [First DNS lookup](../01-Foundation/DNS-lookup.md) → [resolver versus route](../08-Privacy-and-Leaks/DNS-path.md) → [one failed button](../04-Destination-Access/Request-trace.md).
 
-The lookup describes destinations. Check your public source address separately. CDNs can return different answers even when your public IP stays the same.
-
-</details>
-
-[Run the first experiment](../02-Hands-On/) · [Review leaks](../08-Privacy-and-Leaks/)
+[Shecan FAQ in Persian](https://shecan.ir/faq/) · [Record a real visit](../09-Testing/Dashboard.md)
