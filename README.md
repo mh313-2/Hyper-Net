@@ -6,9 +6,9 @@ I use a VPN because of local censorship. **Can I finish the task I came for, eve
 
 **Start here** · [What would a better connection actually fix?](04-Destination-Access/What-to-test.md) Check eligibility before comparing networks.
 
-**[Architecture Atlas](Architecture-Atlas.html)** · [Download the interactive HTML](https://github.com/mh313-2/Hyper-Net/raw/refs/heads/main/Architecture-Atlas.html) and open it in a browser. Trace a visit, select a component or compare any two of 11 designs.
+**[Open the interactive Architecture Atlas](https://mh313-2.github.io/Hyper-Net/)** · [Download the offline copy](https://github.com/mh313-2/Hyper-Net/raw/refs/heads/main/Architecture-Atlas.html). Trace a visit, select a component or compare any two of 11 designs.
 
-[![Two-server relay with separate entry and exit, DNS and session branches](Atlas-preview.svg)](Architecture-Atlas.html)
+[![Two-server relay with separate entry and exit, DNS and session branches](Atlas-preview.svg)](https://mh313-2.github.io/Hyper-Net/)
 
 ## Two stages of one visit
 
