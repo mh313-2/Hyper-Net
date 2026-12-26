@@ -22,13 +22,18 @@ def title(p):
     return escape(unescape(name.replace('**','').replace(chr(96),'').split(' · Hyper-Net')[0]))
 
 def route(p):
-    if p == atlas:
+    if p == home:
         return 'index.html'
+    if p == atlas:
+        return 'atlas/index.html'
     # Keep the extension so Dashboard.md and Dashboard.html never collide.
     return 'lessons/' + quote(str(p)) + ('.html' if p.suffix.lower()=='.md' else '')
 
 def relative(p, dest):
-    return os.path.relpath(dest, os.path.dirname(route(p)) or '.')
+    path = os.path.relpath(dest, os.path.dirname(route(p)) or '.')
+    if dest in ('index.html','atlas/index.html'):
+        return path.removesuffix('index.html') or './'
+    return path
 
 def link(p, dest):
     u = urlsplit(unescape(dest))
@@ -87,6 +92,7 @@ for p in docs:
     parts = dict(renderer=relative(p,'mermaid.min.js'), title=title(p), nav=navigation(p), article=body, origin=repo+'/blob/main/'+quote(str(p)),
                  home=relative(p,route(home)), atlas=relative(p,route(atlas)), repo=repo)
     save(route(p),re.sub(r'@@(\w+)@@', lambda m:parts[m[1]],template))
-save('lessons/index.html','<meta http-equiv="refresh" content="0;url=README.md.html"><a href="README.md.html">Study map</a>')
-save('lessons/Architecture-Atlas.html','<meta http-equiv="refresh" content="0;url=../"><a href="../">Atlas</a>')
+# Preserve the previous reader addresses and standalone Atlas shortcut.
+for name, dest in [('index.html','../'), ('README.md.html','../'), ('Architecture-Atlas.html','../atlas/')]:
+    save('lessons/'+name, f'<meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Open Hyper-Net</a>')
 print('Published', len(docs), 'documents')

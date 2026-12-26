@@ -2,7 +2,7 @@
 
 # Who is the intermediary working for?
 
-[Explore the Architecture Atlas](https://mh313-2.github.io/Hyper-Net/) · Compare forward proxy and reverse proxy to see who chooses the intermediary.
+[Explore the Architecture Atlas](https://mh313-2.github.io/Hyper-Net/atlas/) · Compare forward proxy and reverse proxy to see who chooses the intermediary.
 
 ```mermaid
 flowchart LR

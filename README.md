@@ -1,6 +1,6 @@
 # Hyper-Net
 
-[**Read the lessons online**](https://mh313-2.github.io/Hyper-Net/lessons/) · [Interactive Atlas](https://mh313-2.github.io/Hyper-Net/)
+[**Read the lessons online**](https://mh313-2.github.io/Hyper-Net/) · [Interactive Atlas](https://mh313-2.github.io/Hyper-Net/atlas/)
 
 I use a VPN because of local censorship. **Can I finish the task I came for, even when the tunnel is working?**
 
@@ -8,9 +8,9 @@ I use a VPN because of local censorship. **Can I finish the task I came for, eve
 
 **Start here** · [What would a better connection actually fix?](04-Destination-Access/What-to-test.md) Check eligibility before comparing networks.
 
-**[Open the interactive Architecture Atlas](https://mh313-2.github.io/Hyper-Net/)** · [Download the offline copy](https://github.com/mh313-2/Hyper-Net/raw/refs/heads/main/Architecture-Atlas.html). Trace a visit, select a component or compare any two of 11 designs.
+**[Open the interactive Architecture Atlas](https://mh313-2.github.io/Hyper-Net/atlas/)** · [Download the offline copy](https://github.com/mh313-2/Hyper-Net/raw/refs/heads/main/Architecture-Atlas.html). Trace a visit, select a component or compare any two of 11 designs.
 
-[![Two-server relay with separate entry and exit, DNS and session branches](Atlas-preview.svg)](https://mh313-2.github.io/Hyper-Net/)
+[![Two-server relay with separate entry and exit, DNS and session branches](Atlas-preview.svg)](https://mh313-2.github.io/Hyper-Net/atlas/)
 
 ## Two stages of one visit
 
