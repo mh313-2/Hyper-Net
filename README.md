@@ -31,7 +31,7 @@ flowchart TD
 
 [Practice · Three websites, one VPN session](06-IP-Intelligence/Case-lab.md) · [Read a sample IP report](06-IP-Intelligence/Report.md)
 
-[DNS & Shecan · Provider claims](07-DNS-and-Shecan/Shecan.md) · [Practice tracing a three-host website](07-DNS-and-Shecan/Lab.md)
+[Shecan vs Smart DNS vs WhiteDNS](10-Other-Tools/DNS-tools.md) · [Practical comparison](07-DNS-and-Shecan/Compare.md)
 
 ## Ten chapters
 

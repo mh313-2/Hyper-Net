@@ -26,6 +26,8 @@ flowchart TD
 | What does Shecan actually document? | [3 · Read the provider’s claims](Shecan.md) |
 | Can I check my understanding while keeping the VPN on? | [4 · Follow a three-host visit](Lab.md) |
 
+[Compare Shecan, Smart DNS and WhiteDNS](../10-Other-Tools/DNS-tools.md) · [WhiteDNS source walkthrough](WhiteDNS.md) · [Practical test](Compare.md)
+
 ## Where this fits in Hyper-Net
 
 **Stage 1 · Local access.** Shecan says domestic filtering remains in place. Keep your required VPN active during these lessons.

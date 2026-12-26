@@ -47,3 +47,5 @@ Record only the Amazon action that finished. AWS uses different services, accoun
 If the service responds with a specific missing permission, rate limit or eligibility notice, follow that message first. If a single hostname cannot resolve, record the DNS error for that hostname. A generic 403 leaves the cause open.
 
 [Next · Three-host exercise](Lab.md) · [Account and policy messages](../04-Destination-Access/Eligibility.md)
+
+[Compare with WhiteDNS Android](WhiteDNS.md) · [Practical test](Compare.md)

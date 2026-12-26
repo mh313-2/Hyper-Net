@@ -1,31 +1,25 @@
-[Chapter 10](./) · [DNS & Shecan](../07-DNS-and-Shecan/)
+[Chapter 10](./) · [DNS basics](../07-DNS-and-Shecan/) · [Practical test](../07-DNS-and-Shecan/Compare.md)
 
-# Same word, different jobs
+# Shecan, Smart DNS and WhiteDNS
 
-| Tool or mode | What DNS does | What to ask |
+**Smart DNS is a design. Shecan describes a selective DNS service. WhiteDNS Android is a multi-engine tunneling app.** The word DNS describes different jobs here.
+
+| | How it works | Main limitation |
 | --- | --- | --- |
-| Ordinary DNS | Finds records for names | Did the exact hostname resolve? |
-| DoH / DoT | Encrypts the query to the resolver | Which resolver received it? |
-| Smart DNS | Can return a different destination for selected names | Which hostname is covered? |
-| Shecan | Describes selective handling of covered domains through DNS | Did the homepage, sign-in and API each work? |
-| WhiteDNS Android | Offers DNS tunneling and other engines through proxy or VPN modes | Which engine and app scope were active? |
+| [Smart DNS](../07-DNS-and-Shecan/Smart-DNS.md) | A resolver can return an intermediary’s address for selected names. The app then connects there. | Each required hostname matters. An app using another resolver or a saved address may take a different path. |
+| [Shecan](../07-DNS-and-Shecan/Shecan.md) | The provider says DNS directs covered traffic through its servers while other traffic follows its usual route. | Domestic filtering remains. The country seen for covered visits can vary. The exact backend is unverified. |
+| [WhiteDNS Android](../07-DNS-and-Shecan/WhiteDNS.md) | The client accepts local proxy traffic or captures selected Android traffic. A profile selects the engine. DNS tunneling can carry data in DNS messages. | Depends on the engine, compatible server and network. Android VPN mode can replace an existing VPN in that profile. |
 
 ```mermaid
 flowchart TD
- A["What job does DNS do?"] --> B["Smart DNS · give an address"]
- A --> C["DNS tunneling · carry data"]
- B --> D["App connects to the returned destination"]
- C --> E["Tunnel peer receives the encoded data"]
+ A["Where does DNS enter the picture?"] --> B["Selective DNS answer"]
+ A --> C["DNS tunnel mode"]
+ B --> D["Browser gets an endpoint address"]
+ D --> E["Separate HTTPS connection"]
+ C --> F["Client carries data in DNS exchanges"]
+ F --> G["Tunnel server forwards traffic"]
 ```
 
-**The useful distinction** · In the first design DNS supplies directions. In the second, DNS messages themselves can carry tunnel data. A multi-engine app can also offer other transports.
+**For your two stages** · If the tunnel already works and one site refuses a task, identify the failing request first. A DNS timeout, a verification loop and a named account-permission error call for different checks. None of these tools guarantees residential egress or account eligibility.
 
-- [Shecan’s FAQ](https://shecan.ir/faq/) says domestic filtering remains in place and the country used for covered traffic may vary. [Read the provider claims](../07-DNS-and-Shecan/Shecan.md).
-- [WhiteDNS Android](https://github.com/WhiteDNS/WhiteDNS-Android) documents local proxy and Android VPN modes. This is the public project used for this comparison. The original folder name alone cannot confirm the exact build you had in mind.
-
-<details>
-<summary>Does either name guarantee a residential exit?</summary>
-
-No. The resolver, tunnel transport and exit network are separate properties. [Follow the address](../06-IP-Intelligence/Addresses.md).
-
-</details>
+[Run a VPN-on comparison →](../07-DNS-and-Shecan/Compare.md)

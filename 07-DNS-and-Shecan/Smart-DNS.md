@@ -18,6 +18,8 @@ flowchart TD
 
 The arrows describe logical destinations. Your VPN can still carry the device’s outgoing traffic on either branch.
 
+**A public implementation** · [SniDust](https://github.com/Seji64/SniDust) pairs dnsdist for DNS handling with Nginx for proxying. This illustrates how two components can split the work. Shecan’s FAQ does not identify its internal software stack.
+
 ## Four controls that can coexist
 
 | Mechanism | What it controls | What it leaves open |
