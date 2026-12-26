@@ -19,7 +19,7 @@ Each test checks one part of a connection. Start with the task you care about an
 | What can a website see? | [Read the original test tools](Tools.md) | Observed values versus estimates |
 | Can I interpret a mixed result? | [Five predictions](Checkpoint.md) | One conclusion and one uncertainty |
 
-**Using the offline lab** · Open [Compare.html](Compare.html) on GitHub, download the raw file and open the saved file in a browser with JavaScript enabled. Start with the built-in samples or enter your own times. No installation, network calls or saved history. The [worked example](Performance.md) is also readable directly on GitHub.
+**Using the offline lab** · Open [Compare.html](Compare.html) in your browser. On GitHub, download the raw file for offline use. Start with the built-in samples or enter your own times. No installation, network calls or saved history. The [worked example](Performance.md) is also readable directly on GitHub.
 
 ## A page won’t open. What should I check first?
 

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@title@@ · Hyper-Net</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#183336;font:16px/1.65 system-ui,sans-serif}header{background:#102f32;position:sticky;top:0;z-index:2}header div,main{width:min(1160px,94%);margin:auto;display:flex;gap:24px}header div{align-items:center;height:60px}header a{color:#acf1d9;text-decoration:none;font-size:14px}header a:first-child{font-weight:800;letter-spacing:2px;color:white;margin-right:auto}
+main{align-items:start;gap:5%}nav{width:27%;position:sticky;top:60px;max-height:calc(100vh - 60px);overflow:auto;padding:26px 10px 40px 0;font-size:14px}
+a{color:#006957;text-underline-offset:3px}a:hover{text-decoration:underline}nav a,summary{display:block;padding:7px 10px;border-radius:7px;text-decoration:none}summary{cursor:pointer;display:list-item;font-weight:650}nav a[aria-current],nav a:hover,summary:hover{background:#def0e7}nav details a{padding-left:24px}nav details{border-top:1px solid #dbe1dc;margin-top:4px;padding-top:4px}
+input,button{padding:11px;border:1px solid #bdcfca;background:white;border-radius:8px;color:inherit;font:inherit}input{width:100%;font-size:16px;margin-bottom:12px}button{display:none;cursor:pointer}
+article{width:68%;max-width:790px;padding:26px 0 80px;overflow-wrap:anywhere}article>:first-child{margin-top:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.23;scroll-margin-top:80px}h1{font-size:clamp(30px,4vw,44px)}h2{margin-top:1.6em;font-size:24px}img{max-width:100%;border-radius:12px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:440px}td,th{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid #d6e0d9}th{background:#e3efe8}pre,code{background:#e9efe9;border-radius:5px}pre{padding:16px}pre.mermaid{text-align:center;background:white}pre.mermaid svg{min-width:min(420px,100%)}blockquote{margin:20px 0;padding-left:18px;border-left:4px solid #69baa3}footer{margin-top:40px;border-top:1px solid #cddad6;padding-top:16px;font-size:14px}
+@media(max-width:800px){header div{gap:14px}header a:first-child{font-size:12px}button{display:block;padding:6px 9px;font-size:14px}main{display:block;width:91%}nav{display:none;background:#fafbf7;width:100%;padding:14px 0;position:static}nav.open{display:block}article{width:100%;padding-top:18px}nav.open+article{display:none}}
+</style></head>
+<body><header><div><a href="@@home@@">HYPER-NET</a><button aria-controls="shelf" aria-expanded="false">Lessons</button><a href="@@atlas@@">Atlas ↗</a><a href="@@repo@@">GitHub</a></div></header>
+<main><nav id="shelf"><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson">@@nav@@<p hidden>No matching lessons</p></nav>
+<article>@@article@@<footer><a href="@@origin@@">View source on GitHub</a></footer></article></main>
+<script>
+const nav=document.querySelector('nav'),button=document.querySelector('button'),input=nav.querySelector('input')
+button.onclick=()=>{button.setAttribute('aria-expanded',nav.classList.toggle('open'));window.scrollTo(0,0)}
+input.oninput=()=>{
+ const q=input.value.trim().toLowerCase()
+ for(const a of nav.querySelectorAll('a'))a.style.display=a.textContent.toLowerCase().includes(q)?'':'none'
+ for(const d of nav.querySelectorAll('details')){
+  d.hidden=![...d.querySelectorAll('a')].some(a=>!a.style.display)
+  d.open=q?true:!!d.querySelector('[aria-current]')
+ }
+ nav.querySelector('p').hidden=Array.from(nav.querySelectorAll('a')).some(a=>!a.style.display)
+}
+</script>
+<script type="module">
+const graphs=document.querySelectorAll('pre.mermaid')
+if(graphs.length){
+ const {default:mermaid}=await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
+ mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'neutral'})
+ for(const el of graphs){
+  const raw=el.textContent
+  try{el.textContent=raw;await mermaid.run({nodes:[el]})}catch{el.textContent=raw}
+ }
+}
+</script></body></html>

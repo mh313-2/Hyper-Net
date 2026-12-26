@@ -2,7 +2,7 @@
 
 # Private visit log
 
-[Open Dashboard.html on GitHub](Dashboard.html), download the raw file and open the saved HTML in a browser. The page works offline. It sends no requests to the services and never asks for credentials.
+[Open the dashboard](Dashboard.html). On GitHub, download the raw file to use it offline. The page works offline. It sends no requests to the services and never asks for credentials.
 
 1. Choose one [repeatable task per service](Service-cases.md). Keep the VPN connected as usual.
 2. Log one visit, including failures. If you could not tell whether the tunnel stayed connected, choose **Unknown**.

@@ -1,5 +1,7 @@
 # Hyper-Net
 
+[**Read the lessons online**](https://mh313-2.github.io/Hyper-Net/lessons/) · [Interactive Atlas](https://mh313-2.github.io/Hyper-Net/)
+
 I use a VPN because of local censorship. **Can I finish the task I came for, even when the tunnel is working?**
 
 [Free diagnostic toolkit](10-Other-Tools/Diagnostics.md) · [Start with a website that refused me](04-Destination-Access/) · [Record a visit](09-Testing/Dashboard.md) · [Glossary](Glossary.md) · [Original 171 headings](Topics.md)
