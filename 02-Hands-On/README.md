@@ -1,5 +1,7 @@
 [← Study map](../)
 
+[Domains, VPS, SSH, Cloudflare and panels](Infrastructure.md) · [Original headings](../Topics.md)
+
 # 02 · Hands-On
 
 ## Find a website’s address · 5 minutes

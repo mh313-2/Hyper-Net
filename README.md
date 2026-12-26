@@ -1,46 +1,37 @@
 # Hyper-Net
 
-A personal map of how the internet works. Follow one question through the whole notebook.
+My personal networking notebook. **When I open a website, what path does the connection take, who can see what, and how can I check my assumptions?**
 
-**What happens when I open `https://example.com/`?**
+[Original folder map · 171 headings](Topics.md) · [First DNS experiment](02-Hands-On/) · [Original files](Archive/)
 
 ```mermaid
 flowchart TD
-  A["I type example.com"] --> B{"Address already saved?"}
-  B -->|No| C["Ask DNS for an IP address"]
-  C --> D["Connect to the server"]
-  B -->|Yes| D
-  D --> E["Set up an encrypted connection"]
-  E --> F["Request the page"]
-  F --> G["Browser displays the response"]
+ A["01 · Foundation"] --> B["02 · Hands-On"]
+ A --> C["05 · Residential IP"]
+ A --> D["06 · DNS and Shecan"]
+ B --> E["03 · Hyper-VPN"]
+ E --> F["04 · Testing"]
+ C --> F
+ D --> F
+ F --> G["07 · Other tools"]
 ```
 
-This is a simplified first visit. Your router carries traffic along the way. DNS helps find the address, then the browser uses it.
+## Choose a question
 
-## Study map
+| Branch | What I want to understand |
+| --- | --- |
+| [01 · Foundation](01-Foundation/) | How do layers, IPs, ports, DNS, proxies and CDNs fit together? |
+| [02 · Hands-On](02-Hands-On/) | What do I control on a VPS, a domain and a managed service? |
+| [03 · Hyper-VPN](03-Hyper-VPN/) | How do tunnels, filtering, protocols and privacy interact? |
+| [04 · Testing](04-Testing/) | Can I reproduce a problem on a real service? |
+| [05 · Residential IP ⭐](05-Residential-IP/) | How do network ownership, reputation and location differ? |
+| [06 · DNS & Shecan ⭐](06-DNS-and-Shecan/) | What changes when I change my resolver? |
+| [07 · Other tools](07-Other-Tools/) | How can I tell what a tool actually changes? |
 
-| Stop | One question | Try it |
-| --- | --- | --- |
-| **01** [Foundation](01-Foundation/) | How does my device reach a website? | Draw the path from memory. |
-| **02** [Hands-On](02-Hands-On/) | What can I see on my own device? | Look up a real address. |
-| **03** [Hyper-VPN](03-Hyper-VPN/) | What changes when I use a VPN? | Compare two routes. |
-| **04** [Testing](04-Testing/) | Where might a connection be failing? | Change one thing and retest. |
+## Pick a route through the map
 
-### Start here · 10 minutes
+- **Fill a gap** · [DNS](01-Foundation/02-DNS.md) → [lookup](02-Hands-On/) → [Shecan](06-DNS-and-Shecan/).
+- **Compare designs** · [Proxy roles and routes](01-Foundation/05-Architectures.md) → [protocols](03-Hyper-VPN/Protocols.md) → [tests](04-Testing/).
+- **Explain a failed visit** · [Filtering](03-Hyper-VPN/Filtering.md) → [privacy checks](03-Hyper-VPN/Privacy.md) → [IP reputation](05-Residential-IP/).
 
-- [ ] [IP and routers](01-Foundation/01-IP-and-routers.md) · Identify my device and its way out.
-- [ ] [DNS](01-Foundation/02-DNS.md) · Explain how a name becomes an address.
-- [ ] [First experiment](02-Hands-On/) · Find an address for `example.com`.
-
-**Stop here for today** if you can explain why your browser still needs an IP address when you already know the website’s name.
-
-<details>
-<summary>Check my explanation</summary>
-
-A name is convenient for people. IP addresses help networks deliver packets. DNS can supply one or more addresses for a name. The browser can then contact a server at one of those addresses.
-
-</details>
-
----
-
-[Archive](Archive/) holds my original notes, diagrams and screenshots for later. No prerequisites hiding in there.
+Use the [folder map](Topics.md) as a syllabus. A heading can be a question, a hypothesis or a reminder. Follow its study link for context. When adding a new empty topic, write its question in the map so Git keeps it.

@@ -1,5 +1,7 @@
 [← Study map](../)
 
+[Original test list](Real-tests.md) · [DNS and Shecan](../06-DNS-and-Shecan/)
+
 # 04 · Testing
 
 ## A page won’t open. What should I check first?

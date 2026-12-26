@@ -1,5 +1,7 @@
 [← Study map](../)
 
+[Filtering in both directions](Filtering.md) · [Protocols and tunnels](Protocols.md) · [Privacy and leaks](Privacy.md) · [Proxy roles](../01-Foundation/05-Architectures.md) · [Inbound and outbound IPs](../05-Residential-IP/)
+
 # 03 · Hyper-VPN
 
 ## What changes when I switch on a VPN?

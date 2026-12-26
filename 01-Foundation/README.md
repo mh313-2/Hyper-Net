@@ -1,5 +1,19 @@
 [← Study map](../)
 
+## The eight original branches
+
+| Topic | Study question |
+| --- | --- |
+| 1 · OSI layers | Which job belongs to each layer? See the expandable table below. |
+| 2 · [IP](01-IP-and-routers.md) & [ports](03-Packets-and-ports.md) | Which destination and which service? |
+| 3 · [DNS](02-DNS.md) | Where did this address come from? |
+| 4 · [Forward proxy](05-Architectures.md) | Who sends the request for me? |
+| 5 · [Forward vs reverse](05-Architectures.md) | Which side chose the intermediary? |
+| 6 · [CDN, shield and reverse proxy](05-Architectures.md) | Which server receives the connection first? |
+| 7 · [Clean IP, reputation and challenges](../05-Residential-IP/) | Reachable from where, trusted by whom? |
+| 8 · [Architectures and trade-offs](05-Architectures.md) | What does each extra hop change? |
+
+
 # 01 · Foundation
 
 Start with the first two questions. Return for the others after trying a DNS lookup.
