@@ -20,3 +20,5 @@ The verification chart uses visits with stable tunnels and known verification st
 [Four-service dashboard exercise](../04-Destination-Access/Cases.md) · Compare a completed verification, an authorization denial, a sign-in problem and a rate limit.
 
 [Practice logging an unknown tunnel state](../08-Privacy-and-Leaks/Checkpoint.md)
+
+[Choose a fair benchmark](../04-Destination-Access/What-to-test.md). GitHub is available as a separate baseline. Keep restricted services and fictional exercises out of your live comparisons.

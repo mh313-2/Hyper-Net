@@ -7,7 +7,7 @@
 </style>
 <main><header><span>HYPER-NET / 09</span><span>OFFLINE · MANUAL ENTRY</span></header>
 <h1>Did my task finish?</h1>
-<p>Choose one repeatable task per service. Keep the VPN connected. Save your log before closing this page.</p>
+<p>Choose one eligible task per service. Compare results by service. Keep the VPN connected. Save your log before closing this page.</p>
 <form id="form" class="row">
 <label>Service<select id="service"></select></label>
 <label>Tunnel<select id="tunnel"><option>Stable</option><option>Dropped</option><option selected>Unknown</option></select></label>
@@ -23,7 +23,7 @@
 </main>
 <script>
 const $=id=>document.getElementById(id)
-const services=['Amazon retail','AWS','Oracle Cloud','OpenRouter','Azure','GCP','Roboflow','Antigravity']
+const services=['Amazon retail','AWS','Oracle Cloud','OpenRouter','Azure','GCP','Roboflow','Antigravity','GitHub']
 const options=[services,['Stable','Dropped','Unknown'],['Finished','Failed'],['Yes','No','Unknown']]
 function validate(a){
  return Array.isArray(a)&&a.length<=5000&&a.every(r=>Array.isArray(r)&&r.length===5&&Number.isSafeInteger(r[0])&&r[0]>0&&r[0]<8640000000000000&&options.every((values,i)=>values.includes(r[i+1])))

@@ -4,13 +4,15 @@
 
 Keep the VPN connected throughout. Use the same device, browser, account and task across ordinary visits. Record any reconnection. No new accounts, purchases or automated requests are needed. The examples below are practice cases, not measurements of any account.
 
+[Check availability first](../04-Destination-Access/What-to-test.md). For Iran, use GitHub as a baseline and keep Oracle Cloud as a fictional exercise.
+
 ## Choose the action that matters
 
 | Service | Small repeatable task | If it fails, distinguish… |
 | --- | --- | --- |
 | Amazon retail | Open an item and view the selected offer | A verification loop, a missing offer and a delivery limitation |
 | Amazon Web Services | View an existing resource list in the intended account and region | A denied AWS action versus a site-wide challenge |
-| Oracle Cloud | Sign in to the intended tenancy and view an existing compartment | Identity domain, tenancy selection and permissions |
+| Oracle Cloud · paper case only | Read the fictional sign-in example below | Identity domain, tenancy selection and permissions |
 | OpenRouter | Find a known model in the catalog. If you use an app, log its next ordinary request separately. | Catalog access, account limits and a provider-side error |
 
 ### Case A · Amazon and AWS

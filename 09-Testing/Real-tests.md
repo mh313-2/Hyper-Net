@@ -29,7 +29,7 @@ Use an account you already have. The examples below are proposed checks, not cla
 | Service | Read-only action | Evidence of success |
 | --- | --- | --- |
 | Azure | Open an existing resource group | Expected resource list appears |
-| Oracle Cloud | Open an existing compartment’s instance list | Correct region and list load |
+| GitHub | Open Hyper-Net and a recent commit | README and commit details load |
 | GCP | Open the project picker | Expected project is listed |
 | AWS | Open the EC2 instances view | Correct account and region load |
 | OpenRouter | Open the public model catalog | A search returns the expected model |
@@ -37,6 +37,8 @@ Use an account you already have. The examples below are proposed checks, not cla
 | Antigravity | Open an existing project and a view that needs a live connection | Record the exact online view and its response |
 
 **No account?** Use [example.com](https://example.com/) as a low-cost page check. Its success only covers that visit. For an offline exercise, use the practice log below.
+
+**From Iran** · Keep Oracle Cloud as a paper case. [Check the provider rules and baseline](../04-Destination-Access/What-to-test.md) before measuring real visits.
 
 ## Compare A → B → A
 

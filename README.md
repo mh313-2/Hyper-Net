@@ -4,6 +4,8 @@ I use a VPN because of local censorship. **Can I finish the task I came for, eve
 
 [Free diagnostic toolkit](10-Other-Tools/Diagnostics.md) · [Start with a website that refused me](04-Destination-Access/) · [Record a visit](09-Testing/Dashboard.md) · [Glossary](Glossary.md) · [Original 171 headings](Topics.md)
 
+**Start here** · [What would a better connection actually fix?](04-Destination-Access/What-to-test.md) Check eligibility before comparing networks.
+
 ## Two stages of one visit
 
 ```mermaid

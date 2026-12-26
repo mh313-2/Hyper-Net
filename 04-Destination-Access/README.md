@@ -2,6 +2,8 @@
 
 # 04 · Destination access and restrictions
 
+[Choose an eligible test and a baseline](What-to-test.md) before comparing connections.
+
 **Start with the first thing that failed.** Keep the VPN connected. Choose the closest symptom below, then follow that branch.
 
 ```mermaid

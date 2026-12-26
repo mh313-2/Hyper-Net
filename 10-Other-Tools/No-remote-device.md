@@ -2,6 +2,8 @@
 
 # Free connectivity without a device abroad
 
+[Check whether a new connection would help first](../04-Destination-Access/What-to-test.md). If your current connection works, keep it.
+
 **Start with [Proton VPN Free](https://protonvpn.com/free-vpn/android) for everyday use. Keep [Psiphon](https://psiphon.ca/en/why-psiphon) as a fallback for connectivity.** Neither promises a home IP. If you specifically need to understand volunteer broadband exits, read the VPN Gate comparison below.
 
 No option here requires your own server or a contact abroad. These are ongoing free offerings, not trial credits. Free access does not guarantee service on a particular Iranian network. The published terms and architecture were reviewed, but no Iranian connection was benchmarked.
