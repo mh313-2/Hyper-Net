@@ -82,3 +82,5 @@ Yes. Dedicated describes who uses it. Datacenter describes the network category.
 </details>
 
 [What did the website actually say?](../04-Destination-Access/) · [Compare diagnostic reports](../09-Testing/Tools.md)
+
+[What can a free residential connection actually provide?](../10-Other-Tools/Residential.md) · [Speed test](../10-Other-Tools/Residential-test.md)

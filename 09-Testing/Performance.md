@@ -51,3 +51,5 @@ ping -n 10 1.1.1.1
 Suppose delay is 25 ms while idle and 250 ms during an upload. The extra 225 ms is consistent with packets waiting in a queue. Pause the upload and repeat. If the delay drops again, test the call with and without the competing upload.
 
 [Windows ping reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping) · [Browser measurement example](https://speed.cloudflare.com/about/) · [Next · DNS disagreements](DNS.md)
+
+[Worked example · Why a 300 Mbps home connection might deliver 12 Mbps remotely](../10-Other-Tools/Residential-test.md)

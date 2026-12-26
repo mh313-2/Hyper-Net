@@ -33,6 +33,8 @@ flowchart TD
 
 [Shecan vs Smart DNS vs WhiteDNS](10-Other-Tools/DNS-tools.md) · [Practical comparison](07-DNS-and-Shecan/Compare.md)
 
+[Free residential options](10-Other-Tools/Residential.md) · [Estimate the speed limit](10-Other-Tools/Residential-test.md)
+
 ## Ten chapters
 
 The numbers organize the shelf. Follow any question across chapters.

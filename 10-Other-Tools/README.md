@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | ⭐⭐⭐⭐⭐ | [Diagnostic tools](Diagnostics.md) | Which part of this visit failed? |
 | ⭐⭐⭐⭐⭐ | [Shecan, Smart DNS and WhiteDNS](DNS-tools.md) | Does the tool change an answer or carry traffic? |
-| ⭐⭐⭐⭐⭐ | [Free residential IP](Residential.md) | Who supplies the connection, and what is actually free? |
+| ⭐⭐⭐⭐⭐ | [Free residential IP](Residential.md) | Who pays for the connection? [Will it be fast enough?](Residential-test.md) |
 | ⭐ | [Cloudflare WARP](https://developers.cloudflare.com/warp-client/known-issues-and-faq/) | WARP uses Cloudflare egress for tunneled traffic. It does not supply a home broadband address. |
 
 ## VPN clients

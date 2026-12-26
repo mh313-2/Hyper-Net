@@ -1,37 +1,47 @@
-[Chapter 10](./) · [IP intelligence](../06-IP-Intelligence/)
+[Chapter 10](./) · [IP intelligence](../06-IP-Intelligence/) · [Speed and reliability test](Residential-test.md)
 
-# Free residential IP · What is actually free?
+# Free residential IP · Who supplies the connection?
 
-**First question** · Where does the traffic leave for the public internet? A free VPN client cannot create a residential connection. Someone supplies the broadband line.
+**For regular personal use, first look for an existing home connection you are authorized to use.** The software can be free. Someone still pays for the broadband, electricity and device. I could not verify a public offer guaranteeing a free, fast, dedicated residential address with a good reputation.
 
-| Option | What you actually get | What it costs or requires |
+## Why popularity matters
+
+A public pool can have two separate problems. Many simultaneous users compete for bandwidth. Many unrelated users can also share an address’s history. A network with enough capacity can stay fast as it grows, while a single abusive user can still affect a shared address.
+
+**The practical alternative is private capacity.** A household can restrict use of its own connection to people it trusts. That reduces competition and gives the owner a way to resolve problems. The ISP can still share the public IPv4 through [CGNAT](../06-IP-Intelligence/Addresses.md), reassign addresses or impose data limits.
+
+## What can actually cost zero extra?
+
+| Option | What is free | Main trade-off |
 | --- | --- | --- |
-| Your existing home broadband | Your ISP’s usual public route, possibly shared through CGNAT | Existing subscription. No extra proxy fee. |
-| Your own remote home device as an exit | That home connection’s public route if the device itself uses home broadband | An authorized, online device and its internet connection |
-| Free VPN or WARP | The operator’s exit for tunneled traffic | No assurance of residential classification |
-| A “free residential” proxy app | An intermediary whose network and consent model need checking | Some services use participants’ bandwidth or devices as exits |
+| Existing home broadband | No additional proxy fee when using your own line | Local network restrictions still apply. |
+| Existing remote home device with [Tailscale Personal](https://tailscale.com/pricing) | The software plan for eligible personal use | Requires an authorized online device, suitable home broadband and access to the service. |
+| Existing home router with [WireGuard](https://www.wireguard.com/) support | No commercial VPN subscription required for self-hosting | The owner manages reachability, updates and recovery. Some ISP setups limit incoming connections. |
+| [VPN Gate](https://www.vpngate.net/en/about_overview.aspx) | Public volunteer relay service with no registration fee | Shared capacity, varying addresses and logging. Residential status and uptime are unconfirmed for any particular relay. |
+| Bandwidth exchange apps | A cash-free offer may rely on other customers using your connection | Your device and data allowance can become part of someone else’s traffic path. Avoid opaque offers. |
 
-## When a mesh VPN matters
+**My choice for sensitive accounts** · Keep the existing trusted connection if it works. I would avoid public volunteer exits for sign-in or cloud administration. VPN Gate’s [published policy](https://www.vpngate.net/en/about_abuse.aspx) describes connection logs retained for at least three months and packet logging on volunteer servers.
+
+## Where does the website see me?
 
 ```mermaid
-flowchart LR
- A["My laptop away from home"] --> B["My authorized home exit device"]
- B --> C["Home ISP"]
- C --> D["Website"]
+flowchart TD
+ A["My device"] --> B["Encrypted connection to an authorized home device"]
+ B --> C{"What carries traffic onward?"}
+ C -->|"Home broadband"| D["Site sees the home ISP public route"]
+ C -->|"Another VPN"| E["Site generally sees the final VPN exit"]
 ```
 
-[Tailscale’s exit-node documentation](https://tailscale.com/docs/features/exit-nodes) describes this design. Its [Personal plan](https://tailscale.com/pricing?plan=personal) can cover eligible personal use. The software does not include a residential address or a remote broadband line.
+An [exit node](https://tailscale.com/docs/features/exit-nodes) forwards internet traffic. A normal mesh connection between two devices alone does not do this. A home connection in Iran still faces the restrictions affecting that line. Routing onward through a commercial VPN generally changes the final address again. This diagram describes alternative paths and does not assume two VPN apps will run together.
 
-**For a home in Iran** · Using that home as the final exit still leaves traffic subject to that network’s restrictions. If another VPN carries the traffic onward, the website generally sees the final VPN exit instead. A residential first hop does not make the final exit residential.
+**If no suitable household connection is available** · There is no verified zero-cost equivalent here. Keep the VPN you need. [Identify the first failed action](../04-Destination-Access/) before spending anything. An account permission error or exhausted quota can persist on any network.
 
-## Before trusting a free offer
+## Three checks before trusting an offer
 
-- [ ] Is the operator identifiable? Does the household supplying the connection consent?
-- [ ] Can strangers send their traffic through my device? What runs in the background?
-- [ ] Is the offer a trial, a bandwidth exchange or an ongoing service? What is logged?
+- [ ] The household owner explicitly consents and understands that your use may be attributed to their connection. The arrangement complies with the ISP’s terms.
+- [ ] The operator explains logging, bandwidth use and whether unrelated traffic can leave through your device. [FBI advisory on residential proxy networks](https://www.fbi.gov/investigate/cyber/alerts/2026/evading-residential-proxy-networks-protecting-your-devices-from-becoming-a-tool-for-criminals)
+- [ ] You understand the real cost. A dedicated 10-watt device running continuously uses about 7.2 kWh in 30 days. Metered data and hardware can cost more than the software.
 
-Avoid unknown proxies for sign-in or private accounts. The [FBI advisory on residential proxy networks](https://www.fbi.gov/investigate/cyber/alerts/2026/evading-residential-proxy-networks-protecting-your-devices-from-becoming-a-tool-for-criminals) describes the risk of devices becoming unwitting exits.
+**Residential** describes a network classification. **Dedicated** describes who shares it. **Reputation** depends on history and the observer. No network label guarantees undetectability, account eligibility or a successful visit.
 
-**Decision** · If you do not already control a suitable connection, treat a free residential exit as unverified. A residential label alone cannot guarantee reputation, account eligibility or access. [Check the actual refusal](../04-Destination-Access/).
-
-[Check a public IP for free](../06-IP-Intelligence/Free-checks.md) · [Interpret conflicting labels](../06-IP-Intelligence/Conflicts.md)
+[Measure the real bottleneck →](Residential-test.md) · [Read conflicting IP labels](../06-IP-Intelligence/Conflicts.md)
