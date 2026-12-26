@@ -1,1 +1,0 @@
-This is a Research + Hands-On Project for understanding Censorship (Egress Filtering) & Ingress Filtering (blocking traffic entering the website) & we are going to build our own VPN using our onw VPS. thsi is both for research & Personal Use. 

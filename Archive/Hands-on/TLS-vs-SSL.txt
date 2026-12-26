@@ -1,1 +1,0 @@
- TLS (Transport Layer Security) is the modern successor to SSL (Secure Sockets Layer); every SSL version is deprecated
