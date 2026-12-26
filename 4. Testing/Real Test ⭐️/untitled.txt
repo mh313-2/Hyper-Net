@@ -1,0 +1,3 @@
+Your tester give you detailed diagnostic test results but it can ba outdated or incomplete. Should use those tool but also test with real websites.
+
+on the other hand, most fo test websites are one-shot test! compared to for example Google Antygravity that is not just a simple network test.
