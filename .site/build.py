@@ -116,7 +116,7 @@ def branch(folder, pages, index):
     key = quote(str(folder),safe='')
     return (f'<details id="ch-{key}" class="branch tone{index%5}"><summary>'
             f'<span class="num">{number}</span><span>{name}</span>'
-            f'<span class="count" aria-label="{len(pages)} pages">{len(pages)}</span>'
+            f'<span class="count" aria-label="{len(pages)} page{"" if len(pages)==1 else "s"}">{len(pages)}</span>'
             f'<span class="plus" aria-hidden="true"></span></summary>'
             f'<div class="leaves">{links}</div></details>')
 

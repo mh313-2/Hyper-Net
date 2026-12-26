@@ -19,8 +19,8 @@ button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#e5
 :focus-visible{outline:3px solid #187e76;outline-offset:3px}nav a:focus-visible{outline-color:white}
 .map{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 29% 1fr;align-items:start;padding:32px 2.5%;background:radial-gradient(#cdded9 .85px,transparent 1px) 0 0/17px 17px,#edf3ef;border:1px solid #d4e2da;border-radius:24px}
 #lines{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.hub{justify-self:center;grid-column:2;grid-row:1;align-self:center;flex-direction:column;justify-content:center;width:156px;min-height:156px;gap:5px;color:white;background:#10383b;border:5px solid #f1faf5;border-radius:50%;box-shadow:0 0 0 1px #a4c6b9,0 8px 25px #164d431a}
-.hub strong{font-size:21px;letter-spacing:-.6px}.hub span{font-size:12px;color:#bfe5db}.hub svg{width:44px;height:44px}
+.hub{justify-self:center;grid-column:2;grid-row:1;align-self:center;flex-direction:column;justify-content:center;width:146px;min-height:146px;gap:5px;color:white;background:#10383b;border:5px solid #f1faf5;border-radius:50%;box-shadow:0 0 0 1px #a4c6b9,0 8px 25px #164d431a}
+.hub strong{font-size:21px;letter-spacing:-.6px}.hub svg{width:44px;height:44px}
 .side{display:grid;gap:15px;min-width:0}.left{grid-column:1;grid-row:1}.right{grid-column:3;grid-row:1}
 .tone0{--ink:#076457;--soft:#d8f3e9;--line:#55a993}
 .tone1{--ink:#28578e;--soft:#e0eefe;--line:#739dcb}
@@ -42,24 +42,24 @@ summary::-webkit-details-marker{display:none}
 footer{gap:12px 24px;flex-wrap:wrap;margin:20px 0 36px;font-size:14px;color:#196556}
 footer a{padding:6px 0}#empty{padding:30px;text-align:center}
 [hidden]{display:none!important}
-@media(max-width:960px){summary{gap:8px;padding:10px;font-size:15px}.hub{width:134px;min-height:134px}.hub svg{width:35px;height:35px}.hub span{font-size:11px}.leaves{margin-left:27px}}
+@media(max-width:960px){summary{gap:8px;padding:10px;font-size:15px}.hub{width:134px;min-height:134px}.hub svg{width:35px;height:35px}.leaves{margin-left:27px}}
 @media(max-width:760px){
 nav{height:56px;gap:14px;font-size:13px}.brand{font-size:12px;gap:6px;letter-spacing:1.2px}.brand svg{width:23px}
 .tools{margin:21px 0 15px;gap:13px}.find{width:100%;gap:8px}input{width:0;flex:1;min-width:120px}button{padding:10px}
 .map{display:flex;flex-direction:column;padding:14px 10px 14px 32px;gap:10px;border-radius:17px}
 .hub{align-self:flex-start;min-height:46px;width:auto;flex-direction:row;border-radius:15px;border:0;padding:9px 13px;gap:9px;margin-left:-21px;flex-wrap:wrap;max-width:calc(100% + 20px)}
-.hub strong{font-size:16px}.hub svg{width:25px;height:25px}.hub span{font-size:12px}
+.hub strong{font-size:16px}.hub svg{width:25px;height:25px}
 .side{width:100%;gap:10px}.side:empty{display:none}summary{min-height:58px;gap:9px;padding:9px 12px}.num{min-width:32px;padding:9px 4px;font-size:13px}.leaves{margin-left:26px}footer{gap:4px 17px}
 }
 </style></head>
 <body>
 <header><nav><a class="brand" href="./"><svg width="29" height="26" viewBox="0 0 32 28" aria-hidden="true"><path d="M5 5V23L27 5V23" stroke="#7ddcbd" fill="none" stroke-width="3"/><circle fill="#ffda84" cx="5" cy="5" r="4"/><circle fill="#ffda84" cx="27" cy="23" r="4"/></svg>HYPER-NET</a><a class="atlas" href="@@atlas@@">Atlas ↗</a><a href="@@repo@@">GitHub</a></nav></header>
 <main>
-<div class="tools"><div><h1>Study map</h1><p id="status" role="status">Open a chapter to explore its lessons.</p></div>
+<div class="tools"><div><h1>Study map</h1><p id="status" role="status">@@total@@ chapters · @@pages@@ pages</p></div>
 <div class="find" hidden><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson or chapter"><button type="button">Expand all</button></div></div>
 <section class="map" aria-label="Chapters and lessons">
 <svg id="lines" aria-hidden="true"></svg>
-<div class="hub"><svg viewBox="0 0 44 44" fill="none" stroke="#88e6c5" stroke-width="1.7" aria-hidden="true"><circle cx="22" cy="22" r="17"/><ellipse cx="22" cy="22" rx="8" ry="17"/><path d="M5 22H39M9 12Q22 18 35 12M9 32Q22 26 35 32"/><g fill="#ffda84" stroke="#10383b"><circle cx="14" cy="22" r="4"/><circle cx="35" cy="12" r="4"/><circle cx="30" cy="30" r="4"/></g></svg><strong>Hyper-Net</strong><span>@@total@@ chapters · @@pages@@ pages</span></div>
+<div class="hub"><svg viewBox="0 0 44 44" fill="none" stroke="#88e6c5" stroke-width="1.7" aria-hidden="true"><circle cx="22" cy="22" r="17"/><ellipse cx="22" cy="22" rx="8" ry="17"/><path d="M5 22H39M9 12Q22 18 35 12M9 32Q22 26 35 32"/><g fill="#ffda84" stroke="#10383b"><circle cx="14" cy="22" r="4"/><circle cx="35" cy="12" r="4"/><circle cx="30" cy="30" r="4"/></g></svg><strong>Hyper-Net</strong></div>
 <div class="side left">@@left@@</div><div class="side right">@@right@@</div>
 </section>
 <p id="empty" hidden>Try a shorter search or clear the field.</p>
@@ -69,6 +69,7 @@ nav{height:56px;gap:14px;font-size:13px}.brand{font-size:12px;gap:6px;letter-spa
 const $=q=>document.querySelector(q),map=$('.map'),lines=$('#lines'),hub=$('.hub')
 const chapters=[...map.querySelectorAll('details')],input=$('input'),toggle=$('button'),statusLine=$('#status')
 const extras=[...document.querySelectorAll('footer a')]
+const totals=statusLine.textContent
 const visible=()=>chapters.filter(c=>!c.hidden)
 function render(){
  const box=map.getBoundingClientRect(),center=hub.getBoundingClientRect()
@@ -108,13 +109,13 @@ function filter(){
   const hits=[...c.querySelectorAll('a')].filter(a=>matches(a,heading)).length
   count+=hits;c.hidden=!hits
   c.querySelector('.count').textContent=hits
-  c.querySelector('.count').setAttribute('aria-label',hits+' pages')
+  c.querySelector('.count').setAttribute('aria-label',hits+(hits===1?' page':' pages'))
   if(query)c.open=!!hits
   else if(saved)c.open=saved[i]
  })
  count+=extras.filter(a=>matches(a)).length
  if(!query)saved=null
- statusLine.textContent=query?count+' matching '+(count===1?'page':'pages'):'Open a chapter to explore its lessons.'
+ statusLine.textContent=query?count+' matching '+(count===1?'page':'pages'):totals
  map.hidden=!visible().length
  $('#empty').hidden=!!count
  redraw()
