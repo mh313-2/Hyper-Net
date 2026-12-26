@@ -84,7 +84,7 @@ for p in docs:
     body = subprocess.check_output(['pandoc','-f','gfm','-t','html5','--wrap=none',str(p)],text=True)
     body = re.sub(r'((?:href|src)=")([^"]+)"',lambda m:m[1]+link(p,m[2])+'"',body)
     body = body.replace('<table>','<div class="scroll"><table>').replace('</table>','</table></div>')
-    parts = dict(title=title(p), nav=navigation(p), article=body, origin=repo+'/blob/main/'+quote(str(p)),
+    parts = dict(renderer=relative(p,'mermaid.min.js'), title=title(p), nav=navigation(p), article=body, origin=repo+'/blob/main/'+quote(str(p)),
                  home=relative(p,route(home)), atlas=relative(p,route(atlas)), repo=repo)
     save(route(p),re.sub(r'@@(\w+)@@', lambda m:parts[m[1]],template))
 save('lessons/index.html','<meta http-equiv="refresh" content="0;url=README.md.html"><a href="README.md.html">Study map</a>')

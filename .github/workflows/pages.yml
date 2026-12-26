@@ -4,26 +4,43 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
-  id-token: write
 concurrency:
   group: hyper-net-pages
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: sudo apt-get update -qq && sudo apt-get install -y pandoc
       - run: python3 .site/build.py
-      - uses: actions/upload-pages-artifact@v3
+      - name: Include the diagram renderer for local delivery
+        run: |
+          npm pack mermaid@11.12.2 --ignore-scripts --silent
+          tar -xzf mermaid-11.12.2.tgz --strip-components=2 -C _site package/dist/mermaid.min.js
+      - uses: actions/checkout@v4
         with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
+          ref: gh-pages
+          path: _published
+      - name: Sync the generated pages
+        run: |
+          touch _site/.nojekyll
+          rsync -a --delete --exclude=.git _site/ _published/
+          cd _published
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish main at $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+      # A push made with GITHUB_TOKEN does not start the branch build on its own.
+      - name: Request the Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
