@@ -1,4 +1,4 @@
-[Start](../) · [Why access fails](../03-Hyper-VPN/Website-access.md) · [Testing](./)
+[Start](../) · [Why access fails](../04-Destination-Access/) · [Testing](./)
 
 # Real Test ⭐ · Can I use the service?
 
@@ -72,3 +72,5 @@ One failed visit belongs to the connection stage. The other reached a verificati
 **What improved?** Compare the same task over similar time windows. More successful visits indicate better access. Fewer challenges at the same completion rate indicate less friction. A higher speed-test score alone answers neither question.
 
 [Other target services](Real-tests.md) · [How to interpret a checker](Tools.md)
+
+[Record these outcomes in the offline dashboard](Dashboard.md)

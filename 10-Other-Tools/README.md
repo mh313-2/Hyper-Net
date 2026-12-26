@@ -1,6 +1,6 @@
 [Study map](../) · [Original headings](../Topics.md)
 
-# 07 · Other tools to study
+# 10 · Other tools to study
 
 Keep the original names until the exact project and version are confirmed. These are open questions.
 
@@ -15,7 +15,7 @@ Keep the original names until the exact project and version are confirmed. These
 
 - [ ] Record the official source, version and selected mode.
 - [ ] Predict what should change for DNS, browser traffic and other apps.
-- [ ] Repeat [one real test](../04-Testing/Real-tests.md) before and after.
+- [ ] Repeat [one real test](../09-Testing/Real-tests.md) before and after.
 - [ ] Separate **observed**, **claimed** and **unknown**.
 
 A provider name in a menu is a clue. It cannot establish which software or servers handled a request.

@@ -63,7 +63,7 @@ Yes, if both use the same shield and it can reuse the first response.
 
 An HTTP responder was reachable. The response alone cannot identify the policy or prove the origin received it.
 
-[Review this topic](../05-Residential-IP/)
+[Review this topic](../06-IP-Intelligence/)
 
 </details>
 
@@ -76,4 +76,4 @@ The domestic relay. Moving the CDN in front of the domestic relay changes the fi
 
 </details>
 
-[Try a real lookup](../02-Hands-On/) · [Study the full route](../03-Hyper-VPN/)
+[Try a real lookup](../02-Hands-On/) · [Study the full route](../05-Hyper-VPN/)

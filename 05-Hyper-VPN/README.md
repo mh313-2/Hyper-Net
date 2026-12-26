@@ -1,8 +1,8 @@
-[Study map](../) · [Original headings](../Topics.md) · [Diagnose a visit](Checkpoint.md)
+[Study map](../) · [Original headings](../Topics.md) · [Diagnose a visit](../04-Destination-Access/Checkpoint.md)
 
-# 03 · Hyper-VPN
+# 05 · Hyper-VPN
 
-**Start with the bottleneck** · [Stage 2 · The tunnel works but a website refuses me](Website-access.md) → [Real service cases](../04-Testing/Service-cases.md). For Stage 1, use the tunnel map below.
+**Start with the bottleneck** · [Stage 2 · The tunnel works but a website refuses me](../04-Destination-Access/) → [Real service cases](../09-Testing/Service-cases.md). For Stage 1, use the tunnel map below.
 
 **My VPN says connected. What does that tell me about this particular request?**
 
@@ -20,8 +20,8 @@ flowchart TD
 | --- | --- | --- |
 | Where do my packets go? | [One tunnel, two hops and nested VPNs](Routes.md) | [Compare CDN placements](../01-Foundation/05-Architectures.md) |
 | What do the labels mean? | [Protocol vocabulary](Protocols.md) | [Read three profiles](Profiles.md) |
-| Who might stop a request? | [Ingress and egress](Filtering.md) | [Find the last successful step](Evidence.md) |
-| Did something leave the tunnel? | [Privacy checklist](Privacy.md) | [Interpret a leak report](Leak-lab.md) |
+| Who might stop a request? | [Ingress and egress](../03-Egress-Filtering/) | [Find the last successful step](../03-Egress-Filtering/Evidence.md) |
+| Did something leave the tunnel? | [Privacy checklist](../08-Privacy-and-Leaks/) | [Interpret a leak report](../08-Privacy-and-Leaks/Leak-lab.md) |
 
 ## What changes when I switch on a VPN?
 
@@ -69,4 +69,4 @@ The tunnel ends at the VPN server. The HTTPS connection continues from your brow
 
 </details>
 
-[Next · Follow a packet →](Routes.md) · [Skip to the checkpoint](Checkpoint.md)
+[Next · Follow a packet →](Routes.md) · [Skip to the checkpoint](../04-Destination-Access/Checkpoint.md)

@@ -57,4 +57,4 @@ There are two pairs. A single listener may serve many users. Several names may l
 
 </details>
 
-[WebSocket reference](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) · [gRPC introduction](https://grpc.io/docs/what-is-grpc/introduction/) · [Next · Filtering](Filtering.md)
+[WebSocket reference](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) · [gRPC introduction](https://grpc.io/docs/what-is-grpc/introduction/) · [Next · Filtering](../03-Egress-Filtering/)

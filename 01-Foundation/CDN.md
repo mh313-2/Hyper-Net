@@ -38,4 +38,4 @@ One with the shared shield. Without it, each edge would need its own first fetch
 
 **Small experiment** · In a desktop browser’s Network panel, reload a page and select an image. Look for a response header named `Age` or a provider-specific cache status. A browser’s own memory cache can also satisfy the request. Missing headers leave the CDN path uncertain.
 
-[Next · IP reputation](../05-Residential-IP/) · [Compare architectures](05-Architectures.md)
+[Next · IP reputation](../06-IP-Intelligence/) · [Compare architectures](05-Architectures.md)

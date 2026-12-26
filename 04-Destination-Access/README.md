@@ -1,6 +1,8 @@
-[Start](../) · [Hyper-VPN](./) · [Service cases](../04-Testing/Service-cases.md)
+[Start](../) · [Hyper-VPN](../05-Hyper-VPN/) · [Service cases](../09-Testing/Service-cases.md)
 
-# Stage 2 · Why does a website turn me away?
+# 04 · Destination access and restrictions
+
+**My priority** · [Choose a symptom](Checkpoint.md) → [compare service cases](../09-Testing/Service-cases.md) → [record the outcome](../09-Testing/Dashboard.md).
 
 Imagine 300 people sharing one VPN exit. A website sees many requests from that address. Some visitors might be abusing the service. A legitimate visitor can get caught in the same restriction. That is a possible explanation for a false positive. Proving it for a particular visit takes more evidence.
 
@@ -38,7 +40,7 @@ Imagine 300 people sharing one VPN exit. A website sees many requests from that 
 <details>
 <summary>Would a residential address guarantee access?</summary>
 
-No. Address classification, reputation, browser compatibility and account eligibility answer separate questions. A residential address can be shared or misclassified. A datacenter address can work for one service and fail for another. [Review the IP chapter](../05-Residential-IP/)
+No. Address classification, reputation, browser compatibility and account eligibility answer separate questions. A residential address can be shared or misclassified. A datacenter address can work for one service and fail for another. [Review the IP chapter](../06-IP-Intelligence/)
 
 </details>
 
@@ -51,4 +53,4 @@ Use a private official support channel. Keep passwords, cookies, authentication 
 
 </details>
 
-[Apply this to a real task →](../04-Testing/Service-cases.md)
+[Apply this to a real task →](../09-Testing/Service-cases.md)

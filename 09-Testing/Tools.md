@@ -1,4 +1,4 @@
-[Testing](./) · [Privacy lab](../03-Hyper-VPN/Leak-lab.md)
+[Testing](./) · [Privacy lab](../08-Privacy-and-Leaks/Leak-lab.md)
 
 # Which test answers my question?
 

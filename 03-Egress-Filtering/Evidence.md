@@ -1,4 +1,4 @@
-[Hyper-VPN](./) · [Filtering overview](Filtering.md)
+[Hyper-VPN](../05-Hyper-VPN/) · [Filtering overview](./)
 
 # Find the last successful step
 
@@ -54,4 +54,4 @@ A web application firewall (WAF) may apply anti-bot rules. A service might check
 
 </details>
 
-[HTTP/3 reference](https://www.rfc-editor.org/rfc/rfc9114.html) · [Next · Diagnose a privacy report](Leak-lab.md)
+[HTTP/3 reference](https://www.rfc-editor.org/rfc/rfc9114.html) · [Next · Diagnose a privacy report](../08-Privacy-and-Leaks/Leak-lab.md)

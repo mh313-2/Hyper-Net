@@ -1,4 +1,4 @@
-[Hyper-VPN](./) · [Privacy checklist](Privacy.md)
+[Hyper-VPN](../05-Hyper-VPN/) · [Privacy checklist](./)
 
 # Did traffic leave the tunnel?
 
@@ -62,4 +62,4 @@ Use only a trusted VPN you already have. Otherwise continue with the practice da
 | Time zone, language and search region | Localized results can reflect preferences, account history or device settings. |
 | Fingerprints and app modifications | Metadata can help distinguish clients. A patcher or spoofing tool can introduce new inconsistencies or expose data. |
 
-[WebRTC address handling](https://www.rfc-editor.org/rfc/rfc8828.html) · [DNS over HTTPS](https://www.rfc-editor.org/rfc/rfc8484.html) · [Try the checkpoint](Checkpoint.md)
+[WebRTC address handling](https://www.rfc-editor.org/rfc/rfc8828.html) · [DNS over HTTPS](https://www.rfc-editor.org/rfc/rfc8484.html) · [Try the checkpoint](../04-Destination-Access/Checkpoint.md)

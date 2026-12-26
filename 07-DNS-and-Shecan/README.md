@@ -1,6 +1,6 @@
 [Study map](../) · [Original headings](../Topics.md)
 
-# 06 · DNS & Shecan ⭐
+# 07 · DNS & Shecan ⭐
 
 **What changes if I switch DNS?** Start with the [DNS lookup](../01-Foundation/02-DNS.md). Then separate the lookup from the connection that follows.
 
@@ -38,4 +38,4 @@ The lookup describes destinations. Check your public source address separately. 
 
 </details>
 
-[Run the first experiment](../02-Hands-On/) · [Review leaks](../03-Hyper-VPN/Privacy.md)
+[Run the first experiment](../02-Hands-On/) · [Review leaks](../08-Privacy-and-Leaks/)

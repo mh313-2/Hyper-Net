@@ -33,4 +33,4 @@ Rows one and two both ask for IPv4. Row three asks for IPv6. The first answer co
 
 **Back to the old page** · If both resolvers now agree, a browser cache, CDN cache or a different hostname such as www could still explain the difference. Record the complete hostname before comparing.
 
-[DNS and Shecan](../06-DNS-and-Shecan/) · [Next · Read diagnostic sites](Tools.md)
+[DNS and Shecan](../07-DNS-and-Shecan/) · [Next · Read diagnostic sites](Tools.md)

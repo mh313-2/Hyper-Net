@@ -1,0 +1,34 @@
+[Study map](./) · [Original syllabus](Topics.md)
+
+# Networking glossary
+
+Use **Find in page** for an abbreviation. Follow a term to its lesson.
+
+| Term | Meaning in this notebook |
+| --- | --- |
+| [ASN](06-IP-Intelligence/) | Autonomous System Number. Identifies a routing network, which may serve many customers. |
+| [CDN](01-Foundation/CDN.md) | Content delivery network. Distributed servers that can deliver content on behalf of an origin. |
+| [CGNAT](06-IP-Intelligence/) | Carrier-grade NAT. A provider shares a public IPv4 address across multiple subscribers. |
+| [DNS](01-Foundation/DNS-lookup.md) | Domain Name System. Maps names to records, including IP addresses. |
+| [DoH](07-DNS-and-Shecan/) | DNS over HTTPS. Protects DNS traffic between the client and resolver using HTTPS. |
+| [DoT](07-DNS-and-Shecan/) | DNS over TLS. Uses a dedicated TLS connection to a resolver. |
+| [DPI](03-Egress-Filtering/Evidence.md) | Deep packet inspection. Examines details of traffic beyond basic addressing. |
+| [ECH](05-Hyper-VPN/Profiles.md) | Encrypted ClientHello. Protects the inner TLS greeting when negotiated. |
+| [Egress](03-Egress-Filtering/) | Traffic leaving a particular network. |
+| [Exit IP](05-Hyper-VPN/Routes.md) | The public source address a destination observes for a tunneled connection. |
+| [Fingerprint](08-Privacy-and-Leaks/) | A pattern of browser or connection characteristics that can help distinguish clients. |
+| [HTTP 403](04-Destination-Access/) | A responder refused the request. The code alone does not identify the rule. |
+| [Ingress](04-Destination-Access/) | Traffic entering a particular network. A later application refusal may happen after traffic enters. |
+| [IP reputation](06-IP-Intelligence/) | An assessment of activity associated with an address or network. It can differ by service. |
+| [ISP](01-Foundation/01-IP-and-routers.md) | Internet service provider. The organization supplying connectivity. |
+| [NAT](01-Foundation/Two-devices.md) | Network address translation. Rewrites addresses and often ports as traffic crosses networks. |
+| [Proxy](01-Foundation/Proxies.md) | An intermediary that makes or receives requests for another party. |
+| [SNI](03-Egress-Filtering/Evidence.md) | Server Name Indication. A hostname carried in a TLS greeting to help select a site. |
+| [TCP](01-Foundation/03-Packets-and-ports.md) | Transmission Control Protocol. Delivers an ordered byte stream or reports failure. |
+| [TLS](02-Hands-On/HTTPS.md) | Transport Layer Security. Protects traffic between endpoints and usually authenticates a server. |
+| [TUN](05-Hyper-VPN/Routes.md) | A virtual network interface that handles IP packets. VPN software can use it to receive routed traffic. |
+| [UDP](01-Foundation/03-Packets-and-ports.md) | User Datagram Protocol. Sends individual messages without built-in retransmission. |
+| [VPN](05-Hyper-VPN/) | Virtual private network. Routes selected traffic through a tunnel to another network. |
+| [VPS](02-Hands-On/Hosting.md) | Virtual private server. A rented virtual machine you can administer. |
+| [WAF](04-Destination-Access/) | Web application firewall. Applies rules to incoming web requests. |
+| [WebRTC](08-Privacy-and-Leaks/Leak-lab.md) | Web Real-Time Communication. Browser technology for media and data connections that can expose candidate network addresses. |

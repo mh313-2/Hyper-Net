@@ -1,4 +1,4 @@
-[Hyper-VPN](./) · [Study map](../)
+[Hyper-VPN](../05-Hyper-VPN/) · [Study map](../)
 
 # My VPN says connected, but a site won’t open
 
@@ -30,7 +30,7 @@ The VPN app’s automatic test passed. The website still times out. Which destin
 <details>
 <summary>Check the test’s scope</summary>
 
-Find the documented test target. The VPN endpoint, an app health-check address and the actual website can all differ. If the target is unknown, record only that the app reported success. Compare the same website twice and record where the request stopped. [Follow the stages](Evidence.md)
+Find the documented test target. The VPN endpoint, an app health-check address and the actual website can all differ. If the target is unknown, record only that the app reported success. Compare the same website twice and record where the request stopped. [Follow the stages](../03-Egress-Filtering/Evidence.md)
 
 </details>
 
@@ -41,7 +41,7 @@ A fresh HTTPS request returns 403. A friend can open the page. Can you identify 
 <details>
 <summary>Identify what answered</summary>
 
-An HTTP responder answered your request. Check whether the message comes from a CDN or application and whether your account has access. The status alone cannot establish a geographic restriction, IP reputation decision or payment rule. [Review filtering](Filtering.md)
+An HTTP responder answered your request. Check whether the message comes from a CDN or application and whether your account has access. The status alone cannot establish a geographic restriction, IP reputation decision or payment rule. [Review filtering](../03-Egress-Filtering/)
 
 </details>
 
@@ -52,7 +52,7 @@ A browser reports a VPN exit. A game still uses the home connection. What is the
 <details>
 <summary>Read the route policy</summary>
 
-Check whether the setup is a browser proxy, DNS-only mode, app-based split tunnel or full VPN. A browser result is only evidence for that browser. [Compare policies](Leak-lab.md)
+Check whether the setup is a browser proxy, DNS-only mode, app-based split tunnel or full VPN. A browser result is only evidence for that browser. [Compare policies](../08-Privacy-and-Leaks/Leak-lab.md)
 
 </details>
 
@@ -69,4 +69,4 @@ No. First label each address as a DNS answer, a connected server, a public exit 
 
 **Finish in one sentence** · “I observed ___ on this app. That supports ___. I still need ___ to distinguish the remaining explanations.”
 
-[Next · Test a real service](../04-Testing/Real-tests.md)
+[Next · Test a real service](../09-Testing/Real-tests.md)

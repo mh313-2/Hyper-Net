@@ -57,4 +57,4 @@ Verify that the offer provides a VM with the permitted administrative access and
 
 Write your own row privately. Omit credentials, account identifiers and private URLs.
 
-[Next · Hyper-VPN](../03-Hyper-VPN/) · [Real-world testing](../04-Testing/Real-tests.md)
+[Next · Hyper-VPN](../05-Hyper-VPN/) · [Real-world testing](../09-Testing/Real-tests.md)

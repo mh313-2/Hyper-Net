@@ -41,4 +41,4 @@ Only the checker’s verdict is established to have improved. The service’s ow
 
 **A useful final note** · “On ___, I tested ___ times against ___. The task completed ___ times. I changed ___. The result supports ___. I still cannot tell ___.”
 
-[Next · Residential IP and reputation](../05-Residential-IP/)
+[Next · Residential IP and reputation](../06-IP-Intelligence/)

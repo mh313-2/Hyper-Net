@@ -1,6 +1,8 @@
-[Hyper-VPN](./) · [Folder map](../Topics.md)
+[Hyper-VPN](../05-Hyper-VPN/) · [Folder map](../Topics.md)
 
-# Where can a request stop?
+# 03 · Egress filtering
+
+**Stage 1** · [Find the last working step](Evidence.md). If other sites work and only one service refuses a request, [switch to Stage 2](../04-Destination-Access/).
 
 **Egress** means leaving a network. **Ingress** means entering one. The same request leaves my network and enters the destination’s network. Either side can apply rules. Censorship can also occur between them.
 
@@ -42,6 +44,6 @@ A server or intermediary returned an HTTP response. Check who answered and wheth
 
 </details>
 
-[Compare protocols](Protocols.md) · [Run a real test](../04-Testing/Real-tests.md)
+[Compare protocols](../05-Hyper-VPN/Protocols.md) · [Run a real test](../09-Testing/Real-tests.md)
 
 [Practice locating a failure](Evidence.md)

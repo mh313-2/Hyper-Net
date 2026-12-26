@@ -1,6 +1,8 @@
 [Study map](../) · [Original topics](../Topics.md)
 
-# 04 · Testing
+# 09 · Testing & diagnostics
+
+[Offline dashboard · Record a real visit](Dashboard.md) · [Practice with the scorecard](Service-cases.md)
 
 **Primary test** · [Can I finish my task on Amazon, Oracle or OpenRouter?](Service-cases.md) Record completion and verification separately. Use the diagnostics below to investigate a failure.
 

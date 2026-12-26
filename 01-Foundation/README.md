@@ -25,7 +25,7 @@ flowchart TD
 | 4 · [Forward proxy](Proxies.md) | Which machine connects on my behalf? |
 | 5 · [Forward vs reverse](Proxies.md) | Can both appear on the same trip? |
 | 6 · [CDN and shield](CDN.md) | When does a request reach the origin? |
-| 7 · [IP reputation and challenges](../05-Residential-IP/) | How can an address be reachable yet refused? |
+| 7 · [IP reputation and challenges](../06-IP-Intelligence/) | How can an address be reachable yet refused? |
 | 8 · [Architecture trade-offs](05-Architectures.md) | What changes if the CDN moves to the other side of a relay? |
 
 **Choose your starting point**

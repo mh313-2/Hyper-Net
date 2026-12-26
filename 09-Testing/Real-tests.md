@@ -59,6 +59,6 @@ Keep the same device, app, account, task and approximate time window. Pick one c
 
 Repeat a few ordinary visits at different times. Count successes out of all attempts. If four tasks finish in 2, 3, 3 and 4 seconds and a fifth times out, report **4/5 completed, median 3 seconds among successes, one timeout**. Reporting only the 3 seconds hides a failure.
 
-**Original OpenRouter question** · Record the difference between a CDN destination, an exit observed by a separate checker and what the service itself reports. Several destinations can serve one source address. [Review the location case](../03-Hyper-VPN/Checkpoint.md#e-location)
+**Original OpenRouter question** · Record the difference between a CDN destination, an exit observed by a separate checker and what the service itself reports. Several destinations can serve one source address. [Review the location case](../04-Destination-Access/Checkpoint.md#e-location)
 
 [Next · Compare speed and stability](Performance.md)

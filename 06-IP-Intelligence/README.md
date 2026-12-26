@@ -1,8 +1,8 @@
 [Study map](../) · [Original headings](../Topics.md)
 
-# 05 · Residential IP ⭐
+# 06 · IP intelligence
 
-[Stage 2 · What a website can infer](../03-Hyper-VPN/Website-access.md) · [Track real access](../04-Testing/Service-cases.md)
+[Stage 2 · What a website can infer](../04-Destination-Access/) · [Track real access](../09-Testing/Service-cases.md)
 
 **Can an IP work perfectly for one website and fail on another?** Yes. Separate network reachability from how a service classifies the source.
 
@@ -34,4 +34,27 @@ The website may use a different database or consider account, browser and reques
 
 </details>
 
-[Compare against a real task](../04-Testing/Real-tests.md)
+[Compare against a real task](../09-Testing/Real-tests.md)
+
+## Describe an address along five dimensions
+
+Imagine two neighbors using a mobile carrier. Both appear to a website under one public IPv4 address. A week later their addresses differ.
+
+| Dimension | Question | What this example tells us |
+| --- | --- | --- |
+| Network type | Home broadband, mobile or hosting? | Mobile access. An ISP can run several kinds of networks. |
+| Sharing | Dedicated or shared? | Shared during the first observation. Carrier-grade NAT (CGNAT) can produce this result. |
+| Assignment | Static or dynamic? | A change was observed. The contract and future behavior are unknown. |
+| Location | What does a database estimate? | The carrier gateway may be far from both phones. |
+| Reputation | How does a particular service evaluate it? | Unknown until there is evidence from that service. |
+
+**One person, two address families** · The same phone may use shared IPv4 for one connection and globally routable IPv6 for another. Compare like with like before interpreting two reports.
+
+<details>
+<summary>Can a dedicated address be classified as a datacenter address?</summary>
+
+Yes. Dedicated describes who uses it. Datacenter describes the network category. Neither predicts whether a service will accept the visit.
+
+</details>
+
+[What did the website actually say?](../04-Destination-Access/) · [Compare diagnostic reports](../09-Testing/Tools.md)

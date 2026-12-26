@@ -61,4 +61,4 @@ Yes. A relay can accept a TCP connection and carry its data over a different tra
 - **Forward proxy** handles requests from apps configured to use it.
 - **Cloudflare WARP** is a product name. A DNS-only mode changes DNS handling. A traffic-tunneling mode can carry application traffic too. Check the active mode and exclusions in the [client mode guide](https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/configure/modes/).
 
-[Next · Protocol vocabulary](Protocols.md) · [Try the leak lab](Leak-lab.md)
+[Next · Protocol vocabulary](Protocols.md) · [Try the leak lab](../08-Privacy-and-Leaks/Leak-lab.md)

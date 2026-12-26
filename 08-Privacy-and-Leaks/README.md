@@ -1,6 +1,8 @@
-[Hyper-VPN](./) · [Folder map](../Topics.md)
+[Hyper-VPN](../05-Hyper-VPN/) · [Folder map](../Topics.md)
 
-# What counts as a leak?
+# 08 · Privacy and leaks
+
+[Interpret a sample leak report](Leak-lab.md) · [Separate a privacy issue from a site refusal](../04-Destination-Access/)
 
 Write the intended rule first. “All apps should use this tunnel” and “only my browser should use this proxy” predict different results.
 
@@ -17,6 +19,6 @@ Write the intended rule first. “All apps should use this tunnel” and “only
 
 **Example** · My exit IP changed but the site remembered my account. A session cookie can explain both observations. I need separate evidence before claiming a network leak.
 
-[DNS over VPN, DoH and DoT](../06-DNS-and-Shecan/) · [Residential addresses and reputation](../05-Residential-IP/)
+[DNS over VPN, DoH and DoT](../07-DNS-and-Shecan/) · [Residential addresses and reputation](../06-IP-Intelligence/)
 
 [Interpret a sample privacy report](Leak-lab.md)
