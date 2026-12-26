@@ -16,3 +16,5 @@ Use **Try example** in an empty dashboard. The five fictional visits should give
 The verification chart uses visits with stable tunnels and known verification status. Unknown observations stay in the log. A dash indicates no eligible visits. The bars describe the entered observations only. They cannot identify the cause of a failure.
 
 [Practice with unknown verification status](../06-IP-Intelligence/Case-lab.md) · Three fictional visits with a worked calculation.
+
+[Four-service dashboard exercise](../04-Destination-Access/Cases.md) · Compare a completed verification, an authorization denial, a sign-in problem and a rate limit.

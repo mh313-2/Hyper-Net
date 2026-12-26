@@ -70,3 +70,5 @@ No. First label each address as a DNS answer, a connected server, a public exit 
 **Finish in one sentence** · “I observed ___ on this app. That supports ___. I still need ___ to distinguish the remaining explanations.”
 
 [Next · Test a real service](../09-Testing/Real-tests.md)
+
+[Practice with Amazon, AWS, Oracle and OpenRouter](Cases.md) · [Read one failed request](Request-trace.md)

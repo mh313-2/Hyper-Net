@@ -2,7 +2,27 @@
 
 # 04 · Destination access and restrictions
 
-**My priority** · [Choose a symptom](Checkpoint.md) → [compare service cases](../09-Testing/Service-cases.md) → [record the outcome](../09-Testing/Dashboard.md).
+**Start with the first thing that failed.** Keep the VPN connected. Choose the closest symptom below, then follow that branch.
+
+```mermaid
+flowchart TD
+ A{"Did the page respond?"} -->|No| B["Check DNS, TLS and the route"]
+ A -->|Yes| C{"Did verification finish?"}
+ C -->|Stuck| D["Check the widget and session"]
+ C -->|"Yes or none"| E{"Could I finish my task?"}
+ E -->|No| F["Read the failed action and message"]
+ E -->|Yes| G["Record success and any extra checks"]
+```
+
+| My symptom | Open this lesson |
+| --- | --- |
+| No reply or a certificate warning | [Find the last successful step](../03-Egress-Filtering/Evidence.md) |
+| The page opens but a feature fails | [Read a single visit](Request-trace.md) |
+| I keep getting asked to verify | [Challenge loops and false positives](Verification.md) |
+| I signed in but access is still denied | [Permissions, plans and regional availability](Eligibility.md) |
+| I want to practice before using a real account | [Four cases with answers](Cases.md) |
+
+[Quick diagnostic checkpoint](Checkpoint.md) · [Private visit log](../09-Testing/Dashboard.md)
 
 Imagine 300 people sharing one VPN exit. A website sees many requests from that address. Some visitors might be abusing the service. A legitimate visitor can get caught in the same restriction. That is a possible explanation for a false positive. Proving it for a particular visit takes more evidence.
 

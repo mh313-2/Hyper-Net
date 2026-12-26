@@ -22,10 +22,11 @@ flowchart TD
 
 | What happened? | Go directly to |
 | --- | --- |
-| A verification page keeps coming back | [Destination access](04-Destination-Access/) |
+| A verification page keeps coming back | [Challenge loops](04-Destination-Access/Verification.md) |
 | A checker calls my IP risky or identifies a datacenter | [IP intelligence](06-IP-Intelligence/) |
 | My browser time zone and exit country differ | [Privacy lab](08-Privacy-and-Leaks/Leak-lab.md) |
-| Amazon, Oracle or OpenRouter opens but my task fails | [Real service cases](09-Testing/Service-cases.md) |
+| The homepage opens but one button fails | [Read a single request](04-Destination-Access/Request-trace.md) |
+| Amazon, Oracle or OpenRouter opens but my task fails | [Four service cases](04-Destination-Access/Cases.md) |
 | Several unrelated sites fail | [Find the last successful step](03-Egress-Filtering/Evidence.md) |
 
 [Practice · Three websites, one VPN session](06-IP-Intelligence/Case-lab.md) · [Read a sample IP report](06-IP-Intelligence/Report.md)

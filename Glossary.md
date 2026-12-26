@@ -7,6 +7,8 @@ Use **Find in page** for an abbreviation. Follow a term to its lesson.
 | Term | Meaning in this notebook |
 | --- | --- |
 | [ASN](06-IP-Intelligence/Report.md) | Autonomous System Number. Identifies a routing network, which may serve many customers. |
+| [Authentication](04-Destination-Access/Eligibility.md) | Establishing which identity is signing in. |
+| [Authorization](04-Destination-Access/Eligibility.md) | Deciding whether that identity can perform a particular action. |
 | [CDN](01-Foundation/CDN.md) | Content delivery network. Distributed servers that can deliver content on behalf of an origin. |
 | [CGNAT](06-IP-Intelligence/Addresses.md) | Carrier-grade NAT. A provider shares a public IPv4 address across multiple subscribers. |
 | [DNS](01-Foundation/DNS-lookup.md) | Domain Name System. Maps names to records, including IP addresses. |
@@ -18,6 +20,7 @@ Use **Find in page** for an abbreviation. Follow a term to its lesson.
 | [Exit IP](05-Hyper-VPN/Routes.md) | The public source address a destination observes for a tunneled connection. |
 | [Fingerprint](08-Privacy-and-Leaks/) | A pattern of browser or connection characteristics that can help distinguish clients. |
 | [HTTP 403](04-Destination-Access/) | A responder refused the request. The code alone does not identify the rule. |
+| [HTTP 429](04-Destination-Access/Request-trace.md) | A rate limit was reached. The response may specify when to retry. |
 | [Ingress](04-Destination-Access/) | Traffic entering a particular network. A later application refusal may happen after traffic enters. |
 | [IP reputation](06-IP-Intelligence/Reputation.md) | An assessment of activity associated with an address or network. It can differ by service. |
 | [ISP](01-Foundation/01-IP-and-routers.md) | Internet service provider. The organization supplying connectivity. |
