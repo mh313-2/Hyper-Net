@@ -2,6 +2,8 @@
 
 # Free residential IP · Who supplies the connection?
 
+**No device or trusted contact abroad?** [Start with the no-hardware comparison](No-remote-device.md). It separates free provider VPNs from volunteer exits.
+
 **For regular personal use, first look for an existing home connection you are authorized to use.** The software can be free. Someone still pays for the broadband, electricity and device. I could not verify a public offer guaranteeing a free, fast, dedicated residential address with a good reputation.
 
 ## Why popularity matters
