@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Hyper-Net Architecture Atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f32;background:#f4f4ef;font:16px/1.5 system-ui,sans-serif;--green:#086653;--line:#cbd5d0;--gold:#f6c964}
+main,header>div{width:min(1180px,94%);margin:auto}header{background:#102f32;color:white}header>div,nav,.row,.controls,.pair{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header>div{padding:15px 0;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:2px;font-size:14px}nav a{color:#d1e9de;font-size:14px;text-decoration:none}a{color:#006051;text-underline-offset:3px}a:hover{text-decoration:underline}h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4.5vw,53px);letter-spacing:-.055em;line-height:1.12}h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.035em;line-height:1.25}h3{font-size:19px}small,.muted{color:#496263;font-size:14px}.tag{font:bold 12px/1.5 ui-monospace,monospace;letter-spacing:1.3px;text-transform:uppercase;color:var(--green)}.hero{padding:28px 0 21px}.hero p{margin-top:6px;color:#496263}.route{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}.controls{padding:16px 20px;justify-content:space-between}select,button{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #aebeba;border-radius:9px;padding:10px 13px;max-width:100%;min-height:44px}select{font-weight:650;min-width:0;font-size:16px}button{font-size:14px;font-weight:600}button:hover{background:#edf5f1}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true],.primary{color:white;background:var(--green);border-color:var(--green)}.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:9px 0 0 9px;margin:0}.seg button:last-child{border-radius:0 9px 9px 0}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c47721;outline-offset:3px}
+#canvas{background:#112f33}#canvas svg{display:block;width:100%;height:auto}g[role=button]{cursor:pointer;outline:none}g[role=button]:focus .tile,g[role=button]:hover .tile{stroke:#fff;stroke-width:3}
+.caption{background:#112f33;color:#c6dbd6;display:flex;gap:16px;align-items:center;padding:0 21px 16px;flex-wrap:wrap;font-size:13px}.caption span{display:flex;gap:6px;align-items:center}.key{display:inline-block;width:20px;border-top:3px solid #7ad4bc}.key.side{border-top:2px dashed #b3bdc9}.key.tunnel{border-top:5px double #99caff}.caption small{margin-left:auto;color:#c6dbd6;font-size:13px}
+.readout{padding:19px 22px;display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px}.readout p{margin:5px 0;font-size:15px}.readout a{font-size:14px}.readout>div+div{border-left:1px solid var(--line);padding-left:20px}
+#why{padding:11px 21px 14px;background:#ebeee5;font-size:15px}.section{margin-top:34px;scroll-margin-top:10px}.section>p{margin:6px 0 14px}.pair{margin:16px 0 12px}.pair label{display:grid;gap:5px;flex:1;min-width:0}.pair button{align-self:end}table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:11px 15px;border-bottom:1px solid #d8e0db;overflow-wrap:anywhere}th{width:19%;font-weight:650;color:#264346}td{width:40.5%}td:nth-child(2){background:#e5f2ec}td:nth-child(3){background:white}thead th{background:#193b3d;color:white}thead th:nth-child(2){background:#096553}thead th:first-child{border-radius:9px 0 0 0}thead th:last-child{border-radius:0 9px 0 0}.lab{background:#fff9e7;border:1px solid #e7d59f;border-radius:14px;padding:20px;margin:20px 0}.lab p{margin:6px 0}.lab summary,details summary{font-weight:650;cursor:pointer}details{padding:11px 0}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:8px}.links a{padding:11px 14px;border:1px solid var(--line);border-radius:9px;background:white;text-decoration:none}.links a:hover{background:#e5f2ec}footer{padding:26px 0 42px;font-size:14px;color:#496263}
+@media(max-width:840px){.readout{grid-template-columns:1fr;gap:12px}.readout>div+div{border:0;border-top:1px solid var(--line);padding:10px 0 0}.controls{padding:12px}.caption small{margin:0}.hero{padding:20px 0 14px}}
+@media(max-width:610px){.hero p{font-size:14px}.controls>.row{width:100%;justify-content:space-between;gap:6px}.controls select{width:100%}.controls .tag{display:none}.controls button{padding:9px;font-size:13px}.caption{gap:8px;padding:0 10px 12px;font-size:11px}.caption small{display:none}.key{width:14px}.readout,#why{padding:14px}.pair{gap:7px}.pair select{width:100%;padding:7px;font-size:14px}.pair button{padding:6px}table{font-size:13px}td,th{padding:9px 6px}th{width:23%}td{width:38.5%}nav{gap:10px}nav a{font-size:13px}.lab{padding:14px}.section{margin-top:25px}}
+@media print{header,.controls button,nav{display:none}body{background:white}#canvas{print-color-adjust:exact}tr,.lab{break-inside:avoid}}
+</style></head>
+<body>
+<header><div><div class="brand"><svg width="32" height="28" viewBox="0 0 32 28" aria-hidden="true"><path d="M5 5V23L27 5V23" stroke="#7ddcbd" fill="none" stroke-width="3"/><circle fill="#ffda84" cx="5" cy="5" r="4"/><circle fill="#ffda84" cx="27" cy="23" r="4"/></svg>HYPER-NET</div><nav><a href="#explore">Explore</a><a href="#compare">Compare</a><a href="#lab">Experiment</a><a href="https://mh313-2.github.io/Hyper-Net/">Lessons</a></nav></div></header>
+<main>
+<div class="hero"><h1>Architecture Atlas</h1><p>Follow one HTTPS visit. Select a component to see who controls it, what it sees and where the visit can fail.</p></div>
+<noscript>Enable JavaScript to explore the map. No internet connection is required.</noscript>
+<section class="route" id="explore" aria-label="Interactive network path">
+<div class="controls">
+<div class="row"><label class="tag" for="mode">Architecture</label><select id="mode" aria-label="Architecture"></select></div>
+<div class="row"><div class="seg"><button id="out" aria-pressed="true">Request</button><button id="back" aria-pressed="false">Response</button></div><button id="step" class="primary">Trace path →</button><button id="reset" aria-label="Reset trace">Reset</button></div>
+</div>
+<div id="canvas"></div>
+<div class="caption"><span><i class="key"></i>Connection</span><span><i class="key tunnel"></i>Tunnel leg</span><span><i class="key side"></i>Related system</span><small>Logical paths · simplified HTTPS example</small></div>
+<div id="why"></div>
+<div class="readout" aria-live="polite">
+<div><span class="tag" id="number"></span><h3 id="title"></h3><p id="job"></p><a id="lesson" target="_blank" rel="noopener">Read lesson ↗</a></div>
+<div><span class="tag">Control & visibility</span><p id="see"></p></div>
+<div><span class="tag">If it fails</span><p id="fault"></p></div>
+</div></section>
+<section id="compare" class="section"><h2>Compare the trade-offs</h2><p class="muted">A follows the map. Choose B for a second design. Estimates assume existing internet access and the same destination.</p>
+<div class="pair"><label><span class="tag">A · On map</span><select id="a"></select></label><button id="swap" aria-label="Swap architectures">⇄</button><label><span class="tag">B · Compare</span><select id="b"></select></label></div>
+<table><thead><tr><th>Factor</th><th id="ah"></th><th id="bh"></th></tr></thead><tbody id="rows"></tbody></table>
+<details><summary>How to read this comparison</summary><p>Entry is the first service endpoint after the local network. Exit is the public source seen by the website edge. A reverse proxy can make a separate connection to an origin. A relay does not always decrypt HTTPS. Arrows show logical forwarding, not every router. The response view reverses the arrows. Physical routes may differ.</p><p>These are illustrative designs, not speed measurements or guarantees. DNS and account checks are side branches. Cached answers, split routes, IPv6 and app settings can change a real visit.</p></details>
+</section>
+<section class="lab" id="lab"><div class="tag">Try it · <span id="labname"></span></div><h3 id="question"></h3><p id="experiment"></p><details id="reveal"><summary>Reveal the reasoning</summary><p id="answer"></p></details><a id="lablink" target="_blank" rel="noopener">Read related lesson ↗</a></section>
+<section id="learn" class="section"><h2>Follow a branch</h2><p class="muted">The atlas works offline. Lesson links open the online Hyper-Net reader.</p><div class="links" id="links"></div></section>
+<footer>Conceptual diagrams only. No requests are sent to the networks shown. The atlas collects no data. · <a href="#explore">Back to the map ↑</a></footer>
+</main>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const root='https://mh313-2.github.io/Hyper-Net/lessons/'
+const chapters=['01-Foundation','02-Hands-On','03-Egress-Filtering','04-Destination-Access','05-Hyper-VPN','06-IP-Intelligence','07-DNS-and-Shecan','08-Privacy-and-Leaks','09-Testing','10-Other-Tools']
+const titles=['Foundation','Hands-on labs','Egress filtering','Destination access','Hyper-VPN','IP intelligence','DNS & Shecan','Privacy & leaks','Testing','Networking tools']
+function url(path){const [n,file]=path.split('/');return root+chapters[+n-1]+'/'+(file||'README')+'.md.html'}
+
+const records=s=>s.trim().split('\n').map(row=>row.split('|'))
+// Label, role, visibility, diagnostic, lesson, icon
+const nodes=Object.fromEntries(records(`
+app|Your device|The app asks the OS how to reach a host. Routing rules decide which traffic takes the tunnel.|You control the device. The browser sees page content before encryption and after decryption.|If only one app fails, compare its proxy and DNS settings with the system settings.|1/Layers|device
+isp|Local ISP|Carries traffic from your access network to the next endpoint.|The operator sees endpoint IPs, timing and volume. A tunnel can hide the inner destination. DNS may travel separately.|If unrelated sites fail too, check connectivity and tunnel status first.|3/Evidence|net
+vpn|VPN server|One machine receives the tunnel and makes traffic appear to come from its public address.|The server operator can link your connection to destination IPs. HTTPS normally protects the page contents.|A connected tunnel can still have a broken route or DNS configuration.|5/Routes|server
+entry|Entry relay|Receives your tunnel and forwards traffic to a separate exit.|The entry sees your source. In this relay design it also handles the inner traffic before forwarding it.|Check whether the tunnel comes up before investigating the second leg.|5/Protocols|server
+exit|Exit server|Sends the request onward using its public IP. Replies return here first.|The exit operator sees the incoming relay and destination. A common operator may correlate both legs.|If many destinations fail through the relay, check the exit’s connectivity.|6/Addresses|server
+outer|Outer VPN|Carries a second encrypted VPN connection inside the first.|The outer provider sees your IP and the inner VPN endpoint. The inner tunnel protects its payload.|Check whether the outer connection works on its own.|5/Routes|server
+inner|Inner VPN|Ends the inner tunnel and sends traffic to the site.|The inner provider sees the outer exit IP and destination. Accounts can still connect activity across sessions.|Check for conflicting routes when the second tunnel connects.|5/Protocols|server
+proxy|Forward proxy|An app asks this proxy to open a connection to a host using CONNECT.|The proxy knows the requested host and port. HTTPS stays between browser and site in this example.|Check which apps actually use the proxy and whether authentication succeeded.|1/Proxies|server
+cdn|CDN edge|Accepts HTTPS for the site. A cache miss can trigger a new request to the origin.|The website’s CDN sees your IP and decrypted requests. It may forward client information to the origin.|An edge error can mean the origin is unreachable even though you reached the CDN.|1/CDN|net
+origin|Origin|Generates the page requested by the CDN.|The site sees the edge as its network peer and may receive the original address in a trusted header.|A cached page can load while live data fails.|2/Hosting|site
+smart|Selective relay|For a supported name, the resolver returns a relay address. This example forwards TLS unchanged.|The relay sees your IP and the destination it serves. Other domains may connect directly.|Check each hostname separately. Page assets and sign-in may follow different paths.|7/Smart-DNS|server
+home|Home exit|An authorized private gateway forwards traffic through a household internet connection.|The household and its ISP handle the traffic. The public IP may be shared across many subscribers.|Check home uptime and upload speed. A residential label proves little about reputation.|10/Residential|device
+ssh|SSH host|A browser uses a local SOCKS proxy. SSH carries the connection to a remote host.|The host operator sees the destination. DNS location depends on the browser’s SOCKS settings.|If names fail, check whether the browser resolves them locally or remotely.|1/Proxies|server
+peer|Private peer|A second authorized device serves a private HTTPS resource over the mesh.|The peer sees the mesh address. A coordination service can know membership and endpoint information.|Check peer availability, permissions and the service port.|1/Two-devices|device
+site|Website|The public endpoint receives HTTPS and returns a page or an error.|The service sees the connecting IP, HTTP request and any session cookies sent to it.|A refusal is a response. Record the exact message and the last successful step.|4/Request-trace|site
+dns|DNS resolver|Looks up a host before a connection, unless a cached answer already exists.|The resolver sees queried names. The app, OS, VPN or proxy may choose it.|Compare the browser’s resolver with device settings. A lookup alone cannot show the full route.|8/DNS-path|net
+account|Session|A site may check your session, account or eligibility after the connection succeeds.|The service can associate requests with a signed-in account across networks.|Check the stated requirement. An IP score cannot explain an account decision by itself.|4/Eligibility|user
+backup|Standby VPN|An alternative connection waits for the primary to fail. Only one carries this visit.|Switching changes which operator handles traffic and may change your public IP.|Check whether the client reconnects and whether existing sessions survive.|5/Profiles|server
+control|Mesh control|Helps authorized devices find each other. The example shows a direct peer path.|The coordinator manages device identities. A separate relay may carry encrypted packets if direct connection fails.|Check device membership and whether the client reports a direct or relayed path.|5/Routes|net
+`).map(([id,...fields])=>[id,fields]))
+// Name, path, tunnel segments, main insight, visible source, delay, capacity, cost, trust, failure, exercise
+const designs=records(`
+Direct|app isp site|000|Use the ordinary route as a baseline where available.|Local public IP|Baseline|Local link and upstream route|No extra service|Local ISP|No alternate path|Can two devices share one public IP?|Compare the public IPv4 reported on two devices on the same Wi-Fi.|Yes. A router can translate both private addresses to one public address.|1/Two-devices
+Single VPN · VPS|app isp vpn site|110|One server handles both entry and exit. A VPS is a rented computer that can run the VPN.|VPN public IP|Depends on server location|Server load and link|Subscription or VPS upkeep|One operator sees both ends|One server outage stops the route|Does a working VPN guarantee access?|Compare loading a public page with completing the intended task.|No. A destination can answer normally and still require verification.|4/Checkpoint
+Forward proxy|app isp proxy site|000|Only configured applications use this proxy. Here CONNECT runs over a plain proxy connection carrying HTTPS.|Proxy IP|Extra connection setup|Proxy capacity|Shared service or own host|Proxy knows target host|Other apps may go direct|Is the whole device covered?|Check the proxy scope in browser and system settings.|An app-specific proxy can leave other applications on their usual route.|1/Proxies
+Reverse proxy · CDN|app isp cdn origin|000|The site chooses the edge. This path shows a cache miss. On a hit the response can start at the edge.|Local IP at edge, CDN IP at origin|Cache hits can be fast|Edge capacity and origin on misses|Site pays or uses free tier|Edge handles HTTPS content|Live requests still need origin|Why can images work while the page fails?|Compare a cached image and a live request in the browser Network panel.|They may have different dependencies. Cache headers can provide clues.|1/CDN
+Two-server relay|app isp entry exit site|1110|Entry handles the local connection. Exit determines the public source. Here the entry ends one tunnel and starts another.|Exit IP|Extra inter-server trip|Slowest leg|Two hosts and a link|Entry can inspect inner routing|Either server can interrupt the visit|What changes if only the entry moves?|Keep the exit fixed on the diagram. Trace a request and then a reply.|The local route and delay can change while the site still sees the same IP.|5/Routes
+Smart DNS · selected host|app isp smart site|000|A DNS answer points this host to a relay. Unselected hosts may follow the direct path.|Relay IP for this host|Only selected traffic detours|Relay capacity for selected hosts|Supported DNS service|Resolver and relay|Coverage varies by hostname|Can an IP checker show the usual IP here?|Compare the paths for a supported name and an unrelated IP checker.|Yes. The checker may connect directly. A changed DNS answer alone does not prove relaying.|7/Lab
+Residential exit|app isp home site|110|A trusted home gateway acts as the exit. It requires permission and an available connection.|Household ISP public IP|Depends on distance to home|Home upload can limit downloads|Existing access or extra hardware|Gateway owner and ISP|Power loss or address changes|What limits a large download?|Assume a 100 Mbps client and 12 Mbps home upload. Trace the response.|The gateway must send data back to you. That upload caps the return at about 12 Mbps before overhead.|10/Residential-test
+Nested VPNs|app isp outer inner site|1110|Your device starts both tunnels. The inner tunnel stays encrypted through the outer server.|Inner VPN IP|Two detours and encapsulation|Tunnel overhead and both links|Two compatible connections|Providers see different pieces|Route conflicts can break both|How does this differ from a relay?|Select the outer VPN. Compare its view with the entry in the two-server relay.|The outer VPN carries the still-encrypted inner tunnel. In the relay example the entry handles forwarding between tunnels.|5/Protocols
+VPN with failover|app isp vpn site|110|A second provider is on standby. The active server handles the whole visit.|Active VPN IP|One active route|One provider at a time|Backup access and switching rules|Whichever provider is active|Switching may interrupt sessions|Does a backup double bandwidth?|Count active paths and follow the arrows.|Only one path carries traffic. The spare improves recovery if it is independently reachable.|5/Profiles
+SSH · SOCKS proxy|app isp ssh site|110|One application sends TCP connections through an SSH session to a host you can access.|SSH host IP|SSH setup and detour|Shared SSH connection|Existing host or rental|SSH server operator|Disconnect stops proxied traffic|Where does DNS happen?|Check whether the app passes a hostname or an already resolved IP to SOCKS.|A hostname can be resolved remotely. Passing an IP means resolution already happened elsewhere.|8/DNS-path
+Mesh · private access|app isp peer|11|The destination is another private device. Public browsing stays on its own route unless an exit node is configured.|Mesh IP at peer|Direct peer route when possible|Peer uplink or fallback relay|Enrolled devices|Peers and coordinator|Peer must be online|Does joining a mesh change my public IP?|Look for an exit node or default route in the mesh settings.|Private routes alone leave public browsing unchanged. A mesh can also carry traffic to a home exit.|1/Two-devices
+`)
+
+const icons={
+ device:'M2 3H22V17H2Z M12 17V21 M6 21H18',
+ net:'M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M2 12H22M12 2Q3 12 12 22Q21 12 12 2',
+ server:'M2 3H22V10H2Z M2 14H22V21H2Z M6 6H8M6 17H8',
+ site:'M2 3H22V21H2Z M2 9H22M6 6H7M10 6H11M7 14H17M7 17H12',
+ user:'M7 7a5 5 0 1 0 10 0a5 5 0 1 0 -10 0 M3 22Q3 14 12 14Q21 14 21 22'}
+let a=4,b=1,reverse=false,selected='entry',step=-1
+const path=()=>designs[a][1].split(' ')
+const order=()=>reverse?path().reverse():path()
+const factors=['Best use','Visible source','Delay','Speed limit','Cost & setup','Trust','Weak point']
+const use=['Baseline','Device-wide routing','One app','Site delivery','Separate entry and exit','Selected domains','Trusted home network','Separate tunnel operators','Continuity','App via SSH','Private services']
+function compare(){
+ $('a').value=a;$('b').value=b
+ $('ah').textContent=designs[a][0];$('bh').textContent=designs[b][0]
+ const value=(i,j)=>j?designs[i][3+j]:use[i]
+ $('rows').innerHTML=factors.map((f,j)=>'<tr><th scope="row">'+f+'</th><td>'+value(a,j)+'</td><td>'+value(b,j)+'</td></tr>').join('')
+}
+function draw(){
+ const narrow=window.innerWidth<=740, p=path(), end=p.length-1
+ const W=narrow?360:1100,H=narrow?108*end+116:284
+ const pos=p.map((_,i)=>narrow?[86,58+i*108]:[112+876*i/end,82])
+ const extra=[['dns',0],[a===10?'control':'account',end]]
+ if(a===8)extra.push(['backup',2])
+ const text=(x,y,str,c,size)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+size+'" font-weight="600" fill="'+c+'">'+str+'</text>'
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Interactive path" font-family="system-ui,sans-serif" viewBox="0 0 '+W+' '+H+'"><defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#24464a"/></pattern></defs><rect width="100%" height="100%" fill="#112f33"/><rect width="100%" height="100%" fill="url(#grid)"/>'
+ const tile=(id,[x,y],side=false)=>{
+  const [label,,,,,icon]=nodes[id],active=id===selected,c=active?'#182f32':'#fff',ink=active?'#193c3b':side?'#c5d4e3':'#85e2cb'
+  const w=narrow?146:164,h=narrow?74:86
+  svg+='<g transform="translate('+x+' '+y+')" role="button" tabindex="0" aria-label="'+label+'" aria-pressed="'+active+'" data-node="'+id+'"><rect class="tile" x="'+(-w/2)+'" y="'+(-h/2)+'" width="'+w+'" height="'+h+'" rx="14" fill="'+(active?'#ffda84':side?'#213c47':'#1b4548')+'" stroke="'+(active?'#ffda84':side?'#88a5b7':'#528e87')+'" stroke-width="1.5"/><path transform="translate(-12 -27)" d="'+icons[icon]+'" fill="none" stroke="'+ink+'" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>'+text(0,21,label,c,narrow?14:16)+(side?'':text(17-w/2,20-h/2,order().indexOf(id)+1,ink,12))+'</g>'
+ }
+ pos.slice(1).forEach(([x,y],i)=>{
+  let [u,v]=pos[i],len=(narrow?y-v-74:x-u-164),t=designs[a][2][i]==='1',c=t?'#99caff':'#7ad4bc'
+  svg+='<g transform="translate('+((x+u)/2)+' '+((y+v)/2)+') rotate('+((narrow?90:0)+(reverse?180:0))+')"><path d="M'+(-len/2)+' 0H'+(len/2-6)+'" stroke="'+c+'" stroke-width="'+(t?7:3)+'"/>'+(t?'<path d="M'+(-len/2)+' 0H'+(len/2-7)+'" stroke="#112f33" stroke-width="2"/>':'')+'<path d="M'+(len/2-1)+' 0l-12 -8v16Z" fill="'+c+'"/></g>'
+ })
+ const sides=extra.map(([id,i])=>{
+  const [x,y]=pos[i],sx=narrow?272:x,sy=narrow?y:219
+  svg+='<path d="M'+x+' '+y+'L'+sx+' '+sy+'" stroke="#b3bdc9" stroke-width="2" stroke-dasharray="5 5"/>'
+  return [id,[sx,sy]]
+ })
+ if(!narrow&&a!==8)svg+=text(550,210,'01   Reach the network', '#89dfc8',17)+text(550,238,a===10?'02   Open the private service':'02   Complete the website task','#f6d481',17)
+ p.forEach((id,i)=>tile(id,pos[i]));sides.forEach(([id,xy])=>tile(id,xy,true))
+ $('canvas').innerHTML=svg+'</svg>'
+ const [name,job,see,fault,lesson]=nodes[selected],i=order().indexOf(selected)
+ $('number').textContent=i<0?'Related system':(reverse?'Response':'Request')+' · '+(i+1)+' of '+p.length
+ $('title').textContent=name;$('job').textContent=job;$('see').textContent=see;$('fault').textContent=fault;$('lesson').href=url(lesson)
+ $('why').textContent=designs[a][3]+' '+(reverse?'Reply starts at '+nodes[p[end]][0]+' and returns to your device.':'Visible source — '+designs[a][4]+'.')
+ $('step').textContent=step<0?'Trace path':step===end?'Replay':'Next '+(step+2)+'/'+p.length
+ $('out').setAttribute('aria-pressed',!reverse);$('back').setAttribute('aria-pressed',reverse)
+}
+function reset(){
+ reverse=false;selected=path()[a===0?0:2];step=-1;draw()
+}
+function choose(i,j){
+ a=i;b=j;$('mode').value=i;compare();reset()
+ const d=designs[a]
+ $('labname').textContent=d[0];$('question').textContent=d[10];$('experiment').textContent=d[11];$('answer').textContent=d[12];$('lablink').href=url(d[13]);$('reveal').open=false
+}
+for(const id of ['mode','a','b']){
+ const el=$(id)
+ el.innerHTML=designs.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('')
+ el.onchange=()=>{const i=+el.value
+ if(id!=='b')choose(i,i===b?a:b)
+ else if(i===a)choose(b,a)
+ else{b=i;compare()}}
+}
+$('swap').onclick=()=>choose(b,a)
+$('reset').onclick=reset
+$('step').onclick=()=>{step=(step+1)%path().length;selected=order()[step];draw()}
+for(const id of ['out','back'])$(id).onclick=()=>{reverse=id==='back';step=0;selected=order()[0];draw()}
+function pick(event){
+ const target=event.target.closest('[data-node]')
+ if(!target)return
+ event.preventDefault();selected=target.dataset.node;step=order().indexOf(selected);draw()
+ if(event.type==='keydown')$('canvas').querySelector('[data-node="'+selected+'"]').focus()
+}
+$('canvas').onclick=pick
+$('canvas').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')pick(e)}
+$('links').innerHTML=titles.map((name,i)=>'<a target="_blank" rel="noopener" href="'+url(String(i+1))+'">'+String(i+1).padStart(2,'0')+' · '+name+' ↗</a>').join('')
+let compact=window.innerWidth<=740
+window.addEventListener('resize',()=>{if(compact!==(window.innerWidth<=740)){compact=!compact;draw()}})
+choose(a,b)
+</script>
+</body>
+</html>
