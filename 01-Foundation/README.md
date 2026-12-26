@@ -1,47 +1,35 @@
-[← Study map](../)
-
-## The eight original branches
-
-| Topic | Study question |
-| --- | --- |
-| 1 · OSI layers | Which job belongs to each layer? See the expandable table below. |
-| 2 · [IP](01-IP-and-routers.md) & [ports](03-Packets-and-ports.md) | Which destination and which service? |
-| 3 · [DNS](02-DNS.md) | Where did this address come from? |
-| 4 · [Forward proxy](05-Architectures.md) | Who sends the request for me? |
-| 5 · [Forward vs reverse](05-Architectures.md) | Which side chose the intermediary? |
-| 6 · [CDN, shield and reverse proxy](05-Architectures.md) | Which server receives the connection first? |
-| 7 · [Clean IP, reputation and challenges](../05-Residential-IP/) | Reachable from where, trusted by whom? |
-| 8 · [Architectures and trade-offs](05-Architectures.md) | What does each extra hop change? |
-
+[Study map](../) · [Original folder names](../Topics.md)
 
 # 01 · Foundation
 
-Start with the first two questions. Return for the others after trying a DNS lookup.
+**One browser visit, eight ways to look at it.** Imagine opening `https://example.com/news` on your phone. Each lesson answers a different question about that trip.
 
-| Order | Question | Key idea |
-| --- | --- | --- |
-| 1 | [Where does my traffic go?](01-IP-and-routers.md) | Device → router → internet |
-| 2 | [How do I find a website?](02-DNS.md) | Name → IP address |
-| 3 | [How does data travel?](03-Packets-and-ports.md) | Packets, ports, TCP and UDP |
-| 4 | [How does a page arrive?](04-The-web.md) | Browser, HTTPS and server |
+```mermaid
+flowchart TD
+ L["1 · OSI layers"] --> I["2 · IP and ports"]
+ I --> D["3 · DNS"]
+ D --> W["Follow one HTTPS request"]
+ W --> P["4 · Forward proxy"]
+ P --> R["5 · Forward vs reverse"]
+ R --> C["6 · CDN and shield"]
+ R --> A["7 · IP reputation"]
+ C --> T["8 · Architecture trade-offs"]
+ A --> T
+```
 
-<details>
-<summary>Where does the OSI model fit?</summary>
-
-Use it to sort questions as they come up. Read from the top down when sending data.
-
-| OSI layer | Question |
+| Original topic | Can I explain this without looking? |
 | --- | --- |
-| 7 · Application | What does the browser ask for? |
-| 6 · Presentation | How is information represented? |
-| 5 · Session | How is a conversation maintained? |
-| 4 · Transport | How does data reach the right service? |
-| 3 · Network | Which IP address are we heading for? |
-| 2 · Data link | How do we reach the next device on this network? |
-| 1 · Physical | How do signals travel over air, copper or fiber? |
+| 1 · [OSI and TCP/IP](Layers.md) | Why can Wi-Fi work while a website fails? |
+| 2 · [IP and routers](01-IP-and-routers.md) · [Packets and ports](03-Packets-and-ports.md) | How can two devices share a public IP and both get the right replies? |
+| 3 · [DNS](02-DNS.md) · [Trace a lookup](DNS-lookup.md) | Where does a resolver get the answer? |
+| 4 · [Forward proxy](Proxies.md) | Which machine connects on my behalf? |
+| 5 · [Forward vs reverse](Proxies.md) | Can both appear on the same trip? |
+| 6 · [CDN and shield](CDN.md) | When does a request reach the origin? |
+| 7 · [IP reputation and challenges](../05-Residential-IP/) | How can an address be reachable yet refused? |
+| 8 · [Architecture trade-offs](05-Architectures.md) | What changes if the CDN moves to the other side of a relay? |
 
-The internet’s TCP/IP model groups several of these jobs together. Real protocols can span layers. [Original diagrams](../Archive/OSI/)
+**Choose your starting point**
 
-</details>
-
-[Try a lookup →](../02-Hands-On/)
+- If DNS still feels abstract, [trace a lookup](DNS-lookup.md) and [try one](../02-Hands-On/).
+- To connect the first three topics, [follow an HTTPS request](04-The-web.md), then [trace two devices](Two-devices.md).
+- To find gaps quickly, [take the checkpoint](Checkpoint.md) and follow only the links you need.

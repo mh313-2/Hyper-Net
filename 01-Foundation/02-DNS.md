@@ -52,3 +52,5 @@ No. You found an address. The browser still has to reach the server, establish H
 **Remember** · DNS helps you find the server. The web server handles the page request.
 
 [Try a real lookup →](../02-Hands-On/) · [Continue to packets →](03-Packets-and-ports.md)
+
+[Go one level deeper · Where does the resolver get its answer?](DNS-lookup.md)

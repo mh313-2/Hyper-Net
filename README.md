@@ -2,7 +2,7 @@
 
 My personal networking notebook. **When I open a website, what path does the connection take, who can see what, and how can I check my assumptions?**
 
-[Original folder map · 171 headings](Topics.md) · [First DNS experiment](02-Hands-On/) · [Original files](Archive/)
+[Foundation checkpoint](01-Foundation/Checkpoint.md) · [Original folder map · 171 headings](Topics.md) · [First DNS experiment](02-Hands-On/) · [Original files](Archive/)
 
 ```mermaid
 flowchart TD

@@ -28,3 +28,5 @@ Yes. A server can handle HTTP on TCP port 80 and HTTPS on TCP port 443. Multiple
 </details>
 
 [Next · The web →](04-The-web.md)
+
+[Worked example · Two devices, one public IP](Two-devices.md)
