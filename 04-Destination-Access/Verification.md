@@ -36,3 +36,5 @@ The symptom depends on the environment in this comparison. Check the app’s sup
 If a Cloudflare challenge displays a Ray ID, include it in a private report to the site operator. Other providers use different reference numbers. [Cloudflare troubleshooting](https://developers.cloudflare.com/cloudflare-challenges/troubleshooting/challenge-solve-issues/)
 
 [Next · The website accepted my login but refused an action](Eligibility.md)
+
+[Separate time zone, cookies and account signals](../08-Privacy-and-Leaks/Browser.md)

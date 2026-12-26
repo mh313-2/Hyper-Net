@@ -42,16 +42,16 @@ A session cookie can keep you signed in across a network change. A Google sign-i
 
 </details>
 
-## Run a small check on your own device
+## Optional observation with the VPN connected
 
-Use only a trusted VPN you already have. Otherwise continue with the practice data above. A public test site receives the connection information it measures. Keep real addresses and screenshots private.
+The table above is fictional. You never need to collect a direct home address for this exercise.
 
-- [ ] Record the VPN mode and excluded apps. Keep the same device, network and browser.
-- [ ] Compare a fresh [IP and DNS check](https://ipleak.net/) with the VPN off and on. Write “home,” “exit” or “unknown” instead of raw addresses.
-- [ ] Distinguish a missing IPv6 result from a verified tunneled IPv6 connection.
-- [ ] Repeat after the device sleeps. Record whether the tunnel reconnects. A change after sleep does not establish that battery saver caused it.
+- [ ] Record the expected scope using the VPN app’s own settings. Leave the VPN connected.
+- [ ] If you already have a report, label each result by app, address family and observer. Use “expected,” “unexpected” or “unknown” instead of raw addresses.
+- [ ] If you have no report, use the fictional table. A public checker receives information about your visit and could see an exposed address if the route is wrong.
+- [ ] If you suspect an unexpected public route, pause sensitive activity and review your VPN’s documented coverage before relying on it.
 
-**Interruption matters.** A kill switch is intended to block traffic when the tunnel fails. Automatic reconnection can leave a gap. If you test interruption behavior, close private sessions and use only harmless traffic. Manually tapping Disconnect can trigger different behavior from an unexpected failure. [Android VPN controls](https://developer.android.com/develop/connectivity/vpn)
+**After sleep** · Review the app’s connection history if available. A later successful connection does not establish what happened while reconnecting. [Read the interruption timeline](Android.md)
 
 ## What a browser can remember
 

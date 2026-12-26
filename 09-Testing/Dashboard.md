@@ -18,3 +18,5 @@ The verification chart uses visits with stable tunnels and known verification st
 [Practice with unknown verification status](../06-IP-Intelligence/Case-lab.md) · Three fictional visits with a worked calculation.
 
 [Four-service dashboard exercise](../04-Destination-Access/Cases.md) · Compare a completed verification, an authorization denial, a sign-in problem and a rate limit.
+
+[Practice logging an unknown tunnel state](../08-Privacy-and-Leaks/Checkpoint.md)
