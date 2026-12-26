@@ -2,6 +2,8 @@
 
 # 04 · Testing
 
+**Primary test** · [Can I finish my task on Amazon, Oracle or OpenRouter?](Service-cases.md) Record completion and verification separately. Use the diagnostics below to investigate a failure.
+
 **The VPN is green. The speed test looks great. Why does my call keep freezing?**
 
 Each test checks one part of a connection. Start with the task you care about and write down what success looks like.
@@ -46,8 +48,8 @@ flowchart TD
 
 | Attempt | Network | VPN | Result |
 | --- | --- | --- | --- |
-| A | Wi-Fi | Off | |
-| B | Mobile | Off | |
+| A | Wi-Fi | On | |
+| B | Mobile | On | |
 
 <details>
 <summary>If mobile works and Wi-Fi fails, does that prove filtering?</summary>

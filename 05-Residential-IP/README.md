@@ -2,6 +2,8 @@
 
 # 05 · Residential IP ⭐
 
+[Stage 2 · What a website can infer](../03-Hyper-VPN/Website-access.md) · [Track real access](../04-Testing/Service-cases.md)
+
 **Can an IP work perfectly for one website and fail on another?** Yes. Separate network reachability from how a service classifies the source.
 
 | Term | What it tells me | What it leaves open |

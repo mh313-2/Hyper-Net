@@ -2,6 +2,8 @@
 
 # Real Test ⭐ · Did my task finish?
 
+[Start with the VPN-on scorecard](Service-cases.md) for Amazon, Oracle and OpenRouter. Keep the tunnel active during comparisons when direct access is restricted.
+
 Pick one routine, permitted action. Define success before starting. For example, “the project list shows my existing project within 15 seconds.” Choose a time limit that matters to you and keep it fixed for the comparison.
 
 ```mermaid

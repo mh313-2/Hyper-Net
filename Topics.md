@@ -59,15 +59,15 @@ All 171 folder names from the ZIP, including empty branches. Use Find to locate 
 
 ## 3. Hyper-VPN
 
-[Open branch](03-Hyper-VPN/)
+[Open branch](03-Hyper-VPN/) · [Priority path · Website access](03-Hyper-VPN/Website-access.md)
 
-- `Ingress Filtering (blocking traffic entering the website)` · [lesson](03-Hyper-VPN/Evidence.md)
+- `Ingress Filtering (blocking traffic entering the website)` · [lesson](03-Hyper-VPN/Website-access.md)
   - `TLS:Browser fingerprinting` · [lesson](03-Hyper-VPN/Evidence.md)
-  - `Application-Layer & Behavioral Filtering (WAF: Anti-Bot)` · [note](03-Hyper-VPN/Evidence.md)
-  - `Authentication & Paywall Filtering` · [note](03-Hyper-VPN/Evidence.md)
-  - `Datacenter:Proxy Blocks` · [note](03-Hyper-VPN/Filtering.md)
+  - `Application-Layer & Behavioral Filtering (WAF: Anti-Bot)` · [lesson](03-Hyper-VPN/Website-access.md)
+  - `Authentication & Paywall Filtering` · [lesson](03-Hyper-VPN/Website-access.md)
+  - `Datacenter:Proxy Blocks` · [lesson](03-Hyper-VPN/Website-access.md)
   - `Fingerprinting` · [note](03-Hyper-VPN/Evidence.md)
-  - `Geo-blocking & Sanctions` · [note](03-Hyper-VPN/Evidence.md)
+  - `Geo-blocking & Sanctions` · [lesson](03-Hyper-VPN/Website-access.md)
   - `IP:ASN Reputation` · [note](03-Hyper-VPN/Filtering.md)
   - `Leaks` · [lesson](03-Hyper-VPN/Leak-lab.md)
     - `Application` · [note](03-Hyper-VPN/Leak-lab.md)
@@ -165,7 +165,7 @@ All 171 folder names from the ZIP, including empty branches. Use Find to locate 
 
 ## 4. Testing
 
-[Open branch](04-Testing/)
+[Open branch](04-Testing/) · [Target service scorecard](04-Testing/Service-cases.md)
 
 - `Auto Connection Test` · [lesson](04-Testing/Real-tests.md)
 - `browserleaks.com` · [note](04-Testing/Tools.md)
@@ -176,11 +176,11 @@ All 171 folder names from the ZIP, including empty branches. Use Find to locate 
 - `privacytests.org` · [note](04-Testing/Tools.md)
 - `Real Test ⭐️` · [lesson](04-Testing/Real-tests.md)
   - `Antigravity` · [question](04-Testing/Real-tests.md)
-  - `AWS` · [question](04-Testing/Real-tests.md)
+  - `AWS` · [lesson](04-Testing/Service-cases.md)
   - `Azure` · [question](04-Testing/Real-tests.md)
   - `GCP` · [question](04-Testing/Real-tests.md)
-  - `openrouter. ai` · [question](04-Testing/Real-tests.md)
-  - `Oracle` · [question](04-Testing/Real-tests.md)
+  - `openrouter. ai` · [lesson](04-Testing/Service-cases.md)
+  - `Oracle` · [lesson](04-Testing/Service-cases.md)
   - `Roboflow` · [question](04-Testing/Real-tests.md)
 - `SpeedTest. net` · [lesson](04-Testing/Performance.md)
 - `untitled folder` · [question](04-Testing/)

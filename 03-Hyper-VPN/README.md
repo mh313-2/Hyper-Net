@@ -2,6 +2,8 @@
 
 # 03 · Hyper-VPN
 
+**Start with the bottleneck** · [Stage 2 · The tunnel works but a website refuses me](Website-access.md) → [Real service cases](../04-Testing/Service-cases.md). For Stage 1, use the tunnel map below.
+
 **My VPN says connected. What does that tell me about this particular request?**
 
 ```mermaid
