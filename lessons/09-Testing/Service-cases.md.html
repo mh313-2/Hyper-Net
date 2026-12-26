@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Test ⭐ · Can I use the service? · Hyper-Net</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#183336;font:16px/1.65 system-ui,sans-serif}header{background:#102f32;position:sticky;top:0;z-index:2}header div,main{width:min(1160px,94%);margin:auto;display:flex;gap:24px}header div{align-items:center;height:60px}header a{color:#acf1d9;text-decoration:none;font-size:14px}header a:first-child{font-weight:800;letter-spacing:2px;color:white;margin-right:auto}
+main{align-items:start;gap:5%}nav{width:27%;position:sticky;top:60px;max-height:calc(100vh - 60px);overflow:auto;padding:26px 10px 40px 0;font-size:14px}
+a{color:#006957;text-underline-offset:3px}a:hover{text-decoration:underline}nav a,summary{display:block;padding:7px 10px;border-radius:7px;text-decoration:none}summary{cursor:pointer;display:list-item;font-weight:650}nav a[aria-current],nav a:hover,summary:hover{background:#def0e7}nav details a{padding-left:24px}nav details{border-top:1px solid #dbe1dc;margin-top:4px;padding-top:4px}
+input,button{padding:11px;border:1px solid #bdcfca;background:white;border-radius:8px;color:inherit;font:inherit}input{width:100%;font-size:16px;margin-bottom:12px}button{display:none;cursor:pointer}
+article{width:68%;max-width:790px;padding:26px 0 80px;overflow-wrap:anywhere}article>:first-child{margin-top:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.23;scroll-margin-top:80px}h1{font-size:clamp(30px,4vw,44px)}h2{margin-top:1.6em;font-size:24px}img{max-width:100%;border-radius:12px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:440px}td,th{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid #d6e0d9}th{background:#e3efe8}pre,code{background:#e9efe9;border-radius:5px}pre{padding:16px}pre.mermaid{text-align:center;background:white}pre.mermaid svg{min-width:min(420px,100%)}blockquote{margin:20px 0;padding-left:18px;border-left:4px solid #69baa3}footer{margin-top:40px;border-top:1px solid #cddad6;padding-top:16px;font-size:14px}
+@media(max-width:800px){header div{gap:14px}header a:first-child{font-size:12px}button{display:block;padding:6px 9px;font-size:14px}main{display:block;width:91%}nav{display:none;background:#fafbf7;width:100%;padding:14px 0;position:static}nav.open{display:block}article{width:100%;padding-top:18px}nav.open+article{display:none}}
+</style></head>
+<body><header><div><a href="../README.md.html">HYPER-NET</a><button aria-controls="shelf" aria-expanded="false">Lessons</button><a href="../../index.html">Atlas ↗</a><a href="https://github.com/mh313-2/Hyper-Net">GitHub</a></div></header>
+<main><nav id="shelf"><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson"><a href="../README.md.html">Hyper-Net</a><a href="../Glossary.md.html">Networking glossary</a><a href="../Lesson-template.md.html">Lesson template</a><a href="../Topics.md.html">The original Hyper-Net mind map</a><details><summary>01 · Foundation</summary><a href="../01-Foundation/README.md.html">01 · Foundation</a><a href="../01-Foundation/01-IP-and-routers.md.html">Where does my traffic go?</a><a href="../01-Foundation/02-DNS.md.html">How does my browser find a website?</a><a href="../01-Foundation/03-Packets-and-ports.md.html">How does data travel?</a><a href="../01-Foundation/04-The-web.md.html">How does a page arrive?</a><a href="../01-Foundation/05-Architectures.md.html">Who is the intermediary working for?</a><a href="../01-Foundation/CDN.md.html">6 · Did the request reach the origin?</a><a href="../01-Foundation/Checkpoint.md.html">Foundation checkpoint</a><a href="../01-Foundation/DNS-lookup.md.html">3 · Who tells DNS the answer?</a><a href="../01-Foundation/Layers.md.html">1 · Wi-Fi works. Why won’t the page open?</a><a href="../01-Foundation/Proxies.md.html">4–5 · Who chose the proxy?</a><a href="../01-Foundation/Two-devices.md.html">2 · Two devices, one public IP</a></details><details><summary>02 · Hands-On</summary><a href="../02-Hands-On/README.md.html">02 · Hands-On</a><a href="../02-Hands-On/Access.md.html">SSH, root and panels</a><a href="../02-Hands-On/Checkpoint.md.html">Diagnose one broken visit</a><a href="../02-Hands-On/Domains.md.html">Give a site a name</a><a href="../02-Hands-On/HTTPS.md.html">Which server showed me its certificate?</a><a href="../02-Hands-On/Hosting.md.html">What do I actually get from a host?</a><a href="../02-Hands-On/Infrastructure.md.html">What am I actually renting?</a><a href="../02-Hands-On/Local-site.md.html">Run a website on your own computer</a></details><details><summary>03 · Egress filtering</summary><a href="../03-Egress-Filtering/README.md.html">03 · Egress filtering</a><a href="../03-Egress-Filtering/Evidence.md.html">Find the last successful step</a></details><details><summary>04 · Destination access and restrictions</summary><a href="../04-Destination-Access/README.md.html">04 · Destination access and restrictions</a><a href="../04-Destination-Access/Cases.md.html">Four visits, four different outcomes</a><a href="../04-Destination-Access/Checkpoint.md.html">My VPN says connected, but a site won’t open</a><a href="../04-Destination-Access/Eligibility.md.html">I signed in. Why am I still denied?</a><a href="../04-Destination-Access/Request-trace.md.html">The page opened. Why did the button fail?</a><a href="../04-Destination-Access/Verification.md.html">Why does the verification page keep returning?</a><a href="../04-Destination-Access/What-to-test.md.html">What would a better connection actually fix?</a></details><details><summary>05 · Hyper-VPN</summary><a href="../05-Hyper-VPN/README.md.html">05 · Hyper-VPN</a><a href="../05-Hyper-VPN/Profiles.md.html">Read three profiles without importing them</a><a href="../05-Hyper-VPN/Protocols.md.html">Read a configuration in pieces</a><a href="../05-Hyper-VPN/Routes.md.html">Follow one packet through a VPN</a></details><details><summary>06 · IP intelligence</summary><a href="../06-IP-Intelligence/README.md.html">06 · IP intelligence</a><a href="../06-IP-Intelligence/Addresses.md.html">1 · Which IP is this?</a><a href="../06-IP-Intelligence/Case-lab.md.html">4 · Three websites, one VPN session</a><a href="../06-IP-Intelligence/Conflicts.md.html">When IP checkers disagree</a><a href="../06-IP-Intelligence/Free-checks.md.html">Check one public IP in three minutes</a><a href="../06-IP-Intelligence/Report.md.html">2 · One address, several descriptions</a><a href="../06-IP-Intelligence/Reputation.md.html">3 · Did the website block my IP?</a></details><details><summary>07 · DNS &amp; Shecan ⭐</summary><a href="../07-DNS-and-Shecan/README.md.html">07 · DNS &amp; Shecan ⭐</a><a href="../07-DNS-and-Shecan/Cache.md.html">1 · Why does my browser still use the old address?</a><a href="../07-DNS-and-Shecan/Compare.md.html">Practical test · Which part worked?</a><a href="../07-DNS-and-Shecan/Lab.md.html">4 · The homepage works. Why is the project list empty?</a><a href="../07-DNS-and-Shecan/Shecan.md.html">3 · What does Shecan actually document?</a><a href="../07-DNS-and-Shecan/Smart-DNS.md.html">2 · How can DNS change the path?</a><a href="../07-DNS-and-Shecan/WhiteDNS.md.html">WhiteDNS Android · Follow the traffic</a></details><details><summary>08 · Privacy and leaks</summary><a href="../08-Privacy-and-Leaks/README.md.html">08 · Privacy and leaks</a><a href="../08-Privacy-and-Leaks/Android.md.html">Why might two apps behave differently?</a><a href="../08-Privacy-and-Leaks/Browser.md.html">My IP changed. Why does the website remember me?</a><a href="../08-Privacy-and-Leaks/Checkpoint.md.html">Five reports, five decisions</a><a href="../08-Privacy-and-Leaks/DNS-path.md.html">A different DNS provider appeared. What changed?</a><a href="../08-Privacy-and-Leaks/Leak-lab.md.html">Did traffic leave the tunnel?</a><a href="../08-Privacy-and-Leaks/WebRTC.md.html">Why does a call show three addresses?</a></details><details open><summary>09 · Testing &amp; diagnostics</summary><a href="README.md.html">09 · Testing &amp; diagnostics</a><a href="Checkpoint.md.html">Five predictions before changing settings</a><a href="Compare.html">Compare two connections</a><a href="DNS.md.html">Same name, different answers</a><a href="Dashboard.html">Website access</a><a href="Dashboard.md.html">Private visit log</a><a href="Performance.md.html">Fast or steady?</a><a href="Real-tests.md.html">Real Test ⭐ · Did my task finish?</a><a href="Service-cases.md.html" aria-current="page">Real Test ⭐ · Can I use the service?</a><a href="Tools.md.html">Read a fingerprint or reputation report</a></details><details><summary>10 · VPN &amp; networking ecosystem</summary><a href="../10-Other-Tools/README.md.html">10 · VPN &amp; networking ecosystem</a><a href="../10-Other-Tools/DNS-tools.md.html">Shecan, Smart DNS and WhiteDNS</a><a href="../10-Other-Tools/Diagnostics.md.html">Free diagnostic toolkit</a><a href="../10-Other-Tools/No-remote-device.md.html">Free connectivity without a device abroad</a><a href="../10-Other-Tools/Residential-test.md.html">Will a home connection be fast enough?</a><a href="../10-Other-Tools/Residential.md.html">Free residential IP · Who supplies the connection?</a></details><p hidden>No matching lessons</p></nav>
+<article><p><a href="../README.md.html">Start</a> · <a href="../04-Destination-Access/README.md.html">Why access fails</a> · <a href="README.md.html">Testing</a></p>
+<h1 id="real-test-star--can-i-use-the-service">Real Test ⭐ · Can I use the service?</h1>
+<p>Keep the VPN connected throughout. Use the same device, browser, account and task across ordinary visits. Record any reconnection. No new accounts, purchases or automated requests are needed. The examples below are practice cases, not measurements of any account.</p>
+<p><a href="../04-Destination-Access/What-to-test.md.html">Check availability first</a>. For Iran, use GitHub as a baseline and keep Oracle Cloud as a fictional exercise.</p>
+<h2 id="choose-the-action-that-matters">Choose the action that matters</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Small repeatable task</th>
+<th>If it fails, distinguish…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon retail</td>
+<td>Open an item and view the selected offer</td>
+<td>A verification loop, a missing offer and a delivery limitation</td>
+</tr>
+<tr>
+<td>Amazon Web Services</td>
+<td>View an existing resource list in the intended account and region</td>
+<td>A denied AWS action versus a site-wide challenge</td>
+</tr>
+<tr>
+<td>Oracle Cloud · paper case only</td>
+<td>Read the fictional sign-in example below</td>
+<td>Identity domain, tenancy selection and permissions</td>
+</tr>
+<tr>
+<td>OpenRouter</td>
+<td>Find a known model in the catalog. If you use an app, log its next ordinary request separately.</td>
+<td>Catalog access, account limits and a provider-side error</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="case-a--amazon-and-aws">Case A · Amazon and AWS</h3>
+<p>The store requests verification, you finish it and the product opens. The AWS console also opens, but one resource action returns an explicit IAM denial.</p>
+<details>
+<summary>Are those two failures caused by the same exit IP?</summary>
+
+<p>The retail visit succeeded with verification. The AWS action failed with a permission message. Check the named action and identity in <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_access-denied.html">AWS access-denied guidance</a>. Keep retail and cloud results separate.</p>
+</details>
+
+<h3 id="case-b--oracle">Case B · Oracle</h3>
+<p>The sign-in page opens but the expected identity domain is missing.</p>
+<details>
+<summary>What should I check before investigating IP reputation?</summary>
+
+<p>Confirm the cloud account name, tenancy and sign-in route from the original account information. Use <a href="https://docs.oracle.com/en-us/iaas/Content/GSG/Tasks/signinginIdentityDomain.htm">Oracle’s console sign-in guide</a>. A missing identity option alone gives no reason to blame the VPN.</p>
+</details>
+
+<h3 id="case-c--openrouter">Case C · OpenRouter</h3>
+<p>The model catalog loads. An existing application records a Responses API error with HTTP 429 and a rate-limit message.</p>
+<details>
+<summary>What worked, and what failed?</summary>
+
+<p>Catalog access worked. The API request did not complete. Record the rate limit, respect any stated wait period and check <a href="https://www.openrouter.ai/docs/api_reference/responses/error-handling">OpenRouter’s Responses API error guide</a>. A set of CDN addresses cannot explain that response by itself.</p>
+</details>
+
+<h2 id="keep-a-private-scorecard">Keep a private scorecard</h2>
+<p>Copy this table into private notes. Choose a single task per row. Record the literal message before drawing conclusions.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Date and service</th>
+<th>Task</th>
+<th>Tunnel stayed up?</th>
+<th>Last step or message</th>
+<th>Finished?</th>
+<th>Challenge?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example for five visits to the same task</strong></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Visits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Completed directly</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Completed after verification</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Verification loop</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Tunnel disconnected before the site responded</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>End-to-end success</strong> · 3 of 5 visits completed (60%).</li>
+<li><strong>Target access with a stable tunnel</strong> · 3 of 4 completed (75%).</li>
+<li><strong>Verification frequency with a stable tunnel</strong> · 2 of 4 encountered a challenge (50%).</li>
+</ul>
+<p>One failed visit belongs to the connection stage. The other reached a verification loop. If tunnel stability is unknown, leave that visit out of the stable-tunnel calculation and report it separately. With no stable visits, report “no data.” Keep failed attempts in the overall count.</p>
+<p><strong>What improved?</strong> Compare the same task over similar time windows. More successful visits indicate better access. Fewer challenges at the same completion rate indicate less friction. A higher speed-test score alone answers neither question.</p>
+<p><a href="Real-tests.md.html">Other target services</a> · <a href="Tools.md.html">How to interpret a checker</a></p>
+<p><a href="Dashboard.md.html">Record these outcomes in the offline dashboard</a></p>
+<footer><a href="https://github.com/mh313-2/Hyper-Net/blob/main/09-Testing/Service-cases.md">View source on GitHub</a></footer></article></main>
+<script>
+const nav=document.querySelector('nav'),button=document.querySelector('button'),input=nav.querySelector('input')
+button.onclick=()=>{button.setAttribute('aria-expanded',nav.classList.toggle('open'));window.scrollTo(0,0)}
+input.oninput=()=>{
+ const q=input.value.trim().toLowerCase()
+ for(const a of nav.querySelectorAll('a'))a.style.display=a.textContent.toLowerCase().includes(q)?'':'none'
+ for(const d of nav.querySelectorAll('details')){
+  d.hidden=![...d.querySelectorAll('a')].some(a=>!a.style.display)
+  d.open=q?true:!!d.querySelector('[aria-current]')
+ }
+ nav.querySelector('p').hidden=Array.from(nav.querySelectorAll('a')).some(a=>!a.style.display)
+}
+</script>
+<script type="module">
+const graphs=document.querySelectorAll('pre.mermaid')
+if(graphs.length){
+ await new Promise((resolve,reject)=>{
+  const script=document.createElement('script')
+  script.src='../../mermaid.min.js';script.onload=resolve;script.onerror=reject;document.head.append(script)
+ })
+ mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'neutral'})
+ for(const el of graphs){
+  const raw=el.textContent
+  try{el.textContent=raw;await mermaid.run({nodes:[el]})}catch{el.textContent=raw}
+ }
+}
+</script></body></html>

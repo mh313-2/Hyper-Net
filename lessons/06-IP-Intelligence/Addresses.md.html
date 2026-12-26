@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1 · Which IP is this? · Hyper-Net</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#183336;font:16px/1.65 system-ui,sans-serif}header{background:#102f32;position:sticky;top:0;z-index:2}header div,main{width:min(1160px,94%);margin:auto;display:flex;gap:24px}header div{align-items:center;height:60px}header a{color:#acf1d9;text-decoration:none;font-size:14px}header a:first-child{font-weight:800;letter-spacing:2px;color:white;margin-right:auto}
+main{align-items:start;gap:5%}nav{width:27%;position:sticky;top:60px;max-height:calc(100vh - 60px);overflow:auto;padding:26px 10px 40px 0;font-size:14px}
+a{color:#006957;text-underline-offset:3px}a:hover{text-decoration:underline}nav a,summary{display:block;padding:7px 10px;border-radius:7px;text-decoration:none}summary{cursor:pointer;display:list-item;font-weight:650}nav a[aria-current],nav a:hover,summary:hover{background:#def0e7}nav details a{padding-left:24px}nav details{border-top:1px solid #dbe1dc;margin-top:4px;padding-top:4px}
+input,button{padding:11px;border:1px solid #bdcfca;background:white;border-radius:8px;color:inherit;font:inherit}input{width:100%;font-size:16px;margin-bottom:12px}button{display:none;cursor:pointer}
+article{width:68%;max-width:790px;padding:26px 0 80px;overflow-wrap:anywhere}article>:first-child{margin-top:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.23;scroll-margin-top:80px}h1{font-size:clamp(30px,4vw,44px)}h2{margin-top:1.6em;font-size:24px}img{max-width:100%;border-radius:12px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:440px}td,th{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid #d6e0d9}th{background:#e3efe8}pre,code{background:#e9efe9;border-radius:5px}pre{padding:16px}pre.mermaid{text-align:center;background:white}pre.mermaid svg{min-width:min(420px,100%)}blockquote{margin:20px 0;padding-left:18px;border-left:4px solid #69baa3}footer{margin-top:40px;border-top:1px solid #cddad6;padding-top:16px;font-size:14px}
+@media(max-width:800px){header div{gap:14px}header a:first-child{font-size:12px}button{display:block;padding:6px 9px;font-size:14px}main{display:block;width:91%}nav{display:none;background:#fafbf7;width:100%;padding:14px 0;position:static}nav.open{display:block}article{width:100%;padding-top:18px}nav.open+article{display:none}}
+</style></head>
+<body><header><div><a href="../README.md.html">HYPER-NET</a><button aria-controls="shelf" aria-expanded="false">Lessons</button><a href="../../index.html">Atlas ↗</a><a href="https://github.com/mh313-2/Hyper-Net">GitHub</a></div></header>
+<main><nav id="shelf"><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson"><a href="../README.md.html">Hyper-Net</a><a href="../Glossary.md.html">Networking glossary</a><a href="../Lesson-template.md.html">Lesson template</a><a href="../Topics.md.html">The original Hyper-Net mind map</a><details><summary>01 · Foundation</summary><a href="../01-Foundation/README.md.html">01 · Foundation</a><a href="../01-Foundation/01-IP-and-routers.md.html">Where does my traffic go?</a><a href="../01-Foundation/02-DNS.md.html">How does my browser find a website?</a><a href="../01-Foundation/03-Packets-and-ports.md.html">How does data travel?</a><a href="../01-Foundation/04-The-web.md.html">How does a page arrive?</a><a href="../01-Foundation/05-Architectures.md.html">Who is the intermediary working for?</a><a href="../01-Foundation/CDN.md.html">6 · Did the request reach the origin?</a><a href="../01-Foundation/Checkpoint.md.html">Foundation checkpoint</a><a href="../01-Foundation/DNS-lookup.md.html">3 · Who tells DNS the answer?</a><a href="../01-Foundation/Layers.md.html">1 · Wi-Fi works. Why won’t the page open?</a><a href="../01-Foundation/Proxies.md.html">4–5 · Who chose the proxy?</a><a href="../01-Foundation/Two-devices.md.html">2 · Two devices, one public IP</a></details><details><summary>02 · Hands-On</summary><a href="../02-Hands-On/README.md.html">02 · Hands-On</a><a href="../02-Hands-On/Access.md.html">SSH, root and panels</a><a href="../02-Hands-On/Checkpoint.md.html">Diagnose one broken visit</a><a href="../02-Hands-On/Domains.md.html">Give a site a name</a><a href="../02-Hands-On/HTTPS.md.html">Which server showed me its certificate?</a><a href="../02-Hands-On/Hosting.md.html">What do I actually get from a host?</a><a href="../02-Hands-On/Infrastructure.md.html">What am I actually renting?</a><a href="../02-Hands-On/Local-site.md.html">Run a website on your own computer</a></details><details><summary>03 · Egress filtering</summary><a href="../03-Egress-Filtering/README.md.html">03 · Egress filtering</a><a href="../03-Egress-Filtering/Evidence.md.html">Find the last successful step</a></details><details><summary>04 · Destination access and restrictions</summary><a href="../04-Destination-Access/README.md.html">04 · Destination access and restrictions</a><a href="../04-Destination-Access/Cases.md.html">Four visits, four different outcomes</a><a href="../04-Destination-Access/Checkpoint.md.html">My VPN says connected, but a site won’t open</a><a href="../04-Destination-Access/Eligibility.md.html">I signed in. Why am I still denied?</a><a href="../04-Destination-Access/Request-trace.md.html">The page opened. Why did the button fail?</a><a href="../04-Destination-Access/Verification.md.html">Why does the verification page keep returning?</a><a href="../04-Destination-Access/What-to-test.md.html">What would a better connection actually fix?</a></details><details><summary>05 · Hyper-VPN</summary><a href="../05-Hyper-VPN/README.md.html">05 · Hyper-VPN</a><a href="../05-Hyper-VPN/Profiles.md.html">Read three profiles without importing them</a><a href="../05-Hyper-VPN/Protocols.md.html">Read a configuration in pieces</a><a href="../05-Hyper-VPN/Routes.md.html">Follow one packet through a VPN</a></details><details open><summary>06 · IP intelligence</summary><a href="README.md.html">06 · IP intelligence</a><a href="Addresses.md.html" aria-current="page">1 · Which IP is this?</a><a href="Case-lab.md.html">4 · Three websites, one VPN session</a><a href="Conflicts.md.html">When IP checkers disagree</a><a href="Free-checks.md.html">Check one public IP in three minutes</a><a href="Report.md.html">2 · One address, several descriptions</a><a href="Reputation.md.html">3 · Did the website block my IP?</a></details><details><summary>07 · DNS &amp; Shecan ⭐</summary><a href="../07-DNS-and-Shecan/README.md.html">07 · DNS &amp; Shecan ⭐</a><a href="../07-DNS-and-Shecan/Cache.md.html">1 · Why does my browser still use the old address?</a><a href="../07-DNS-and-Shecan/Compare.md.html">Practical test · Which part worked?</a><a href="../07-DNS-and-Shecan/Lab.md.html">4 · The homepage works. Why is the project list empty?</a><a href="../07-DNS-and-Shecan/Shecan.md.html">3 · What does Shecan actually document?</a><a href="../07-DNS-and-Shecan/Smart-DNS.md.html">2 · How can DNS change the path?</a><a href="../07-DNS-and-Shecan/WhiteDNS.md.html">WhiteDNS Android · Follow the traffic</a></details><details><summary>08 · Privacy and leaks</summary><a href="../08-Privacy-and-Leaks/README.md.html">08 · Privacy and leaks</a><a href="../08-Privacy-and-Leaks/Android.md.html">Why might two apps behave differently?</a><a href="../08-Privacy-and-Leaks/Browser.md.html">My IP changed. Why does the website remember me?</a><a href="../08-Privacy-and-Leaks/Checkpoint.md.html">Five reports, five decisions</a><a href="../08-Privacy-and-Leaks/DNS-path.md.html">A different DNS provider appeared. What changed?</a><a href="../08-Privacy-and-Leaks/Leak-lab.md.html">Did traffic leave the tunnel?</a><a href="../08-Privacy-and-Leaks/WebRTC.md.html">Why does a call show three addresses?</a></details><details><summary>09 · Testing &amp; diagnostics</summary><a href="../09-Testing/README.md.html">09 · Testing &amp; diagnostics</a><a href="../09-Testing/Checkpoint.md.html">Five predictions before changing settings</a><a href="../09-Testing/Compare.html">Compare two connections</a><a href="../09-Testing/DNS.md.html">Same name, different answers</a><a href="../09-Testing/Dashboard.html">Website access</a><a href="../09-Testing/Dashboard.md.html">Private visit log</a><a href="../09-Testing/Performance.md.html">Fast or steady?</a><a href="../09-Testing/Real-tests.md.html">Real Test ⭐ · Did my task finish?</a><a href="../09-Testing/Service-cases.md.html">Real Test ⭐ · Can I use the service?</a><a href="../09-Testing/Tools.md.html">Read a fingerprint or reputation report</a></details><details><summary>10 · VPN &amp; networking ecosystem</summary><a href="../10-Other-Tools/README.md.html">10 · VPN &amp; networking ecosystem</a><a href="../10-Other-Tools/DNS-tools.md.html">Shecan, Smart DNS and WhiteDNS</a><a href="../10-Other-Tools/Diagnostics.md.html">Free diagnostic toolkit</a><a href="../10-Other-Tools/No-remote-device.md.html">Free connectivity without a device abroad</a><a href="../10-Other-Tools/Residential-test.md.html">Will a home connection be fast enough?</a><a href="../10-Other-Tools/Residential.md.html">Free residential IP · Who supplies the connection?</a></details><p hidden>No matching lessons</p></nav>
+<article><p><a href="README.md.html">IP intelligence</a> · <a href="../README.md.html">Study map</a></p>
+<h1 id="1--which-ip-is-this">1 · Which IP is this?</h1>
+<p><strong>My phone shows one address, the VPN shows another, and a website shows a third. Is that a leak?</strong> First label where each address was observed.</p>
+<pre class="mermaid"><code>flowchart TD
+ A[&quot;Phone on Wi-Fi · 192.168.1.23&quot;] --&gt; B[&quot;Home router&quot;]
+ B --&gt;|&quot;Tunnel to 198.51.100.7&quot;| C[&quot;VPN entry&quot;]
+ C --&gt; D[&quot;VPN exit · 203.0.113.8&quot;]
+ D --&gt;|&quot;HTTPS request&quot;| E[&quot;Website edge · 192.0.2.44&quot;]</code></pre>
+<p>These are fictional addresses. The diagram shows one tunneled IPv4 request. Entry and exit can be on the same machine.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Observer</th>
+<th>Address in this example</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phone Wi-Fi settings</td>
+<td>192.168.1.23</td>
+<td>Which local address did my phone get?</td>
+</tr>
+<tr>
+<td>VPN connection details</td>
+<td>198.51.100.7</td>
+<td>Which server did the tunnel contact?</td>
+</tr>
+<tr>
+<td>Website edge receiving the request</td>
+<td>203.0.113.8</td>
+<td>Which address connected to the website?</td>
+</tr>
+<tr>
+<td>Browser connecting to the site</td>
+<td>192.0.2.44</td>
+<td>Which destination handled my request?</td>
+</tr>
+</tbody>
+</table></div>
+<p>A separate IP-check website can report the source it saw on <strong>its own visit</strong>. A different app, address family or route may produce another result. A list of CDN destinations tells you little about your public source address.</p>
+<h2 id="how-many-people-can-share-one-address">How many people can share one address?</h2>
+<ul>
+<li><strong>Home NAT</strong> · Your phone and laptop can use one public IPv4 through your router.</li>
+<li><strong>Carrier-grade NAT (CGNAT)</strong> · A provider can share a public IPv4 across different homes or phones. The range 100.64.0.0 through 100.127.255.255 is reserved for shared address space. Seeing one such address is a clue that needs context.</li>
+<li><strong>Shared VPN exit</strong> · Customers on different home networks can appear under one exit IP. A destination counting requests per address can group unrelated people together.</li>
+</ul>
+<p>These arrangements can coexist. If the phone uses a VPN over a mobile connection, the carrier’s shared address can appear at the VPN entrance while the website sees the VPN exit.</p>
+<details>
+<summary>Two people share one IP. Could the website still distinguish their accounts?</summary>
+
+<p>Yes. Independent logins, session cookies and separate connections can distinguish visits. An address-level limit can still affect both. <a href="../01-Foundation/Two-devices.md.html">How ports keep replies separate</a></p>
+</details>
+
+<details>
+<summary>IPv4 shows the VPN exit. IPv6 shows the original public address. What changed?</summary>
+
+<p>Two different address families were tested. If both requests were meant to use a full tunnel, this difference deserves a route check. A public IPv6 address observed remotely is different evidence from a local address merely listed by a browser. <a href="../08-Privacy-and-Leaks/Leak-lab.md.html">Try the privacy lab</a></p>
+</details>
+
+<p><a href="https://www.rfc-editor.org/rfc/rfc6598.html">Shared address space</a> · <a href="https://www.rfc-editor.org/rfc/rfc6269.html">Effects of sharing</a> · <a href="Report.md.html">Next · Read a report</a></p>
+<footer><a href="https://github.com/mh313-2/Hyper-Net/blob/main/06-IP-Intelligence/Addresses.md">View source on GitHub</a></footer></article></main>
+<script>
+const nav=document.querySelector('nav'),button=document.querySelector('button'),input=nav.querySelector('input')
+button.onclick=()=>{button.setAttribute('aria-expanded',nav.classList.toggle('open'));window.scrollTo(0,0)}
+input.oninput=()=>{
+ const q=input.value.trim().toLowerCase()
+ for(const a of nav.querySelectorAll('a'))a.style.display=a.textContent.toLowerCase().includes(q)?'':'none'
+ for(const d of nav.querySelectorAll('details')){
+  d.hidden=![...d.querySelectorAll('a')].some(a=>!a.style.display)
+  d.open=q?true:!!d.querySelector('[aria-current]')
+ }
+ nav.querySelector('p').hidden=Array.from(nav.querySelectorAll('a')).some(a=>!a.style.display)
+}
+</script>
+<script type="module">
+const graphs=document.querySelectorAll('pre.mermaid')
+if(graphs.length){
+ await new Promise((resolve,reject)=>{
+  const script=document.createElement('script')
+  script.src='../../mermaid.min.js';script.onload=resolve;script.onerror=reject;document.head.append(script)
+ })
+ mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'neutral'})
+ for(const el of graphs){
+  const raw=el.textContent
+  try{el.textContent=raw;await mermaid.run({nodes:[el]})}catch{el.textContent=raw}
+ }
+}
+</script></body></html>

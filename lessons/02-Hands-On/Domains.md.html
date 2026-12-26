@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Give a site a name · Hyper-Net</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#183336;font:16px/1.65 system-ui,sans-serif}header{background:#102f32;position:sticky;top:0;z-index:2}header div,main{width:min(1160px,94%);margin:auto;display:flex;gap:24px}header div{align-items:center;height:60px}header a{color:#acf1d9;text-decoration:none;font-size:14px}header a:first-child{font-weight:800;letter-spacing:2px;color:white;margin-right:auto}
+main{align-items:start;gap:5%}nav{width:27%;position:sticky;top:60px;max-height:calc(100vh - 60px);overflow:auto;padding:26px 10px 40px 0;font-size:14px}
+a{color:#006957;text-underline-offset:3px}a:hover{text-decoration:underline}nav a,summary{display:block;padding:7px 10px;border-radius:7px;text-decoration:none}summary{cursor:pointer;display:list-item;font-weight:650}nav a[aria-current],nav a:hover,summary:hover{background:#def0e7}nav details a{padding-left:24px}nav details{border-top:1px solid #dbe1dc;margin-top:4px;padding-top:4px}
+input,button{padding:11px;border:1px solid #bdcfca;background:white;border-radius:8px;color:inherit;font:inherit}input{width:100%;font-size:16px;margin-bottom:12px}button{display:none;cursor:pointer}
+article{width:68%;max-width:790px;padding:26px 0 80px;overflow-wrap:anywhere}article>:first-child{margin-top:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.23;scroll-margin-top:80px}h1{font-size:clamp(30px,4vw,44px)}h2{margin-top:1.6em;font-size:24px}img{max-width:100%;border-radius:12px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:440px}td,th{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid #d6e0d9}th{background:#e3efe8}pre,code{background:#e9efe9;border-radius:5px}pre{padding:16px}pre.mermaid{text-align:center;background:white}pre.mermaid svg{min-width:min(420px,100%)}blockquote{margin:20px 0;padding-left:18px;border-left:4px solid #69baa3}footer{margin-top:40px;border-top:1px solid #cddad6;padding-top:16px;font-size:14px}
+@media(max-width:800px){header div{gap:14px}header a:first-child{font-size:12px}button{display:block;padding:6px 9px;font-size:14px}main{display:block;width:91%}nav{display:none;background:#fafbf7;width:100%;padding:14px 0;position:static}nav.open{display:block}article{width:100%;padding-top:18px}nav.open+article{display:none}}
+</style></head>
+<body><header><div><a href="../README.md.html">HYPER-NET</a><button aria-controls="shelf" aria-expanded="false">Lessons</button><a href="../../index.html">Atlas ↗</a><a href="https://github.com/mh313-2/Hyper-Net">GitHub</a></div></header>
+<main><nav id="shelf"><input type="search" placeholder="Find a lesson…" aria-label="Find a lesson"><a href="../README.md.html">Hyper-Net</a><a href="../Glossary.md.html">Networking glossary</a><a href="../Lesson-template.md.html">Lesson template</a><a href="../Topics.md.html">The original Hyper-Net mind map</a><details><summary>01 · Foundation</summary><a href="../01-Foundation/README.md.html">01 · Foundation</a><a href="../01-Foundation/01-IP-and-routers.md.html">Where does my traffic go?</a><a href="../01-Foundation/02-DNS.md.html">How does my browser find a website?</a><a href="../01-Foundation/03-Packets-and-ports.md.html">How does data travel?</a><a href="../01-Foundation/04-The-web.md.html">How does a page arrive?</a><a href="../01-Foundation/05-Architectures.md.html">Who is the intermediary working for?</a><a href="../01-Foundation/CDN.md.html">6 · Did the request reach the origin?</a><a href="../01-Foundation/Checkpoint.md.html">Foundation checkpoint</a><a href="../01-Foundation/DNS-lookup.md.html">3 · Who tells DNS the answer?</a><a href="../01-Foundation/Layers.md.html">1 · Wi-Fi works. Why won’t the page open?</a><a href="../01-Foundation/Proxies.md.html">4–5 · Who chose the proxy?</a><a href="../01-Foundation/Two-devices.md.html">2 · Two devices, one public IP</a></details><details open><summary>02 · Hands-On</summary><a href="README.md.html">02 · Hands-On</a><a href="Access.md.html">SSH, root and panels</a><a href="Checkpoint.md.html">Diagnose one broken visit</a><a href="Domains.md.html" aria-current="page">Give a site a name</a><a href="HTTPS.md.html">Which server showed me its certificate?</a><a href="Hosting.md.html">What do I actually get from a host?</a><a href="Infrastructure.md.html">What am I actually renting?</a><a href="Local-site.md.html">Run a website on your own computer</a></details><details><summary>03 · Egress filtering</summary><a href="../03-Egress-Filtering/README.md.html">03 · Egress filtering</a><a href="../03-Egress-Filtering/Evidence.md.html">Find the last successful step</a></details><details><summary>04 · Destination access and restrictions</summary><a href="../04-Destination-Access/README.md.html">04 · Destination access and restrictions</a><a href="../04-Destination-Access/Cases.md.html">Four visits, four different outcomes</a><a href="../04-Destination-Access/Checkpoint.md.html">My VPN says connected, but a site won’t open</a><a href="../04-Destination-Access/Eligibility.md.html">I signed in. Why am I still denied?</a><a href="../04-Destination-Access/Request-trace.md.html">The page opened. Why did the button fail?</a><a href="../04-Destination-Access/Verification.md.html">Why does the verification page keep returning?</a><a href="../04-Destination-Access/What-to-test.md.html">What would a better connection actually fix?</a></details><details><summary>05 · Hyper-VPN</summary><a href="../05-Hyper-VPN/README.md.html">05 · Hyper-VPN</a><a href="../05-Hyper-VPN/Profiles.md.html">Read three profiles without importing them</a><a href="../05-Hyper-VPN/Protocols.md.html">Read a configuration in pieces</a><a href="../05-Hyper-VPN/Routes.md.html">Follow one packet through a VPN</a></details><details><summary>06 · IP intelligence</summary><a href="../06-IP-Intelligence/README.md.html">06 · IP intelligence</a><a href="../06-IP-Intelligence/Addresses.md.html">1 · Which IP is this?</a><a href="../06-IP-Intelligence/Case-lab.md.html">4 · Three websites, one VPN session</a><a href="../06-IP-Intelligence/Conflicts.md.html">When IP checkers disagree</a><a href="../06-IP-Intelligence/Free-checks.md.html">Check one public IP in three minutes</a><a href="../06-IP-Intelligence/Report.md.html">2 · One address, several descriptions</a><a href="../06-IP-Intelligence/Reputation.md.html">3 · Did the website block my IP?</a></details><details><summary>07 · DNS &amp; Shecan ⭐</summary><a href="../07-DNS-and-Shecan/README.md.html">07 · DNS &amp; Shecan ⭐</a><a href="../07-DNS-and-Shecan/Cache.md.html">1 · Why does my browser still use the old address?</a><a href="../07-DNS-and-Shecan/Compare.md.html">Practical test · Which part worked?</a><a href="../07-DNS-and-Shecan/Lab.md.html">4 · The homepage works. Why is the project list empty?</a><a href="../07-DNS-and-Shecan/Shecan.md.html">3 · What does Shecan actually document?</a><a href="../07-DNS-and-Shecan/Smart-DNS.md.html">2 · How can DNS change the path?</a><a href="../07-DNS-and-Shecan/WhiteDNS.md.html">WhiteDNS Android · Follow the traffic</a></details><details><summary>08 · Privacy and leaks</summary><a href="../08-Privacy-and-Leaks/README.md.html">08 · Privacy and leaks</a><a href="../08-Privacy-and-Leaks/Android.md.html">Why might two apps behave differently?</a><a href="../08-Privacy-and-Leaks/Browser.md.html">My IP changed. Why does the website remember me?</a><a href="../08-Privacy-and-Leaks/Checkpoint.md.html">Five reports, five decisions</a><a href="../08-Privacy-and-Leaks/DNS-path.md.html">A different DNS provider appeared. What changed?</a><a href="../08-Privacy-and-Leaks/Leak-lab.md.html">Did traffic leave the tunnel?</a><a href="../08-Privacy-and-Leaks/WebRTC.md.html">Why does a call show three addresses?</a></details><details><summary>09 · Testing &amp; diagnostics</summary><a href="../09-Testing/README.md.html">09 · Testing &amp; diagnostics</a><a href="../09-Testing/Checkpoint.md.html">Five predictions before changing settings</a><a href="../09-Testing/Compare.html">Compare two connections</a><a href="../09-Testing/DNS.md.html">Same name, different answers</a><a href="../09-Testing/Dashboard.html">Website access</a><a href="../09-Testing/Dashboard.md.html">Private visit log</a><a href="../09-Testing/Performance.md.html">Fast or steady?</a><a href="../09-Testing/Real-tests.md.html">Real Test ⭐ · Did my task finish?</a><a href="../09-Testing/Service-cases.md.html">Real Test ⭐ · Can I use the service?</a><a href="../09-Testing/Tools.md.html">Read a fingerprint or reputation report</a></details><details><summary>10 · VPN &amp; networking ecosystem</summary><a href="../10-Other-Tools/README.md.html">10 · VPN &amp; networking ecosystem</a><a href="../10-Other-Tools/DNS-tools.md.html">Shecan, Smart DNS and WhiteDNS</a><a href="../10-Other-Tools/Diagnostics.md.html">Free diagnostic toolkit</a><a href="../10-Other-Tools/No-remote-device.md.html">Free connectivity without a device abroad</a><a href="../10-Other-Tools/Residential-test.md.html">Will a home connection be fast enough?</a><a href="../10-Other-Tools/Residential.md.html">Free residential IP · Who supplies the connection?</a></details><p hidden>No matching lessons</p></nav>
+<article><p><a href="README.md.html">Hands-On</a> · <a href="../01-Foundation/DNS-lookup.md.html">How DNS finds an answer</a></p>
+<h1 id="give-a-site-a-name">Give a site a name</h1>
+<p>Imagine moving the local page to a hosting service. It gives you a public address. You want readers to type <strong><a href="http://www.garden.example">www.garden.example</a></strong>. All names and addresses below are reserved examples for this paper exercise.</p>
+<pre class="mermaid"><code>flowchart TD
+ A[&quot;Registrar · manage garden.example&quot;] --&gt; B[&quot;Nameservers · who answers for this domain?&quot;]
+ B --&gt; C[&quot;DNS zone · records for garden.example&quot;]
+ C --&gt; D[&quot;www · website&quot;]
+ C --&gt; E[&quot;notes · hosted elsewhere&quot;]</code></pre>
+<p>The <strong>registrar</strong> handles registration and renewal. A <strong>DNS host</strong> publishes records. A <strong>web host</strong> serves the files. One company can perform all three jobs.</p>
+<h2 id="read-the-zone">Read the zone</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Record</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>garden.example</td>
+<td>A</td>
+<td>203.0.113.20</td>
+</tr>
+<tr>
+<td><a href="http://www.garden.example">www.garden.example</a></td>
+<td>CNAME</td>
+<td>garden.example</td>
+</tr>
+<tr>
+<td>notes.garden.example</td>
+<td>A</td>
+<td>203.0.113.44</td>
+</tr>
+</tbody>
+</table></div>
+<ul class="task-list">
+<li><label><input type="checkbox" />Predict the final IPv4 address for each name.</label></li>
+<li><label><input type="checkbox" />Move the main site and www to 203.0.113.90 by changing one record.</label></li>
+<li><label><input type="checkbox" />Keep the notes site where it is.</label></li>
+</ul>
+<details>
+<summary>Check the move</summary>
+
+<p>Change the first A record. The www alias follows it. The notes host keeps its independent address. Cached old answers can remain until expiry. The new server must also accept both hostnames and have appropriate certificates.</p>
+</details>
+
+<h2 id="free-name-or-paid-registration">Free name or paid registration?</h2>
+<p><a href="https://github.com/DigitalPlatDev/FreeDomain">DigitalPlat</a> is the free-name option in the original notebook. For any offer, record the exact name, who controls its parent, whether you can choose nameservers, and what happens if renewal is missed. A free first year and a renewable free allocation are different arrangements.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>If I have…</th>
+<th>What should I check?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A name registered through a registrar</td>
+<td>Renewal price, account recovery and transfer rights</td>
+</tr>
+<tr>
+<td>A subdomain supplied by someone else</td>
+<td>Parent operator’s rules, revocation and DNS delegation</td>
+</tr>
+<tr>
+<td>An existing domain</td>
+<td>Whether I can add a record under it without buying another name</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Try a real read-only lookup</strong> · Run <code>nslookup -type=NS example.com</code> or <a href="https://dns.google/resolve?name=example.com&amp;type=NS">view the NS answer</a>. Compare it with <a href="https://dns.google/resolve?name=example.com&amp;type=A">the A answer</a>. NS records name the DNS servers. A records supply IPv4 addresses. Neither lookup identifies your registrar account.</p>
+<p><a href="Hosting.md.html">Next · Compare hosts →</a></p>
+<footer><a href="https://github.com/mh313-2/Hyper-Net/blob/main/02-Hands-On/Domains.md">View source on GitHub</a></footer></article></main>
+<script>
+const nav=document.querySelector('nav'),button=document.querySelector('button'),input=nav.querySelector('input')
+button.onclick=()=>{button.setAttribute('aria-expanded',nav.classList.toggle('open'));window.scrollTo(0,0)}
+input.oninput=()=>{
+ const q=input.value.trim().toLowerCase()
+ for(const a of nav.querySelectorAll('a'))a.style.display=a.textContent.toLowerCase().includes(q)?'':'none'
+ for(const d of nav.querySelectorAll('details')){
+  d.hidden=![...d.querySelectorAll('a')].some(a=>!a.style.display)
+  d.open=q?true:!!d.querySelector('[aria-current]')
+ }
+ nav.querySelector('p').hidden=Array.from(nav.querySelectorAll('a')).some(a=>!a.style.display)
+}
+</script>
+<script type="module">
+const graphs=document.querySelectorAll('pre.mermaid')
+if(graphs.length){
+ await new Promise((resolve,reject)=>{
+  const script=document.createElement('script')
+  script.src='../../mermaid.min.js';script.onload=resolve;script.onerror=reject;document.head.append(script)
+ })
+ mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:'neutral'})
+ for(const el of graphs){
+  const raw=el.textContent
+  try{el.textContent=raw;await mermaid.run({nodes:[el]})}catch{el.textContent=raw}
+ }
+}
+</script></body></html>
